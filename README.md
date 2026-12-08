@@ -1,37 +1,55 @@
-# gkxtp
+# gkxtp — 2026 智谱深圳第二实习组知识图谱项目
 
-#### 介绍
-gkxtp 2026智谱深圳第二实习组培训
+> **小组成员（第二组）**：徐陶慧、徐莹莹、石浩辰  
+> **所选业务方向**：（2）科技单节点间接关系
 
-#### 软件架构
-软件架构说明
+---
 
+## 目录结构
 
-#### 安装教程
+```text
+.
+├── 第一阶段/
+│   ├── 第一阶段介绍.md
+│   ├── 第一阶段部署指南.md
+│   └── docker-demo/
+│       └── docker-compose.yml
+├── 第二阶段/
+│   ├── 第二阶段业务Schema与Neo4j部署文档.md   # 业务分析、Schema 设计、部署与 Cypher 核验指南
+│   └── neo4j-demo/
+│       ├── docker-compose.yml                # Neo4j 5.26 一键启动编排
+│       ├── .env.example                      # 环境变量模板
+│       ├── extract_data.py                   # 从 MySQL gkx 库抽取高完整度闭合子集
+│       ├── import_graph.py                   # 导入 Neo4j + Cypher 查询 + MySQL 核对
+│       └── import/                           # 已抽取好的 CSV（265 专家 / 71 机构 / 335 关系）
+└── 第三阶段/                                  # 预留（真实业务全量图谱构建）
+```
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+---
 
-#### 使用说明
+## 快速启动（第二阶段 Neo4j 小图谱 Demo）
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+完整说明与 Schema 设计请查看：[第二阶段/第二阶段业务Schema与Neo4j部署文档.md](第二阶段/第二阶段业务Schema与Neo4j部署文档.md)
 
-#### 参与贡献
+```bash
+# 1. 进入第二阶段 Neo4j Demo 目录并启动数据库
+cd 第二阶段/neo4j-demo
+docker compose up -d
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+# 2. 直接使用仓库自带的高完整度 CSV 导入图谱（无需配置 MySQL 密码）
+uv run --with neo4j --with pymysql python3 import_graph.py
 
+# 3. 浏览器打开 Neo4j Browser 查看图谱
+#    地址: http://localhost:7474
+#    账号: neo4j
+#    密码: Gkxtp@2026
+```
 
-#### 特技
+如需连接课程 MySQL 源库重新抽数或执行源库回查核对：
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+```bash
+cp .env.example .env
+# 在 .env 中填入 GKX_MYSQL_PASSWORD 后执行：
+uv run --with pymysql python3 extract_data.py
+uv run --with neo4j --with pymysql python3 import_graph.py
+```

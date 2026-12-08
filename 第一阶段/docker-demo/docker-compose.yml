@@ -1,0 +1,7 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: simple-nginx
+    ports:
+      - "8080:80"
+    restart: unless-stopped

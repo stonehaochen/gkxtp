@@ -1,0 +1,336 @@
+record_id,source_table,scholar_id,org_key,seq_no,start_time,end_time,is_current,department_zh,department_en,position_zh,position_en
+774250,dwd_scholar_work_experience,010813899,中山大学,1,2017.07,,1,附属第一医院,"The First Affiliated Hospital, Department of Medical Ultrasonics",主治医师,Attending physician
+3706508,dwd_scholar_work_experience,0112b9d0,哈尔滨工业大学,6,2024,,1,,,教授,Professor
+3582880,dwd_scholar_work_experience,02691w33,浙江大学,2,2020.05,2022.01,0,管理学院,School of Management,讲师,Assistant Professor
+3494076,dwd_scholar_work_experience,0297u434,中山大学,2,2014.08,2021.01,0,物理学院,School of Physics,副教授,Associate Professor
+3401668,dwd_scholar_work_experience,036mc521,浙江大学,2,2000.01,2005.01,0,,,副教授,Associate Professor
+3946660,dwd_scholar_work_experience,04310p67,清华大学,6,2015.09,2016.08,0,精密仪器系,Department of precision instruments,助理教授,Assistant Professor
+3735810,dwd_scholar_work_experience,05141v10,清华大学,1,1993.04,,1,电子工程系,Department of Electronic Engineering,副教授,Associate Professor
+2238933,dwd_scholar_work_experience,052934o7,清华大学,4,2017.09,2021.06,0,,,博士奖学金获得者,PhD Scholar
+15211,dwd_scholar_work_experience,056x2705,上海交通大学,4,2021.04,,1,,,长聘教轨副教授,Tenure-track Associate Professor
+3838442,dwd_scholar_work_experience,072ou317,北京大学,1,2015.07,2016.08,0,,,研究助理,Research assistant
+2933225,dwd_scholar_work_experience,074a6w39,中国科学技术大学,1,2020.01,2021.01,0,,,博士后,Postdoctor
+3693380,dwd_scholar_work_experience,0758R5p8,中国科学技术大学,1,2021.06,2023.05,0,,,博士后,Postdoctoral Fellow
+3997059,dwd_scholar_work_experience,096c6841,复旦大学,1,2021,,1,智慧医疗超声实验室,Intelligent Medical Ultrasound Lab,博士生,PhD Student
+3705318,dwd_scholar_work_experience,09R7jW06,浙江大学,2,2026,,1,信息与电子工程学院,College of Information Science and Electronic Engineering,百人计划研究员、博士生导师,"ZJU 100 Young Professor (PI), PhD supervisor"
+519747,dwd_scholar_work_experience,0e040223,浙江大学,5,2024.02,,1,,,博士后研究员,Postdoctoral researcher
+3636703,dwd_scholar_work_experience,0k55z322,浙江大学,1,2003.07,2005.06,0,,,博士后研究人员,Postdoctoral Researcher
+3923530,dwd_scholar_work_experience,0o8814t4,浙江大学,2,2005.01,,1,机械工程学院,College of Mechanical Engineering,副教授,Associate Professor
+15151,dwd_scholar_work_experience,0t0K6P62,上海交通大学,3,2024.01,,1,,,教授,Professor
+3592239,dwd_scholar_work_experience,103r7663,清华大学,5,2017.01,2020.07,0,建设管理系,Department of Construction Management,副系主任,Associate Department Head
+3598665,dwd_scholar_work_experience,1113m175,哈尔滨工业大学,3,2026.01,,1,,,教授/博士生导师,Professor/Doctoral Supervisor
+3634976,dwd_scholar_work_experience,1162801k,复旦大学,2,2025,,1,公共卫生学院卫生事业管理学教研室,"Department of Health Service Management, School of Public Health",教授（博士生导师）,Professor (doctoral supervisor)
+3806813,dwd_scholar_work_experience,11k33218,清华大学,1,2023.09,,1,,,博士后,Post-doctoral
+3707218,dwd_scholar_work_experience,120542f8,中山大学,2,2019.04,2022.04,0,海洋工程与技术学院,School of Ocean Engineering and Technology,博士后、助理研究员,"Postdoctoral Fellow, Assistant Researcher"
+3828425,dwd_scholar_work_experience,125501a7,复旦大学,2,2006,,1,,,副教授,Associate Professor
+3835262,dwd_scholar_work_experience,12S13192,清华大学,1,2021,,1,五道口金融学院,PBC School of Finance,副教授,Associate Professor
+3987788,dwd_scholar_work_experience,130671s0,清华大学,3,2015.01,,1,核研院,Institute of Nuclear and New Energy Technology,副研究员,Associate Researcher
+3557158,dwd_scholar_work_experience,135r7458,上海交通大学,1,2022,,1,,,教授,Professor
+3856730,dwd_scholar_work_experience,13k8k936,清华大学,3,2022,2023,0,写作与沟通教学中心,Writing and Communication Center,讲师,Lecturer
+3736600,dwd_scholar_work_experience,1403345x,浙江大学,3,2021,,1,,,研究员,Principal Researcher
+583,dwd_scholar_work_experience,1421DM04,清华大学,2,2021,,1,,,全职任教,Full-time Faculty
+2768471,dwd_scholar_work_experience,149441z9,上海交通大学,1,2015.03,2017.06,0,,,博士后,Postdoctor
+3410972,dwd_scholar_work_experience,14vbM5v3,上海交通大学,3,2025.01,,1,,,副研究员,Associate Researcher
+3598015,dwd_scholar_work_experience,16154f87,复旦大学,1,2021.01,,1,,,副教授,Associate Professor
+3888006,dwd_scholar_work_experience,16a59496,清华大学,3,2011.02,,1,精密仪器与机械学系,Department of Precision Instruments and Mechanical Engineering,副研究员,Associate Researcher
+3642052,dwd_scholar_work_experience,16g209o3,浙江大学,3,2012.08,,1,建筑工程学院,College of Civil Engineering and Architecture,副教授（2012年）、教授、博士生导师，现任浙江大学科学技术研究院区企合作部部长,"Associate Professor (2012), Professor & PhD Supervisor, currently Director of the Regional-Enterprise Cooperation Division, Office of Scientific Research, Zhejiang University"
+3982906,dwd_scholar_work_experience,175o59n9,中山大学,1,2025.04,,1,,,副教授,Associate Professor
+3656584,dwd_scholar_work_experience,18505e59,哈尔滨工业大学,3,2015.01,2021.09,0,市政环境工程学院,School of Municipal and Environmental Engineering,副教授,Associate Professor
+3696267,dwd_scholar_work_experience,19107z3v,复旦大学,3,2015,2018,0,,,博士后,Postdoctoral Fellow
+2191657,dwd_scholar_work_experience,19455n92,哈尔滨工业大学,8,2012.01,,1,,,教授,Professor
+3620742,dwd_scholar_work_experience,1946xt31,清华大学,3,2008.01,2016.07,0,,,副教授,Associate Professor
+3512599,dwd_scholar_work_experience,1f41758v,清华大学,1,2005.08,,1,电子工程系,Department of Electronic Engineering,副教授,
+1801749,dwd_scholar_work_experience,1j137765,上海交通大学,1,2021.03,2023.02,0,,,博士后研究员,postdoctoral researcher
+2295094,dwd_scholar_work_experience,1n9851c5,浙江大学,2,2015.01,,1,,,教授,Prof.
+625641,dwd_scholar_work_experience,215432C3,浙江大学,1,2012.05,2015.05,0,,,助理研究员,Assistant Research Scientist
+3749213,dwd_scholar_work_experience,219s4272,中国科学技术大学,4,2000.01,2018.03,0,近代物理系,Department of Modern Physics,教授,Professor
+3685654,dwd_scholar_work_experience,2521511z,清华大学,2,2004.01,2006.01,0,动力工程与工程热物理博士后工作站,Postdoctoral Station of Power Engineering and Engineering Thermophysics,博士后,Postdoctoral Fellow
+936988,dwd_scholar_work_experience,25Z59152,哈尔滨工业大学,2,2021.01,,1,,,教授,Professor
+3399908,dwd_scholar_work_experience,26099w1l,浙江大学,4,1989.01,,1,能源工程学院,Institute for Thermal Power Engineering,所长,Director
+3941792,dwd_scholar_work_experience,265tz596,北京大学,1,2020.09,2024.07,0,,,学生,student
+1732694,dwd_scholar_work_experience,271q105w,北京大学,3,2013.06,,1,化学与分子工程学院/北京核磁共振中心,College of Chemistry and Molecular Engineering / Beijing NMR center,特聘研究员/助理教授,Assistant Professor / Distinguished Researcher
+3646950,dwd_scholar_work_experience,279c2012,哈尔滨工业大学,2,2011.07,2013.01,0,交通科学与工程学院,School of Transportation Science and Engineering,讲师,Lecturer
+1681373,dwd_scholar_work_experience,27V67072,浙江大学,2,2014.02,2016.01,0,,,助理教授,Assistant Professor
+3616535,dwd_scholar_work_experience,294r114F,清华大学,2,2004,2015,0,电子工程系,Department of Electronic Engineering,副教授,Associate Professor
+3104100,dwd_scholar_work_experience,2K511799,清华大学,1,2013.09,2015.07,0,,,研究员,Researcher
+1163,dwd_scholar_work_experience,2N66D997,北京大学,6,2013.01,,1,基础医学院生物医学信息学系,"Department of Biomedical Informatics, School of Basic Medical Sciences",主任,Director
+15553,dwd_scholar_work_experience,2Qb5619R,上海交通大学,3,2016.07,,1,,,教授,Professor
+3410852,dwd_scholar_work_experience,2b59r165,清华大学,1,2003.05,2005.04,0,材料系,Department of Materials Science and Engineering,博士后,Postdoctor
+3747708,dwd_scholar_work_experience,2e254695,浙江大学,1,2020.06,,1,软件学院,School of Software Technology,特聘研究员、副教授、博士生导师,Distinguished Researcher / Associate Professor / Doctoral Supervisor
+3771742,dwd_scholar_work_experience,2h7k4112,哈尔滨工业大学,2,2015.01,2021.01,0,,,副教授,Associate Professor
+3543134,dwd_scholar_work_experience,2j24671b,浙江大学,3,2011.01,,1,智能传感与微纳集成研究所,Institute of Intelligent Sensing and Micro/Nano Integration,副所长,Deputy Director
+3410202,dwd_scholar_work_experience,2l117ki8,清华大学,3,1954.08,,1,精密仪器系,Department of Precision Instrument,教授,Professor
+3525885,dwd_scholar_work_experience,2n041678,哈尔滨工业大学,1,2001.01,2002.07,0,市政环境工程学院，建筑热能工程系,"Department of Building Thermal Energy Engineering, School of Municipal and Environmental Engineering",助教,Teaching Assistant
+3550752,dwd_scholar_work_experience,2w2710h6,清华大学,1,1999.08,2000.02,0,工程物理系,Department of Engineering Physics,参加9MeV辐照用行波加速器物理设计,Participated in physics design of 9MeV traveling wave accelerator for irradiation
+3836802,dwd_scholar_work_experience,30m754v7,中山大学,1,2019.07,,1,先进制造学院,School of Advanced Manufacturing,副教授,Associate Professor
+3591389,dwd_scholar_work_experience,310h9631,复旦大学,1,2005,,1,管理学院统计与数据科学系,"Department of Statistics and Data Science, School of Management",教授,Professor
+3711137,dwd_scholar_work_experience,3159m962,清华大学,3,2008.05,2011.07,0,精密仪器与机械工程系,Department of Precision Instruments and Mechanology,博士后,Postdoctoral Fellow
+3459667,dwd_scholar_work_experience,31985p14,复旦大学,5,2017,,1,微纳电子器件与量子计算机研究院,Institute of Micro-Nano Electronics and Quantum Computer,院长,Dean
+3602224,dwd_scholar_work_experience,31x1o745,北京大学,4,2005.08,2021.01,0,微纳电子学系,Department of Micro and Nanoelectronics,教授,Professor
+3506982,dwd_scholar_work_experience,32a3v246,清华大学,4,1991.01,2006.01,0,水质科学与工程研究所,Institute of Water Quality Science and Engineering,所长,Director
+3957853,dwd_scholar_work_experience,32y23177,清华大学,1,2015.08,,1,人文学院中国语言文学系,"Department of Chinese Language and Literature, School of Humanities",副教授,Associate Professor
+2236815,dwd_scholar_work_experience,3347e103,中山大学,1,2020.01,,1,,,副教授,Associate Professor
+3860030,dwd_scholar_work_experience,3393sk41,浙江大学,1,2024.03,,1,,,博士后（本校博后）,Postdoctoral Researcher
+3714445,dwd_scholar_work_experience,344941s3,清华大学,6,2013,,1,机械工程系设计工程研究所,"Institute of Design Engineering, Department of Mechanical Engineering",教授,Professor
+3990145,dwd_scholar_work_experience,344n1899,浙江大学,2,2005.03,2005.07,0,,,进修,Further Study
+3960446,dwd_scholar_work_experience,35065u32,哈尔滨工业大学,1,2024.01,,1,电气工程及自动化学院,School of Electronics and Information Engineering,教授,Professor
+38548,dwd_scholar_work_experience,35103sy7,浙江大学,5,1998,,1,,,博士生导师,Doctoral Supervisor
+3529074,dwd_scholar_work_experience,35v1v832,复旦大学,4,2008.03,,1,,,教授,Professor
+3706718,dwd_scholar_work_experience,381T477t,北京大学,5,2022.01,,1,,,哲学社会科学领域一级教授,First-Class Professor in Philosophy and Social Sciences
+3608298,dwd_scholar_work_experience,386Q2f87,清华大学,2,2019,2021,0,交叉信息研究院,Institute for Interdisciplinary Information Sciences,博士后,Postdoc
+3712664,dwd_scholar_work_experience,3i41b416,清华大学,6,2009,,1,土木工程系,Department of Civil Engineering,教授,Professor
+3607998,dwd_scholar_work_experience,3j8t1742,清华大学,2,2014,,1,工程物理系,Department of Engineering Physics,副研究员,Associate Researcher
+3435099,dwd_scholar_work_experience,3puv6208,复旦大学,3,2010.01,,1,化学系,Department of Chemistry,副教授,Associate Professor
+1311517,dwd_scholar_work_experience,3q415649,清华大学,4,2018.06,2022.06,0,,,副教授（终身教职）,Associate Professor (Tenured)
+1972837,dwd_scholar_work_experience,3q5ncg47,北京大学,1,2018.01,2022.01,0,化学与分子工程学院,College of Chemistry and Molecular Engineering,博士后,Postdoctoral fellowship
+3741590,dwd_scholar_work_experience,3y30f676,清华大学,1,2000.04,2002.07,0,力学系,Department of Mechanics,博士后,Postdoctoral Researcher
+1357021,dwd_scholar_work_experience,40E65Hz7,上海交通大学,1,2023.07,,1,,,博士后,Post-doctor
+3920925,dwd_scholar_work_experience,40m31704,清华大学,3,2016.01,2017.08,0,,,技术员,Technician
+3969931,dwd_scholar_work_experience,410302d6,哈尔滨工业大学,1,2021.01,,1,,,研究员,Professor
+3752452,dwd_scholar_work_experience,413l51s3,浙江大学,3,2020.09,,1,计算机科学与技术学院/网络空间安全学院,College of Computer Science and Technology / College of Cyberspace Security,百人计划研究员、博士生导师,"Hundred Talents Plan Researcher, PhD Supervisor"
+3591459,dwd_scholar_work_experience,419k7h59,清华大学,8,2018.02,2024.01,0,土木工程系,Department of Civil Engineering,教研系列长聘副教授,Tenured Associate Professor
+3412732,dwd_scholar_work_experience,42959b80,浙江大学,1,2010.07,2012.01,0,建筑工程学院,College of Civil Engineering and Architecture,博士后,Postdoctoral Fellow
+3468276,dwd_scholar_work_experience,42PTm231,上海交通大学,2,2020,,1,物理与天文学院,School of Physics and Astronomy,长聘教轨副教授,Tenure-Track Associate Professor
+3984726,dwd_scholar_work_experience,42b91281,上海交通大学,1,2022.07,,1,,,助理研究员,Assistant Researcher
+24217,dwd_scholar_work_experience,432d0219,哈尔滨工业大学,3,2014.01,2019.01,0,建筑学院,School of Architecture,副教授,Associate Professor
+3735590,dwd_scholar_work_experience,43565e13,清华大学,2,2000.07,2002.09,0,生物系,Department of Biology,博士后,Postdoctoral Fellow
+3761940,dwd_scholar_work_experience,453798yb,北京大学,8,2015.01,,1,教育学院,School of Education,党委书记,Party Secretary
+2704904,dwd_scholar_work_experience,454c0954,北京大学,1,2008,2010,0,,,研究科学家,Research Scientist
+686546,dwd_scholar_work_experience,458w9896,清华大学,2,2012.07,2015.01,0,材料科学与工程系,Department of Materials Science and Engineering,工作人员,Staff
+3503912,dwd_scholar_work_experience,4611303w,哈尔滨工业大学,4,2014.02,2014.07,0,,,国内访问学者,Domestic Visiting Scholar
+3822527,dwd_scholar_work_experience,464t8651,清华大学,3,1992.07,,1,建筑学院,School of Architecture,教授、博士生导师,Professor and Doctoral Supervisor
+3434079,dwd_scholar_work_experience,4746f0h1,清华大学,2,2003.08,2006.01,0,化学系,Department of Chemistry,讲师,Lecturer
+3744075,dwd_scholar_work_experience,4749934t,上海交通大学,2,2022,2024,0,电子信息与电气工程学院,School of Electronic Information and Electrical Engineering,博士后,Postdoctoral Researcher
+1554591,dwd_scholar_work_experience,490278v6,北京大学,1,2012.04,,1,,,助理教授,Assistant Professor
+2980077,dwd_scholar_work_experience,4999114r,北京大学,2,2025.04,,1,,,博士后研究员,Postdoctoral researcher
+3525745,dwd_scholar_work_experience,4c1p2915,清华大学,2,1992.01,1997.01,0,电机系,Department of Electrical Engineering,讲师、副教授,"Lecturer, Associate Professor"
+1746499,dwd_scholar_work_experience,4c36k585,中山大学,1,2018.09,2022.01,0,岭南学院,Lingnan College,助理教授,Assistant Professor
+4008099,dwd_scholar_work_experience,4c619960,清华大学,4,2009.08,2011.08,0,法学院,Law School,院长助理,Assistant Dean
+90132,dwd_scholar_work_experience,4i7717v3,北京大学,1,2001.01,2003.09,0,物理学院,,博士后,Postdoc.
+3572082,dwd_scholar_work_experience,4i980g6v,上海交通大学,3,2001,2005,0,工程力学系,Department of Engineering Mechanics,副教授,Associate Professor
+1226076,dwd_scholar_work_experience,4v4212j6,中山大学,4,2004.01,2011.01,0,教育学院心理学系,"Department of Psychology, School of Education",主任,Director
+3497777,dwd_scholar_work_experience,4v626t66,北京大学,1,1978,,1,,,留校任教,Faculty member (remained at the university to teach)
+3763925,dwd_scholar_work_experience,501c6j08,哈尔滨工业大学,4,2015.01,2022.01,0,电子与信息工程学院,School of Electronics and Information Engineering,副研究员（副教授）,Associate Researcher (Associate Professor)
+3610965,dwd_scholar_work_experience,5092231q,中山大学,4,2013.06,2015.07,0,生命科学学院,School of Life Sciences,博士后,Postdoctoral Fellow
+3630346,dwd_scholar_work_experience,5160539s,清华大学,1,1988.07,1999.07,0,自动化系,Department of Automation,助教、讲师,Teaching Assistant / Lecturer
+3694462,dwd_scholar_work_experience,5254w064,哈尔滨工业大学,9,2002.06,2006.06,0,交通科学与工程学院,,教授，院长,"Professor, Dean"
+3590968,dwd_scholar_work_experience,52892aw3,清华大学,2,1999.08,2011.01,0,环境科学与工程系系统分析研究所,,教师,
+2449,dwd_scholar_work_experience,535g9545,清华大学,7,1992.08,1994.01,0,环境工程系,Department of Environmental Engineering,讲师,Lecturer
+3404386,dwd_scholar_work_experience,5393v1f6,浙江大学,10,2018.01,2020.01,0,研究生院、学科建设处,"Graduate School, Division of Discipline Construction",教授、副院长、处长兼学位评定委员会办公室主任,"Professor, Deputy Dean, Director and Director of the Office of the Degree Evaluation Committee"
+3481844,dwd_scholar_work_experience,539v5470,浙江大学,6,2014,,1,转化医学研究院和妇产科医院,Institute of Translational Medicine and Women's Hospital,教授,Professor
+2099312,dwd_scholar_work_experience,586Jo5I2,北京大学,1,2015.09,,1,深圳研究生院,Shenzhen Graduate School,副教授,Associate professor
+2699,dwd_scholar_work_experience,5953474g,北京大学,7,1990.01,,1,数学科学学院,School of Mathematical Sciences,教授,Professor
+3910228,dwd_scholar_work_experience,596a920v,浙江大学,4,2008.02,2010.02,0,经济学院,School of Economics,博士后,Postdoctoral Fellow
+1421130,dwd_scholar_work_experience,59i18Z78,清华大学,4,2022.01,,1,,,教授,Professor
+3591579,dwd_scholar_work_experience,59iw2402,浙江大学,1,2014.01,2016.03,0,信息与电子工程学院,College of Information Science and Electronic Engineering,博士后,Postdoctoral Researcher
+3782579,dwd_scholar_work_experience,59t42651,清华大学,4,2011.01,,1,核研院201室,"Room 201, Institute of Nuclear and New Energy Technology",教授、博士生导师,"Professor, Doctoral Supervisor"
+2909,dwd_scholar_work_experience,5Y31O9k3,清华大学,3,2005.01,,1,自动化系,Department of Automation,教授,Professor
+3463800,dwd_scholar_work_experience,5b66551j,复旦大学,1,1993.08,1995.05,0,化学系,Department of Chemistry,讲师,Lecturer
+3752934,dwd_scholar_work_experience,5d3936z5,北京大学,2,1993,2005,0,光华管理学院经济系,"Department of Economics, Guanghua School of Management",副教授,Associate Professor
+3752944,dwd_scholar_work_experience,5d3936z5,奥克兰大学,12,,,0,,,访问学者/教授,Visiting Scholar/Professor
+3447538,dwd_scholar_work_experience,5h9D2V90,北京大学,2,1996,1997,0,微电子所,Institute of Microelectronics,博士后,Postdoctoral Researcher
+3719233,dwd_scholar_work_experience,5q219994,中山大学,1,2018.04,,1,地球科学与工程学院,School of Earth Sciences and Engineering,教授,Professor
+3884973,dwd_scholar_work_experience,605251m1,复旦大学,4,2007,2007,0,金融研究院,Institute of Financial Studies,副研究员、硕士生导师,Associate Research Fellow & Master's Supervisor
+3408722,dwd_scholar_work_experience,6107601m,清华大学,4,2000.05,2006.01,0,,,研究助理,Research Associate
+3592799,dwd_scholar_work_experience,613929z2,清华大学,1,2025.01,,1,,,副教授,Associate Professor
+3838012,dwd_scholar_work_experience,636m82L1,北京大学,3,2021.08,,1,光华管理学院商务统计与经济计量系,"Department of Business Statistics and Econometrics, Guanghua School of Management",教授,Professor
+3793829,dwd_scholar_work_experience,658719f8,清华大学,1,2003.07,2005.07,0,,,博士后,Postdoctoral Researcher
+3418613,dwd_scholar_work_experience,66lf9836,浙江大学,2,2012.08,,1,数学科学学院,School of Mathematical Sciences,特聘研究员（百人计划研究员，现长聘副教授）,"Special-term Researcher (Hundred Talents Program Researcher, now Tenured Associate Professor)"
+3674871,dwd_scholar_work_experience,679vMbq8,北京大学,1,2018,2018,0,,,研究助理,Research Assistant
+62964,dwd_scholar_work_experience,69447w87,中国科学技术大学,6,2016.07,,1,,,教授,Professor
+3799137,dwd_scholar_work_experience,6968o482,清华大学,1,1995.01,1998.03,0,核研院,Institute of Nuclear and New Energy Technology,博士后,Postdoctoral Fellow
+3768773,dwd_scholar_work_experience,6C542283,清华大学,1,2024.01,,1,深圳国际研究生院,Shenzhen International Graduate School,副教授,Associate Professor
+3492398,dwd_scholar_work_experience,6y540903,清华大学,2,2013.05,2016.01,0,,,助理教授,Assistant Professor
+3322225,dwd_scholar_work_experience,7010d784,复旦大学,1,1992.07,,1,公共卫生学院妇幼与儿少卫生教研室,"School of Public Health, Department of maternal, Child and Adolescent Health",教授（博士生导师）,Professor (Doctoral Supervisor)
+3506282,dwd_scholar_work_experience,70e97484,清华大学,1,2018.07,2020.07,0,能源与动力工程系,Department of Energy and Power Engineering,博士后研究员,Postdoctoral Research Fellow
+4878390,dwd_scholar_work_experience,711929677,上海交通大学,4,2024.01,,1,物理与天文学院,School of Physics and Astronomy,博士后,Postdoc
+3778719,dwd_scholar_work_experience,7168029m,哈尔滨工业大学,2,2008.09,2017.09,0,市政环境工程学院,School of Municipal and Environmental Engineering,讲师，副教授,"Lecturer, Associate Professor"
+3465593,dwd_scholar_work_experience,73056me1,哈尔滨工业大学,4,1997.08,,1,,,教授,Professor
+3986076,dwd_scholar_work_experience,737507t9,复旦大学,1,2024.01,2024.07,0,,,研究助理,Research Assistant
+3458307,dwd_scholar_work_experience,73w6l136,清华大学,1,2013,2015,0,化学系,Department of Chemistry,助理研究员,Assistant Researcher
+1115077,dwd_scholar_work_experience,74066v8v,北京大学,1,2020.09,2022.07,0,,,博士后,Post Doc
+3543254,dwd_scholar_work_experience,7435k449,上海交通大学,3,2017,2020,0,,,博士后,Postdoctoral Fellow
+3435376,dwd_scholar_work_experience,74Nx3R68,中国科学技术大学,2,2017.01,,1,合肥微尺度物质科学国家研究中心,Hefei National Research Center for Physical Sciences at the Microscale,主任,Director
+3672706,dwd_scholar_work_experience,759x4644,中国科学技术大学,5,2022,,1,,,教授,Professor
+3708147,dwd_scholar_work_experience,7791b290,中山大学,2,2018,2021,0,生命科学学院,School of Life Sciences,博士后,Postdoctoral Researcher
+3477112,dwd_scholar_work_experience,78h4u410,浙江大学,2,2009.06,2012.01,0,化学系,Department of Chemistry,特聘研究员,Distinguished Researcher
+3644810,dwd_scholar_work_experience,7901x7F9,浙江大学,3,2017.01,2019.01,0,,,教授,Professor
+251528,dwd_scholar_work_experience,7m66l718,北京大学,1,2009,2010,0,社会学系,Department of Sociology,博士后,Postdoctoral Fellow
+3681218,dwd_scholar_work_experience,80c1269z,哈尔滨工业大学,1,2007.01,2012.01,0,能源科学与工程学院,School of Energy Science and Engineering,讲师,Lecturer
+3792489,dwd_scholar_work_experience,810323b5,中山大学,3,2017.01,,1,,,教授,Professor
+3492058,dwd_scholar_work_experience,81R68036,上海交通大学,2,2022,,1,计算机学院/网络空间安全学院/密码学院/跨学科前沿研究院,School of Computer Science/School of Cyberspace Security/School of Cryptography/Institute of Interdisciplinary Frontier Research,教授、特聘教授、博士生导师,"Distinguished Professor, Doctoral Supervisor"
+3465063,dwd_scholar_work_experience,8456459d,清华大学,2,1993.09,1995.07,0,土木工程系,Department of Civil Engineering,博士后,Postdoctoral Researcher
+3465073,dwd_scholar_work_experience,8456459d,瑞典查尔姆斯理工大学,12,2007,2007,0,,,Jubilee教授,Jubilee Professor
+3533262,dwd_scholar_work_experience,857m875l,上海交通大学,4,2002.08,2005.02,0,材料科学与工程学院,School of Materials Science and Engineering,副教授,Associate Professor
+3851243,dwd_scholar_work_experience,85g95d6q,中山大学,2,2019.01,2024.01,0,系统科学与工程学院,School of Systems Science and Engineering,特聘研究员,Distinguished Researcher
+3606662,dwd_scholar_work_experience,8749g3x0,北京大学,1,2003.09,2005.01,0,,,博士后,Postdoctoral Fellow
+3750882,dwd_scholar_work_experience,88o5172w,浙江大学,2,2005.06,2007.01,0,航空航天学院应用力学研究所,"Institute of Applied Mechanics, School of Aeronautics and Astronautics",博士后,Postdoctoral Researcher
+3251392,dwd_scholar_work_experience,8955l25n,上海交通大学,1,2016.06,2018.04,0,物理与天文学院,School of Physics and Astronomy,博士后,Postdoctor
+3914208,dwd_scholar_work_experience,89i36l33,浙江大学,3,2009.01,2012.01,0,航空航天学院,School of Aeronautics and Astronautics,讲师,Lecturer
+3536368,dwd_scholar_work_experience,8c93627y,中国科学技术大学,3,2015.06,2016.01,0,化学系,Department of Chemistry,博士后,Postdoctoral Fellow
+3439975,dwd_scholar_work_experience,8f951413,北京大学,5,2006.07,2014.07,0,电子工程与计算机科学系,School of Electronics Engineering and Computer Science,院长,Dean
+3832265,dwd_scholar_work_experience,8j530242,哈尔滨工业大学,6,2019.04,,1,机电学院,School of Mechanical and Electrical Engineering,博士生导师,Doctoral Supervisor
+2739703,dwd_scholar_work_experience,8n110980,上海交通大学,4,2023.01,2025.01,0,,,博士后研究员,Post-dcotoral Researcher
+3590718,dwd_scholar_work_experience,8r6r6417,浙江大学,5,1992,,1,工商管理学院,School of Business Administration,常务副院长,Executive Deputy Dean
+4009,dwd_scholar_work_experience,8rDY343n,北京大学,4,2019,2019,0,,,校长助理,Assistant to the President
+32309,dwd_scholar_work_experience,8s52ki48,哈尔滨工业大学,2,2018.03,,1,（深圳）,Shenzhen,副教授,Associate Professor
+2482145,dwd_scholar_work_experience,9037kU77,北京大学,1,2023.03,2025.02,0,,,博士后研究员,Postdoc Research Fellow
+3636873,dwd_scholar_work_experience,91253c11,复旦大学,7,2009.09,2012.06,0,,,研究助理,Research Assistant
+3518690,dwd_scholar_work_experience,916810z2,清华大学,2,2019,2021,0,,,博士后,Postdoctor
+3568862,dwd_scholar_work_experience,91z8n530,复旦大学,1,2006,2009,0,生命科学学院与生物医学研究院,School of Life Sciences; Institutes of Biomedical Sciences,助理研究员/讲师,Assistant Researcher
+3681308,dwd_scholar_work_experience,9219r221,清华大学,2,2005.01,2010.01,0,工程物理系,Department of Engineering Physics,副研究员,Associate Researcher
+3673081,dwd_scholar_work_experience,921f592z,北京大学,1,2006.07,2008.07,0,地球与空间科学学院,School of Earth and Space Sciences,博士后,Postdoctoral Fellow
+4133,dwd_scholar_work_experience,92245g92,清华大学,4,2004.07,2006.07,0,工程物理系,Department of Engineering Physics,博士后,Postdoctoral Researcher
+3968168,dwd_scholar_work_experience,935s2443,哈尔滨工业大学,1,2011,,1,化工与化学学院能源化工系,"School of Chemistry and Chemical Engineering, Department of Energy Chemical Engineering",讲师,Lecturer
+3654036,dwd_scholar_work_experience,9456s429,哈尔滨工业大学,3,2011.07,2014.01,0,材料学院,School of Materials Science and Engineering,博士后,Postdoctoral Researcher
+3511419,dwd_scholar_work_experience,954a4812,清华大学,2,1995,1997,0,化学工程系,Department of Chemical Engineering,讲师,Lecturer
+3900166,dwd_scholar_work_experience,9634521D,北京大学,1,2022,,1,环境科学与工程学院,College of Environmental Sciences and Engineering,博士后（现任助理研究员，合作导师：刘永）,Postdoctoral Researcher (currently Assistant Researcher)
+3564684,dwd_scholar_work_experience,97bv3867,中山大学,3,2010.06,2011.01,0,地理科学与规划学院,School of Geographic Sciences and Planning,教授、博士生导师,"Professor, Doctoral Supervisor"
+3564694,dwd_scholar_work_experience,97bv3867,香港大学,13,1994.08,1994.08,0,城市规划与环境管理研究中心,Centre for Urban Planning and Environmental Management,访问学者，合作研究,"Visiting Scholar, Researcher"
+3903289,dwd_scholar_work_experience,990426s3,北京大学,2,2017.01,2019.01,0,,,博士后,Postdoctoral Fellow
+3883510,dwd_scholar_work_experience,9944x545,哈尔滨工业大学,2,2003.01,2004.09,0,,,讲师,Lecturer
+3602054,dwd_scholar_work_experience,99971ST2,中山大学,1,2018.01,,1,,,副教授,Associate Professor
+3716933,dwd_scholar_work_experience,99n53615,清华大学,2,2009.01,,1,自动化系,Department of Automation,副教授,Associate Professor
+4503,dwd_scholar_work_experience,9J6946893,北京大学,1,2012,,1,物理学院,School of Physics,教授,Professor
+1577674,dwd_scholar_work_experience,9K179677,复旦大学,1,2024,,1,,,博士后研究员,Postdoctoral fellow
+3696897,dwd_scholar_work_experience,9e5686C0,中国科学技术大学,1,2016.01,2017.08,0,,,博士后研究员,Postdoctoral Research Associates
+3503132,dwd_scholar_work_experience,9v6033z6,清华大学,2,2022,2023,0,材料学院,School of Materials Science and Engineering,副研究员,Associate Researcher
+3636036,dwd_scholar_work_experience,AV6254923,北京大学,2,2012.01,2017.07,0,心理学系,Department of Psychology,讲师,Lecturer
+4463528,dwd_scholar_work_experience,E230A135,威尔康奈尔医学院,2,2024,,1,神经科学系,Department of Neuroscience,教职,Faculty
+4463538,dwd_scholar_work_experience,E230A135,上海交通大学,12,2010,2012,0,计算机科学与工程系,Department of Computer Science and Engineering,研究助理,Research Assistant
+3675231,dwd_scholar_work_experience,Eo4798537,北京大学,4,2018.01,2021.01,0,,,博士后,Postdoctoral Researcher
+3861030,dwd_scholar_work_experience,H10988334,北京大学,1,2025.01,2026.01,0,,,博士后,Postdoc
+1127562,dwd_scholar_work_experience,H3458575,清华大学,1,2021.01,2023.01,0,,,博士后,Postdoc
+3586520,dwd_scholar_work_experience,LF5608373,浙江大学,3,2000,,1,,,博士生导师,Doctoral Supervisor
+3731389,dwd_scholar_work_experience,LR9647026,清华大学,1,2013,,1,经济管理学院金融系,"Department of Finance, School of Economics and Management",副教授,Associate Professor
+4247870,dwd_scholar_work_experience,N10852259,中国科学技术大学,7,1996.03,1998.01,0,力学与机械工程系,Department of Mechanics and Mechanical Engineering,研究生助教,Graduate Teaching Assistant
+3851034,dwd_scholar_work_experience,O11803570,北京大学,4,2025.03,,1,,,助理教授,Assistant Professor
+3582030,dwd_scholar_work_experience,P11057638,复旦大学,1,2024.01,,1,生命科学学院微生物学与免疫学系；复旦大学微生物组中心,"Department of Microbiology and Immunology, School of Life Sciences; Fudan University Microbiome Center",青年研究员，课题组长，博士生导师,"Young Research Fellow, Principal Investigator, Doctoral Supervisor"
+3508194,dwd_scholar_work_experience,PK5689823,复旦大学,4,2000.04,,1,基础医学院病理学系,"Department of Pathology, School of Basic Medical Sciences",教授、博士研究生导师,
+767475,dwd_scholar_work_experience,S91935c8,复旦大学,4,2025.07,,1,,,访问学者,Visiting Scholar
+3870625,dwd_scholar_work_experience,T12545738,上海交通大学,1,2020.01,2021.01,0,,,博士后,Postdoctoral Researcher
+3657304,dwd_scholar_work_experience,TG7721870,北京大学,5,2019.02,,1,生命科学学院,School of Life Sciences,博雅特聘教授,Boya Distinguished Professor
+3738370,dwd_scholar_work_experience,Uo8377823,上海交通大学,1,2021.03,,1,,,长聘教轨副教授,Tenure-Track Associate Professor
+3633736,dwd_scholar_work_experience,W5TO0096,浙江大学,3,2011.09,,1,,,教授,professor
+3895115,dwd_scholar_work_experience,Y12545756,上海交通大学,2,2022,,1,,,助理研究员,Assistant Researcher
+3656494,dwd_scholar_work_experience,Z7tKG872,上海交通大学,2,2014,2019,0,计算机系,Department of Computer Science,副研究员,Associate Researcher
+3593029,dwd_scholar_work_experience,a244M1sa,中国科学技术大学,1,2008.07,2010.08,0,,,博士后,Postdoctoral
+3759267,dwd_scholar_work_experience,a4471353,清华大学,2,1993,,1,自动化系,Department of Automation,教师,
+3494846,dwd_scholar_work_experience,a574183a,北京大学,1,2020,,1,,,研究员,Researcher
+3845177,dwd_scholar_work_experience,aS9346621,清华大学,1,2015,2017,0,工程物理系,Department of Engineering Physics,博士后,Postdoctoral Researcher
+3638013,dwd_scholar_work_experience,b4804471,上海交通大学,2,2005,2017,0,航空航天学院,School of Aeronautics and Astronautics,教授、博导,"Professor, Doctoral Supervisor"
+3516927,dwd_scholar_work_experience,b93r2271,中国科学技术大学,1,1999.04,,1,,,副教授,Associate Professor
+3596294,dwd_scholar_work_experience,c6j063T5,中山大学,1,2019.01,,1,计算机学院,School of Computer Science and Engineering,副教授,Associate Professor
+3621012,dwd_scholar_work_experience,d29406o2,浙江大学,5,2011.01,,1,农业与生物技术学院,College of Agriculture and Biotechnology,副教授、教授、博士生导师（现任生物技术研究所副所长）,"Associate Professor, Professor, Doctoral Supervisor (currently Deputy Director of Institute of Biotechnology)"
+3415352,dwd_scholar_work_experience,d3324292,上海交通大学,5,2014.01,2015.01,0,机械与动力工程学院机器人研究所,"Institute of Robotics, School of Mechanical Engineering",讲师，博导,"Lecturer, Doctoral Supervisor"
+3704158,dwd_scholar_work_experience,d36990291,上海交通大学,4,2017.01,2023.01,0,,,副教授,Associate Professor
+2617621,dwd_scholar_work_experience,e1220812,浙江大学,6,2024.08,,1,,,“百人计划”研究员,ZJU100 Young Professor
+3982101,dwd_scholar_work_experience,f12464318,清华大学,1,2022.09,,1,深圳国际研究生院,Shenzhen International Graduate School,硕士,master
+3536338,dwd_scholar_work_experience,f2x28811,哈尔滨工业大学,5,1999,,1,机电工程学院,School of Mechatronics Engineering,博士生导师,Doctoral Supervisor
+3405406,dwd_scholar_work_experience,f47476i8,复旦大学,1,1998.07,2000.02,0,物理系,Department of Physics,博士后,Postdoctoral Fellow
+3642830,dwd_scholar_work_experience,fc347824,上海交通大学,2,2014,2018,0,材料科学与工程学院,School of Materials Science and Engineering,助理研究员,Assistant Researcher
+3451118,dwd_scholar_work_experience,g755615a,清华大学,2,2000.06,2008.01,0,,,副教授,Associate Professor
+3432629,dwd_scholar_work_experience,h04Xl4z9,浙江大学,5,2020,,1,计算机科学与技术学院,College of Computer Science and Technology,百人计划研究员、博士生导师,Hundred Talents Program Researcher & Doctoral Supervisor
+3728569,dwd_scholar_work_experience,h17205681,哈尔滨工业大学,1,2009.07,2015.01,0,,,讲师、副教授,"Lecturer, Associate Professor"
+3728579,dwd_scholar_work_experience,h17205681,上海大学,11,2023.05,,1,管理学院管理科学与工程党支部,"Party Branch of Management Science and Engineering, School of Management",支部书记,Party Branch Secretary
+3609525,dwd_scholar_work_experience,h9o34261,上海交通大学,1,2021.08,,1,化学化工学院,School of Chemistry and Chemical Engineering,长聘教轨副教授,Tenure-Track Associate Professor
+3823867,dwd_scholar_work_experience,hp9346877,清华大学,2,2018.06,2024.09,0,核能与新能源技术研究院,Institute of Nuclear and New Energy Technology,副研究员,Associate Researcher
+2336062,dwd_scholar_work_experience,i10929746,中山大学,1,2020.01,,1,,,助理教授,Assistant Professor
+3616053,dwd_scholar_work_experience,iH6226165,清华大学,1,2020,2022,0,,,博士后,Postdoctoral Fellow
+3656164,dwd_scholar_work_experience,iU6585598,上海交通大学,1,2026.03,,1,生命科学技术学院,School of Life Sciences and Biotechnology,副研究员,Associate Researcher
+103200,dwd_scholar_work_experience,j0459311,哈尔滨工业大学,1,2008.01,2011.01,0,航天学院复合材料与结构研究所,"Center for Composite Materials and Structures, School of Astronautics",讲师,Lecturer
+3599372,dwd_scholar_work_experience,j10557213,复旦大学,4,2014,,1,物理系,Department of Physics,教授、博士生导师,Professor and Doctoral Supervisor
+3742995,dwd_scholar_work_experience,jl741804,上海交通大学,1,2018.07,2022.01,0,,,博士后,Postdoctoral Researcher
+3886513,dwd_scholar_work_experience,l10328d2,清华大学,1,2021.02,,1,,,长聘副教授,Tenured Associate Professor
+3593940,dwd_scholar_work_experience,l3994990,中山大学,3,2018.01,2024.01,0,,,副教授,Associate Professor
+3722883,dwd_scholar_work_experience,l62e8263,浙江大学,1,2014.07,2018.01,0,生命科学学院植物所,"Institute of Plant Science, College of Life Sciences",助理研究员,Assistant Researcher
+3450128,dwd_scholar_work_experience,m013y214,哈尔滨工业大学,6,1989.01,1993.03,0,金属材料及工艺系,Department of Metallic Materials and Processing,教授,Professor
+3746585,dwd_scholar_work_experience,m08979w8,北京大学,1,1983,1997,0,数学力学系,Department of Mathematics and Mechanics,教授,Professor
+32769,dwd_scholar_work_experience,m860047o,清华大学,4,2012.01,2012.01,0,精密仪器与机械学系,Department of Precision Instruments and Mechanology,副研究员,Associate Researcher
+3837222,dwd_scholar_work_experience,n3D9n168,复旦大学,1,2021.07,2023.06,0,,,博士后研究员,Postdoctoral Researcher
+3551722,dwd_scholar_work_experience,p0764w88,清华大学,1,2009.07,,1,工程物理系,Department of Engineering Physics,教授,Professor
+3492866,dwd_scholar_work_experience,pd927202,清华大学,3,2013.01,2019.06,0,机械工程系,Department of Mechanical Engineering,副研究员,Associate Researcher
+3658544,dwd_scholar_work_experience,po060599,清华大学,6,2000,,1,应用超导研究中心,Center for Applied Superconductivity,主任,
+3955658,dwd_scholar_work_experience,q158343c,浙江大学,3,2020.07,2022.07,0,公共卫生学院,School of Public Health,博士后研究员,Postdoctoral Fellow / Postdoc Researcher
+3775788,dwd_scholar_work_experience,r5733817,清华大学,2,2016.01,2020.01,0,集成电路学院,School of Integrated Circuits,工程师,Engineer
+3501025,dwd_scholar_work_experience,r9414842,清华大学,2,2003.01,2016.01,0,机械工程系,Department of Mechanical Engineering,副研究员,Associate Researcher
+3419843,dwd_scholar_work_experience,rv011316,清华大学,7,2021.03,2022.01,0,生物医药高等研究院,Institute of Biomedicine,院长,Dean
+3599862,dwd_scholar_work_experience,sS8007685,哈尔滨工业大学,3,2006.01,2012.01,0,航天学院微电子系,"Department of Microelectronics, School of Astronautics",副教授,Associate Professor
+3980431,dwd_scholar_work_experience,t3015665,清华大学,3,2008.01,2014.09,0,基础工业训练中心,Fundamental Industry Training Center,高级工程师，金工实验室副主任,"Senior Engineer, Deputy Director of Metalworking Laboratory"
+3093549,dwd_scholar_work_experience,t4874904,中国科学技术大学,4,2010.07,,1,,,副教授,Associate Professor
+3475917,dwd_scholar_work_experience,u3935g38,北京大学,6,1999.06,,1,地表过程分析与模拟教育部重点实验室,MOE Key Laboratory for Earth Surface Processes,副主任,Deputy Director
+3672846,dwd_scholar_work_experience,w10700756,中山大学,1,2026,,1,,,副教授,Associate Professor
+3578042,dwd_scholar_work_experience,w580172t,哈尔滨工业大学,5,2002,2003,0,计算机信息网络中心,Computer Information Network Center,主任,Director
+3449098,dwd_scholar_work_experience,w814247b,上海交通大学,7,2021.01,2025.03,0,,,系主任,Department Chair
+3799547,dwd_scholar_work_experience,x0117613,清华大学,2,2013.01,2025.01,0,核研院,Institute of Nuclear and New Energy Technology,副研究员 博士生导师,Associate Researcher and Doctoral Supervisor
+3735000,dwd_scholar_work_experience,x5170652,清华大学,1,2019.01,2021.01,0,,,博士后研究员,Postdoctoral Researcher
+3526245,dwd_scholar_work_experience,xy9560834,清华大学,3,2013,2016,0,电子工程系,Department of Electronic Engineering,党委研究生工作组组长,Head of Graduate Working Group of Department Party Committee
+3616325,dwd_scholar_work_experience,y11865924,上海交通大学,4,2024,,1,材料科学与工程学院,School of Materials Science and Engineering,副研究员,Associate Researcher
+3714685,dwd_scholar_work_experience,y26v3678,中国科学技术大学,3,1996.07,2006.07,0,北京研究生院,Beijing Graduate School,助教、讲师、副研究员,"Teaching Assistant, Lecturer, Associate Research Fellow"
+3632896,dwd_scholar_work_experience,y66020968,清华大学,4,2016,2024,0,生命科学学院,School of Life Sciences,助理教授,Assistant Professor
+2115935,dwd_scholar_work_experience,z2492496,复旦大学,2,2018.07,2019.01,0,物理系,Department of Physics,研究助理,Research Assistant
+scholar:010813899,dwd_scholar,010813899,德克萨斯大学西南医学中心,99,,,1,,,现任学者,Current Affiliation
+scholar:04310p67,dwd_scholar,04310p67,中国科学院微电子研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:052934o7,dwd_scholar,052934o7,格兰富集团,99,,,1,,,现任学者,Current Affiliation
+scholar:072ou317,dwd_scholar,072ou317,南京农业大学,99,,,1,植物免疫重点实验室,,现任学者,Current Affiliation
+scholar:0758R5p8,dwd_scholar,0758R5p8,吉林大学,99,,,1,材料科学与工程学院,,现任学者,Current Affiliation
+scholar:0k55z322,dwd_scholar,0k55z322,华东理工大学,99,,,1,化学与分子工程学院,,现任学者,Current Affiliation
+scholar:149441z9,dwd_scholar,149441z9,上海海洋大学,99,,,1,食品学院,,现任学者,Current Affiliation
+scholar:19107z3v,dwd_scholar,19107z3v,陕西师范大学,99,,,1,物理学与信息技术学院,,现任学者,Current Affiliation
+scholar:215432C3,dwd_scholar,215432C3,浙江科技学院,99,,,1,,,现任学者,Current Affiliation
+scholar:2521511z,dwd_scholar,2521511z,西安交通大学,99,,,1,化学工程与技术学院,,现任学者,Current Affiliation
+scholar:265tz596,dwd_scholar,265tz596,北京量子信息科学研究院,99,,,1,,,现任学者,Current Affiliation
+scholar:294r114F,dwd_scholar,294r114F,加州大学伯克利分校,99,,,1,,,现任学者,Current Affiliation
+scholar:2K511799,dwd_scholar,2K511799,芒斯特理工大学,99,,,1,,,现任学者,Current Affiliation
+scholar:2b59r165,dwd_scholar,2b59r165,西安交通大学,99,,,1,材料科学与工程学院金属材料强度国家重点实验室,,现任学者,Current Affiliation
+scholar:344n1899,dwd_scholar,344n1899,青海大学,99,,,1,农牧学院,,现任学者,Current Affiliation
+scholar:3q5ncg47,dwd_scholar,3q5ncg47,北京科学智能研究院,99,,,1,,,现任学者,Current Affiliation
+scholar:3y30f676,dwd_scholar,3y30f676,中国科学院电工研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:40m31704,dwd_scholar,40m31704,内蒙古大学,99,,,1,生命科学学院,,现任学者,Current Affiliation
+scholar:42PTm231,dwd_scholar,42PTm231,李政道研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:43565e13,dwd_scholar,43565e13,中国农业大学,99,,,1,理学院,,现任学者,Current Affiliation
+scholar:454c0954,dwd_scholar,454c0954,澳门大学,99,,,1,,,现任学者,Current Affiliation
+scholar:458w9896,dwd_scholar,458w9896,DENSsolutions,99,,,1,,,现任学者,Current Affiliation
+scholar:4611303w,dwd_scholar,4611303w,中国矿业大学,99,,,1,材料与物理学院,,现任学者,Current Affiliation
+scholar:4749934t,dwd_scholar,4749934t,西安交通大学,99,,,1,计算机科学与技术学院,,现任学者,Current Affiliation
+scholar:5254w064,dwd_scholar,5254w064,东南大学,99,,,1,交通学院,,现任学者,Current Affiliation
+scholar:535g9545,dwd_scholar,535g9545,北京师范大学,99,,,1,环境与生态前沿交叉研究院,,现任学者,Current Affiliation
+scholar:658719f8,dwd_scholar,658719f8,深圳大学,99,,,1,,,现任学者,Current Affiliation
+scholar:679vMbq8,dwd_scholar,679vMbq8,卡内基梅隆大学,99,,,1,,,现任学者,Current Affiliation
+scholar:6968o482,dwd_scholar,6968o482,北京航空航天大学,99,,,1,自动化科学与电气工程学院,,现任学者,Current Affiliation
+scholar:70e97484,dwd_scholar,70e97484,北京工业大学,99,,,1,机械与能源工程学院,,现任学者,Current Affiliation
+scholar:711929677,dwd_scholar,711929677,巴塞罗那大学,99,,,1,宇宙科学研究所,,现任学者,Current Affiliation
+scholar:737507t9,dwd_scholar,737507t9,利物浦大学,99,,,1,,,现任学者,Current Affiliation
+scholar:73w6l136,dwd_scholar,73w6l136,北京工业大学,99,,,1,材料科学与工程学院,,现任学者,Current Affiliation
+scholar:7791b290,dwd_scholar,7791b290,东南大学,99,,,1,生命科学与技术学院,,现任学者,Current Affiliation
+scholar:7m66l718,dwd_scholar,7m66l718,北京师范大学,99,,,1,教育学部教育管理学院,,现任学者,Current Affiliation
+scholar:81R68036,dwd_scholar,81R68036,皖西学院,99,,,1,,,现任学者,Current Affiliation
+scholar:8749g3x0,dwd_scholar,8749g3x0,中国地质大学（北京）,99,,,1,材料科学与工程学院,,现任学者,Current Affiliation
+scholar:8955l25n,dwd_scholar,8955l25n,中国科学院,99,,,1,物理研究所,,现任学者,Current Affiliation
+scholar:8c93627y,dwd_scholar,8c93627y,合肥工业大学,99,,,1,卓越工程师学院,,现任学者,Current Affiliation
+scholar:8rDY343n,dwd_scholar,8rDY343n,武汉大学,99,,,1,数学与统计学院信息与计算科学系,,现任学者,Current Affiliation
+scholar:91253c11,dwd_scholar,91253c11,元宇宙平台公司,99,,,1,,,现任学者,Current Affiliation
+scholar:916810z2,dwd_scholar,916810z2,中国科学技术大学,99,,,1,,,现任学者,Current Affiliation
+scholar:91z8n530,dwd_scholar,91z8n530,鹍远生物,99,,,1,,,现任学者,Current Affiliation
+scholar:990426s3,dwd_scholar,990426s3,北京科技大学,99,,,1,钢铁共性技术协同创新中心,,现任学者,Current Affiliation
+scholar:9e5686C0,dwd_scholar,9e5686C0,马克斯·普朗克光科学研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:9v6033z6,dwd_scholar,9v6033z6,中国科学院物理研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:E230A135,dwd_scholar,E230A135,康奈尔大学,99,,,1,电气与计算机工程系,,现任学者,Current Affiliation
+scholar:Eo4798537,dwd_scholar,Eo4798537,中国科学院国家天文台,99,,,1,,,现任学者,Current Affiliation
+scholar:H10988334,dwd_scholar,H10988334,兰州大学,99,,,1,,,现任学者,Current Affiliation
+scholar:LF5608373,dwd_scholar,LF5608373,浙江大学生物质化工教育部重点实验室,99,,,1,,,现任学者,Current Affiliation
+scholar:N10852259,dwd_scholar,N10852259,桑迪亚国家实验室,99,,,1,,,现任学者,Current Affiliation
+scholar:O11803570,dwd_scholar,O11803570,约翰内斯·古腾堡-美因茨大学,99,,,1,,,现任学者,Current Affiliation
+scholar:S91935c8,dwd_scholar,S91935c8,香港中文大学,99,,,1,,,现任学者,Current Affiliation
+scholar:W5TO0096,dwd_scholar,W5TO0096,浙江大学医学院,99,,,1,,,现任学者,Current Affiliation
+scholar:a244M1sa,dwd_scholar,a244M1sa,安徽大学,99,,,1,,,现任学者,Current Affiliation
+scholar:aS9346621,dwd_scholar,aS9346621,四川大学,99,,,1,物理学院,,现任学者,Current Affiliation
+scholar:f47476i8,dwd_scholar,f47476i8,暨南大学,99,,,1,物理与光电工程学院,,现任学者,Current Affiliation
+scholar:iH6226165,dwd_scholar,iH6226165,中国石油大学（华东）,99,,,1,材料科学与工程学院,,现任学者,Current Affiliation
+scholar:l3994990,dwd_scholar,l3994990,华东师范大学,99,,,1,,,现任学者,Current Affiliation
+scholar:n3D9n168,dwd_scholar,n3D9n168,南京航空航天大学,99,,,1,物理学院,,现任学者,Current Affiliation
+scholar:q158343c,dwd_scholar,q158343c,兰州大学,99,,,1,公共卫生学院,,现任学者,Current Affiliation
+scholar:w580172t,dwd_scholar,w580172t,国家计算机网络应急技术处理协调中心,99,,,1,,,现任学者,Current Affiliation
+scholar:x5170652,dwd_scholar,x5170652,中国科学院力学研究所,99,,,1,,,现任学者,Current Affiliation
+scholar:y26v3678,dwd_scholar,y26v3678,合肥综合性国家科学中心人工智能研究院,99,,,1,,,现任学者,Current Affiliation
+scholar:z2492496,dwd_scholar,z2492496,卡尔斯鲁厄理工学院,99,,,1,物理研究所,,现任学者,Current Affiliation
