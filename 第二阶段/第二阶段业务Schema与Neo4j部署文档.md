@@ -201,6 +201,10 @@ RETURN p
 LIMIT 30;
 ```
 
+**实测可视化效果截图**：
+
+![清华大学专家任职图谱效果](./images/neo4j-demo-tsinghua.jpg)
+
 ### 4. 业务核心：单节点间接关系查询（2 跳同机构同事）
 ```cypher
 MATCH (s1:Scholar)-[r1:WORKED_AT]->(o:Organization)<-[r2:WORKED_AT]-(s2:Scholar)
