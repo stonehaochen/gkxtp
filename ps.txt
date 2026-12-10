@@ -1,0 +1,2 @@
+NAME                  IMAGE          COMMAND                   SERVICE   CREATED          STATUS          PORTS
+compose-gkxtp-web-1   nginx:alpine   "/docker-entrypoint.…"   web       14 minutes ago   Up 13 minutes   0.0.0.0:8081->80/tcp, [::]:8081->80/tcp
