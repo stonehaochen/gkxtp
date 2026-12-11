@@ -115,8 +115,8 @@ docker compose ps
 docker compose logs -f neo4j
 ```
 
-- **Neo4j Browser（可视化界面）**：`http://localhost:7474`
-- **Bolt 连接地址**：`bolt://localhost:7687`
+- **Neo4j Browser（可视化界面）**：`http://localhost:7473`（容器内 7474，宿主机映射为 7473）
+- **Bolt 连接地址**：`bolt://localhost:7688`（容器内 7687，宿主机映射为 7688）
 - **默认账号 / 密码**：`neo4j` / `Gkxtp@2026`
 
 ### 3. 导入图谱数据（两种方式）
@@ -164,14 +164,14 @@ docker compose down
 docker compose down && rm -rf data logs && docker compose up -d
 ```
 
-- **端口冲突**：若本机 `7474` 或 `7687` 已被占用，修改 `docker-compose.yml` 中的左侧宿主机端口（如 `"17474:7474"`、`"17687:7687"`），并同步设置环境变量 `NEO4J_URI=bolt://localhost:17687`。
+- **端口冲突**：当前 `docker-compose.yml` 已将宿主机端口映射为 `7473/7688`（避开服务器上其他 Neo4j 实例占用的 7474/7687）；如仍冲突，可继续修改左侧宿主机端口，并同步设置环境变量 `NEO4J_URI=bolt://localhost:<bolt端口>`。
 - **首次启动较慢**：首次执行 `docker compose up -d` 会拉取约 340MB 的 `neo4j:5.26-community` 镜像并初始化数据库；`import_graph.py` 内置了 90 秒自动等待就绪逻辑，无需手动重试。
 
 ---
 
 ## 四、现场演示常用 Cypher 查询（12月13日里程碑）
 
-打开 `http://localhost:7474` 登录后，可直接复制以下 Cypher 执行：
+打开 `http://localhost:7473` 登录后，可直接复制以下 Cypher 执行：
 
 ### 1. 查看图谱规模（节点与关系数量）
 ```cypher
@@ -245,3 +245,56 @@ WHERE w.id = <替换为Neo4j查出的record_id>;
 ```
 
 核对专家姓名、机构名称、职位、起止时间是否完全一致即可通过验收。
+
+---
+
+## 六、蓝白主题前端可视化页面（webapp/）
+
+除 Neo4j Browser 外，项目自带一个 **蓝白配色** 的自研前端页面，以"单节点间接关系洞察"为核心交互，比 Neo4j Browser 更贴合业务演示场景。
+
+### 1. 页面功能
+
+| 区域 | 内容 |
+| :--- | :--- |
+| 顶部统计卡 | 专家数 / 机构数 / 任职关系数 / 跨机构桥接专家数（实时查询 Neo4j） |
+| 关系网络图 | ECharts 力导图：中心专家（深蓝大节点）→ 任职机构（白底蓝圈）→ 同机构间接同事（蓝实心，大小按 H 指数）；支持 1 跳 / 2 跳切换、缩放、拖拽、悬停查看职位与时间段 |
+| 专家检索 | 支持中 / 英文姓名模糊搜索，默认按 H 指数降序展示榜单 |
+| 专家详情卡 | H 指数 / 论文数 / 引用数、简介、任职经历时间线（含在职标记） |
+| 间接关系列表 | 2 跳同机构同事（可点击切换中心节点） |
+| 跨机构桥接路径 | 4 跳间接人脉路径链：核心专家 → 机构1 → 桥接专家 → 机构2 → 间接目标专家 |
+| Cypher 查询控制台 | 页面内直接编写运行 Cypher 查询两类实体关系：预设示例查询、Ctrl+Enter 运行、结果表格展示；返回节点/路径时自动渲染为子图；只读模式（写入被拒绝） |
+| 机构专家数 Top 10 | 榜单 + 比例条，点击查看机构全部成员 |
+
+页面整体效果：
+
+![webapp 页面总览](./images/webapp-overview.png)
+
+### 2. 启动方式
+
+```bash
+# 前置：Neo4j 容器已启动（docker compose up -d）且已完成图谱导入
+cd 第二阶段/neo4j-demo
+
+# 首次运行安装依赖（服务器 Python 受 PEP 668 管理时需加 --break-system-packages）
+pip3 install --user -r webapp/requirements.txt
+
+# 启动（默认端口 8765，可通过 WEBAPP_PORT 环境变量修改）
+python3 webapp/app.py
+
+# 浏览器打开
+# http://localhost:8765
+```
+
+### 3. REST API 一览
+
+| 接口 | 说明 |
+| :--- | :--- |
+| `GET /api/stats` | 图谱规模统计 + 机构成员数 Top 10 |
+| `GET /api/scholars?q=&limit=` | 按中 / 英文姓名模糊检索专家 |
+| `GET /api/scholar/{scholar_id}` | 专家画像（指标 + 简介 + 任职经历） |
+| `GET /api/scholar/{scholar_id}/network?depth=1\|2` | 单节点关系网络（depth=2 含同机构间接同事） |
+| `GET /api/scholar/{scholar_id}/indirect4` | 4 跳跨机构桥接间接人脉路径 |
+| `GET /api/org/{org_key}/scholars` | 某机构下的专家任职列表 |
+| `POST /api/cypher` | 只读 Cypher 查询，返回表格数据 + 图子结构（供控制台使用） |
+
+> 连接配置通过环境变量覆盖：`NEO4J_URI`（默认 `bolt://localhost:7688`）、`NEO4J_USER`、`NEO4J_PASSWORD`、`WEBAPP_PORT`。

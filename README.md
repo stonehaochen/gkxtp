@@ -21,6 +21,10 @@
 │       ├── .env.example                      # 环境变量模板
 │       ├── extract_data.py                   # 从 MySQL gkx 库抽取高完整度闭合子集
 │       ├── import_graph.py                   # 导入 Neo4j + Cypher 查询 + MySQL 核对
+│       ├── webapp/                           # 蓝白主题前端可视化（Flask + ECharts）
+│       │   ├── app.py                        # 图谱查询 REST API + 静态页面托管
+│       │   ├── requirements.txt
+│       │   └── static/                       # index.html / css / js / 本地 echarts
 │       └── import/                           # 已抽取好的 CSV（265 专家 / 71 机构 / 335 关系）
 └── 第三阶段/                                  # 预留（真实业务全量图谱构建）
 ```
@@ -31,6 +35,8 @@
 
 完整说明与 Schema 设计请查看：[第二阶段/第二阶段业务Schema与Neo4j部署文档.md](第二阶段/第二阶段业务Schema与Neo4j部署文档.md)
 
+前端可视化页面的改动清单与快速使用指南：[第二阶段/前端页面改动说明与快速使用指南.md](第二阶段/前端页面改动说明与快速使用指南.md)
+
 ```bash
 # 1. 进入第二阶段 Neo4j Demo 目录并启动数据库
 cd 第二阶段/neo4j-demo
@@ -40,9 +46,14 @@ docker compose up -d
 uv run --with neo4j --with pymysql python3 import_graph.py
 
 # 3. 浏览器打开 Neo4j Browser 查看图谱
-#    地址: http://localhost:7474
+#    地址: http://localhost:7473
 #    账号: neo4j
 #    密码: Gkxtp@2026
+
+# 4. 启动蓝白主题前端可视化页面（推荐）
+pip3 install --user --break-system-packages -r webapp/requirements.txt   # 首次运行安装依赖
+python3 webapp/app.py
+#    浏览器打开: http://localhost:8765
 ```
 
 如需连接课程 MySQL 源库重新抽数或执行源库回查核对：
