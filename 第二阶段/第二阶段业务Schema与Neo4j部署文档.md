@@ -15,6 +15,11 @@
 ### 2. 基于 MySQL 数据完整度的选型依据
 对 `gkx` 库（MySQL 8.0）的实测探查表明：
 - 人才域核心表（`dwd_scholar`、`dwd_scholar_coauthor`、`dwd_scholar_paper_relation`、`dwd_scholar_work_experience`、`dwd_scholar_education_background`）共用统一主键 `scholar_id`。
+  * `dwd_scholar` —— 专家基本信息主表
+  * `dwd_scholar_coauthor` —— 合著关系（coauthor 就是"合著者"）
+  * `dwd_scholar_paper_relation` —— 专家-论文关联
+  * `dwd_scholar_work_experience` —— 工作经历
+  * `dwd_scholar_education_background` —— 教育经历
 - 由于测试库各表为独立抽样（跨表关联命中率约 10%），**必须采用“先内连接筛选高完整度闭合子集，再入图”的策略**，确保每个入图节点和关系在 MySQL 源库中都能 100% 溯源核对。
 - 方向 2（科技单节点间接关系）能够天然整合学者合作、机构任职、高校求学等多维路径，最能体现图数据库（Neo4j）多跳路径遍历的优势。
 
