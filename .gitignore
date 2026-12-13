@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 敏感配置（包含真实数据库密码）
+.env
+*.env
+!.env.example
+
+# Neo4j 运行时数据与日志（不提交到仓库）
+第二阶段/neo4j-demo/data/
+第二阶段/neo4j-demo/logs/
