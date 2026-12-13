@@ -12,8 +12,10 @@
 ├── 第一阶段/
 │   ├── 第一阶段介绍.md
 │   ├── 第一阶段部署指南.md
-│   └── docker-demo/
-│       └── docker-compose.yml
+│   └── docker-gkxtp/
+│       ├── docker-compose.yml
+│       ├── log.txt			    # docker compose 实验运行日志
+│       └── ps.txt			    # 容器进程记录
 ├── 第二阶段/
 │   ├── 第二阶段业务Schema与Neo4j部署文档.md   # 业务分析、Schema 设计、部署与 Cypher 核验指南
 │   └── neo4j-demo/
