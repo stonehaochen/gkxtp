@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科技专家知识图谱 · 单节点间接关系洞察</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <!-- 顶栏 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="5" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/>
+            <path d="M10.8 7.1 6.2 15.9M13.2 7.1 17.8 15.9M7.6 18h8.8"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>科技专家知识图谱</h1>
+          <span>Scholar–Organization · 单节点间接关系洞察</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span id="conn-status" class="status-chip status-loading"><i class="dot"></i>连接中…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- 统计卡片 -->
+    <section class="stats-row" id="stats-row">
+      <div class="stat-tile"><div class="stat-label">科技专家 Scholar</div><div class="stat-value" data-stat="scholars">–</div></div>
+      <div class="stat-tile"><div class="stat-label">机构 Organization</div><div class="stat-value" data-stat="organizations">–</div></div>
+      <div class="stat-tile"><div class="stat-label">任职关系 WORKED_AT</div><div class="stat-value" data-stat="relations">–</div></div>
+      <div class="stat-tile stat-tile-accent"><div class="stat-label">跨机构桥接专家</div><div class="stat-value" data-stat="bridges">–</div></div>
+    </section>
+
+    <section class="layout">
+      <div class="left-col">
+      <!-- 图谱主区 -->
+      <div class="card graph-card">
+        <div class="card-head">
+          <h2 class="card-title">关系网络图</h2>
+          <div class="graph-controls">
+            <div class="legend">
+              <span class="legend-item"><span class="glyph glyph-scholar"></span>科技专家</span>
+              <span class="legend-item"><span class="glyph glyph-org"></span>机构 / 高校</span>
+              <span class="legend-item"><span class="glyph glyph-other"></span>其他</span>
+            </div>
+            <div class="seg" id="depth-seg" role="tablist" aria-label="关系深度">
+              <button class="seg-btn active" data-depth="2" role="tab" aria-selected="true">2 跳(含间接同事)</button>
+              <button class="seg-btn" data-depth="1" role="tab" aria-selected="false">1 跳(任职机构)</button>
+            </div>
+          </div>
+        </div>
+        <div class="graph-wrap">
+          <div id="graph" class="graph-canvas"></div>
+          <div id="graph-hint" class="graph-hint">搜索或点击右侧专家,查看 TA 的任职机构与同机构间接同事</div>
+        </div>
+        <div class="card-foot">
+          <span id="graph-summary" class="muted">滚轮缩放 · 拖拽平移 · 点击节点查看详情</span>
+        </div>
+      </div>
+
+      <!-- Cypher 查询控制台 -->
+      <div class="card cypher-card">
+        <div class="card-head">
+          <h2 class="card-title">Cypher 查询控制台</h2>
+          <div class="cypher-presets" id="cypher-presets"></div>
+        </div>
+        <div class="cypher-body">
+          <textarea id="cypher-input" rows="4" spellcheck="false"
+            placeholder="MATCH (s:Scholar)-[r:WORKED_AT]->(o:Organization) RETURN ... "></textarea>
+          <div class="cypher-actions">
+            <span class="muted">Ctrl / ⌘ + Enter 运行 · 只读查询(写入会被拒绝)</span>
+            <button id="cypher-run" class="btn-primary">运行查询</button>
+          </div>
+          <div id="cypher-error" class="cypher-error" hidden></div>
+          <div id="cypher-result" class="cypher-result" hidden>
+            <div id="cypher-summary" class="muted"></div>
+            <div class="cypher-table-wrap"><table id="cypher-table"></table></div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <!-- 侧栏 -->
+      <aside class="sidebar">
+        <!-- 检索 -->
+        <div class="card">
+          <div class="card-head"><h2 class="card-title">专家检索</h2></div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>
+            </svg>
+            <input id="search-input" type="search" placeholder="输入中 / 英文姓名,如 Wei / 张…" autocomplete="off">
+          </div>
+          <ul id="scholar-list" class="scholar-list" aria-label="专家列表"></ul>
+        </div>
+
+        <!-- 专家详情 -->
+        <div class="card detail-card" id="detail-card" hidden>
+          <div class="card-head">
+            <h2 class="card-title" id="detail-name">–</h2>
+            <span class="tag tag-blue" id="detail-tag">Scholar</span>
+          </div>
+          <div id="detail-body"></div>
+        </div>
+
+        <!-- 间接关系 -->
+        <div class="card" id="indirect-card" hidden>
+          <div class="card-head"><h2 class="card-title">间接关系 · 同机构同事(2 跳)</h2></div>
+          <ul id="indirect-list" class="indirect-list"></ul>
+        </div>
+
+        <!-- 4 跳路径 -->
+        <div class="card" id="path-card" hidden>
+          <div class="card-head"><h2 class="card-title">跨机构桥接路径(4 跳)</h2></div>
+          <ul id="path-list" class="path-list"></ul>
+        </div>
+
+        <!-- 机构榜 -->
+        <div class="card">
+          <div class="card-head"><h2 class="card-title">机构专家数 Top 10</h2></div>
+          <ul id="org-list" class="org-list"></ul>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="foot muted">
+      gkxtp · 2026 智谱深圳第二实习组 · 数据源:MySQL gkx 库高完整度闭合子集(dwd_scholar / dwd_scholar_work_experience)
+    </footer>
+  </main>
+
+  <script src="/static/vendor/echarts.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
