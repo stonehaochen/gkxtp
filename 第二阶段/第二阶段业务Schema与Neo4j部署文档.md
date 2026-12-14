@@ -176,7 +176,7 @@ docker compose down && rm -rf data logs && docker compose up -d
 
 ## 四、现场演示常用 Cypher 查询（12月13日里程碑）
 
-打开 `http://211.81.248.211:7475/` 登录后，可直接复制以下 Cypher 执行：
+打开 `http://211.81.248.211:7473/` 登录后，可直接复制以下 Cypher 执行：
 
 ### 1. 查看图谱规模（节点与关系数量）
 ```cypher
