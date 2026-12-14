@@ -203,7 +203,7 @@ LIMIT 20;
 ```cypher
 MATCH p = (s:Scholar)-[r:WORKED_AT]->(o:Organization {name_zh: '清华大学'})
 RETURN p
-LIMIT 30;
+LIMIT 5;
 ```
 
 **实测可视化效果截图**：
