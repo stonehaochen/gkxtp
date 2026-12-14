@@ -1,0 +1,663 @@
+record_id,source_t_id,source_table,scholar_id,org_key,seq_no,start_time,end_time,is_current,department_zh,department_en,degree_zh,degree_en,major_zh,major_en
+1356234,5081330,dwd_scholar_education_background,0011e464,南京大学,1,1988.08,1992.06,0,大地海洋科学系,"Department of Land, Ocean and Atmospheric Sciences",学士学位,Bachelor's Degree,经济地理学与城乡区域规划专业,Economic Geography and Urban-Rural Regional Planning
+54224,4308040,dwd_scholar_education_background,01318eL7,哈尔滨工业大学,3,2015.09,2019.07,0,,,信息与通信工程博士,PhD: Information and Communication Engineering,电子与信息工程,Electronics and Information Engineering
+2041519,5393920,dwd_scholar_education_background,016va017,清华大学,1,2015.09,2020.06,0,,,医学博士、哲学博士（医学院）,"MD, PhD (Faculty of Medicine)",医学系,Department of Medicine
+979415,4871910,dwd_scholar_education_background,0188zza1,中国科学院大学,1,2014.09,2019.06,0,,,,,,
+2594292,5805510,dwd_scholar_education_background,025943d1,浙江大学,2,2009.09,2015.03,0,,,工学博士,Doctor of Engineering,材料科学与工程,Materials Science and Engineering
+2669188,5880550,dwd_scholar_education_background,02691w33,香港理工大学,1,2014.01,2017.03,0,,,哲学博士（双学位）,PhD (Dual Degree),,
+2686140,5833870,dwd_scholar_education_background,03441V65,清华大学,1,,1989,0,,,学士,Bachelor,计算机系,Department of Computer Science
+2714054,5847440,dwd_scholar_education_background,036yc615,华中科技大学,1,2009.09,2014.06,0,,,工学博士,,材料加工工程,
+2958902,6050680,dwd_scholar_education_background,04310p67,东南大学,3,2005,2007,0,,,硕士,Master degree,物理电子学,Physical Electronics
+2814336,5965510,dwd_scholar_education_background,04d1x968,西南大学,3,2004.09,2007.01,0,心理学院,School of Psychology,博士,Doctor of Philosophy,基础心理学专业,Basic Psychology
+2779042,5946600,dwd_scholar_education_background,05141v10,东南大学,1,1986.04,1990.04,0,,,学士,Bachelor,,
+1683187,5234680,dwd_scholar_education_background,052934o7,科伦坡大学,1,2013.08,2015.06,0,,,环境管理硕士,Master of Environmental Management,,
+827660,4718940,dwd_scholar_education_background,053964d9,武汉大学,1,2018.09,2021.06,0,,,博士,Ph.D,水工结构工程,Hydraulic Structure Engineering
+3230314,6371200,dwd_scholar_education_background,055f2802,国立台湾海洋大学,1,,1994.06,0,,,工学学士,Bachelor of Engineering,港湾与河流工程,Harbor and River Engineering
+2027703,5462830,dwd_scholar_education_background,059t0449,南京大学,1,,,0,计算机科学与技术系,Department of Computer Science and Technology,博士,Doctor of Philosophy,计算机科学与技术,Computer Science and Technology
+2565624,5797780,dwd_scholar_education_background,065k38dV,浙江大学,1,1995.03,1998.03,0,计算机系,Department of Computer Science,工学博士,Ph.D.,计算机,Computer Science
+2624402,5703780,dwd_scholar_education_background,067pz957,同济大学,1,1988.09,1992.07,0,环境工程学院,School of Environmental Engineering,工学学士,Bachelor of Engineering,环境监测,Environmental Monitoring
+2607426,5812500,dwd_scholar_education_background,06e18hC7,华中科技大学,3,2003.09,2007.06,0,,,学士,Bachelor,生物技术,Biotechnology
+2608916,5813990,dwd_scholar_education_background,0703ol41,浙江大学,2,1990.09,1993.01,0,,,硕士,,电机工程,
+2741664,5854570,dwd_scholar_education_background,072767ue,浙江大学,3,,2007,0,,,博士,PhD,妇产科学,Obstetrics and Gynecology
+2211214,5515640,dwd_scholar_education_background,074a6w39,中国科学技术大学,2,2014.08,2020.01,0,,,博士,Ph.D.,精密机械与精密仪器,Precision Machinery and Precision Instrumentation
+1515029,5104050,dwd_scholar_education_background,08724n95,武汉大学,1,2010.09,2015.06,0,,School of Public Health,医学学士,Bachelor in Medicine,公共卫生,
+2733218,5728620,dwd_scholar_education_background,08c34192,北京航空航天大学,1,1999.09,2003.06,0,,,本科,Bachelor,飞行器动力工程,Aircraft Power Engineering
+2588265,5803580,dwd_scholar_education_background,08f61943,西南大学,2,2002.09,2005.07,0,,,硕士,Master,资源环境学院,College of Resources and Environment
+538717,4512540,dwd_scholar_education_background,094Q5512,南京大学,1,2007.09,2011.06,0,地理与海洋科学学院,School of Geography and Ocean Science,学士,Bachelor,,
+89994,4311400,dwd_scholar_education_background,09748p6v,北京航空航天大学,1,2015.09,2019.06,0,计算机科学与工程学院,School of Computer Science and Engineering,学士,BSc,,
+2629270,5817960,dwd_scholar_education_background,0981l272,天津大学,1,2010.09,2015.06,0,,,工学博士,,化工学院,
+2756134,5858800,dwd_scholar_education_background,09R7jW06,深圳大学,2,,2016,0,,,硕士,Master,光学工程,Optical Engineering
+2664228,5875590,dwd_scholar_education_background,09wc1617,北京大学,3,1989.09,1992.07,0,地理系,,博士研究生,,,
+2630710,5819400,dwd_scholar_education_background,0V6504325,中国科学技术大学,1,2004.09,2009.07,0,化学系,,博士,,,
+2630120,5818810,dwd_scholar_education_background,0d3936G6,武汉大学,4,2005.09,2009.06,0,,,学士,Bachelor,,
+377252,4550450,dwd_scholar_education_background,0e040223,格拉纳达大学,2,2017.09,,0,,,物理学硕士,Máster en Física,,
+2690670,5716800,dwd_scholar_education_background,0e443b27,清华大学,2,2001.09,2004.06,0,,,硕士,Master,电机系,Department of Electrical Engineering
+2706268,5843750,dwd_scholar_education_background,0k55z322,浙江大学,2,1998.09,2003.03,0,,,理学博士（硕博连读）,Doctor of Science (Combined Master's and Doctoral Program),化学,Chemistry
+2750308,5735470,dwd_scholar_education_background,0l84212i,中国科学院大学,2,2005.09,2010.07,0,,,博士,PhD,高分子化学与物理,Polymer Chemistry and Physics
+2599234,5766180,dwd_scholar_education_background,0m352910,南京大学,3,,1992,0,化学系,,博士研究生,,有机化学专业,
+2582563,5759750,dwd_scholar_education_background,0s46o832,北京大学,3,1978.09,1982.06,0,,,学士,,技术物理,
+2731438,5726840,dwd_scholar_education_background,0t25623s,中国科学院高能物理研究所,3,1994.09,1998.07,0,,,博士,Ph.D.,粒子天体物理,Particle Astrophysics
+1794794,5267690,dwd_scholar_education_background,0v435121,清华大学,1,2002.09,2006.07,0,,,学士,B.A.,新闻学,Journalism
+937059,4788620,dwd_scholar_education_background,1035762D,华中科技大学,1,2011.09,2015.06,0,物理学院,School of Physics,理学学士,bachelor of science,,
+2675616,5884930,dwd_scholar_education_background,103r7663,哈尔滨工业大学,3,2000.09,2003.01,0,,,管理学博士,Doctor of Management,管理学院（管理科学与工程）,School of Management (Management Science and Engineering)
+2659758,5825920,dwd_scholar_education_background,109m13b8,南京大学,2,1984.09,1987.07,0,,,硕士,Master,,
+2638442,5864140,dwd_scholar_education_background,111j94d9,湖南大学,2,2002.09,2006.06,0,材料科学与工程学院,,学士,,材料科学与工程,
+2651622,5867080,dwd_scholar_education_background,1120723a,南洋理工大学,3,2009.08,2014.01,0,,"Division of Chemistry and Biological Chemistry, School of Physical and Mathematical Sciences",博士,PhD,,
+2820412,6008450,dwd_scholar_education_background,11274e47,剑桥大学,4,1999,2004,0,,,博士,PhD,法学,Law
+930365,4815220,dwd_scholar_education_background,112q5598,天津大学,2,2016.09,2018.01,0,,,硕士,Master's,环境工程,Environmental Engineering
+2627200,5704530,dwd_scholar_education_background,11319c5d,浙江大学,2,2004.09,2009.01,0,,,博士学位,Ph.D.,,
+2728834,5851980,dwd_scholar_education_background,11x21032,哈尔滨工业大学,2,1997.09,2003.07,0,,,硕士,Master,,
+2857854,6017220,dwd_scholar_education_background,1243l516,北京航空航天大学,2,,2002,0,,,学士,,飞行器动力工程（航天）,
+2648608,5713650,dwd_scholar_education_background,12574H8A,西安交通大学,2,2005.09,2009.01,0,,,博士,PhD,能源与动力工程学院,School of Energy and Power and Engineering
+2617694,5699120,dwd_scholar_education_background,12959x64,武汉大学,1,1990.09,1994.06,0,,,理学学士,B.S,生物化学,Biochemistry
+2848656,5979350,dwd_scholar_education_background,12u239x9,中国科学院沈阳自动化研究所,2,2001.09,2007.05,0,,,博士,Ph.D.,,
+1532276,5162240,dwd_scholar_education_background,130174f8,海军航空大学,1,2003.09,2007.06,0,,,本科,BS,机械工程,Mechanical Engineering
+3438889,6568580,dwd_scholar_education_background,13130Ak6,Universidad Autónoma de Madrid,2,,1992,0,,,,Doctor en Física,,Física
+8683,4297150,dwd_scholar_education_background,132n15f5,华中科技大学,1,2013.09,2018.09,0,,,博士,Ph.D.,船舶与海洋工程,Naval archetecture and ocean engineering
+2744034,5856940,dwd_scholar_education_background,135r7b17,浙江大学,1,1982.09,1982.09,0,,,学士,,化学工程专业,
+2642972,5823470,dwd_scholar_education_background,14v06511,西安交通大学,3,2005.09,2009.01,0,,,博士,PhD,理科,Science
+1130619,4948350,dwd_scholar_education_background,14x08241,中国地质大学(武汉),1,2003.09,2007.07,0,,,学士,Bachelor's Degree,土木工程(工程地质方向),Civil Engineering (Engineering Geology Direction)
+1122302,4902210,dwd_scholar_education_background,155p6482,复旦大学,1,1992.09,1997.07,0,,,理学学士,B.S.,物理学,Physics
+2608706,5813780,dwd_scholar_education_background,15701vd7,浙江大学,2,1996.09,2000.07,0,,,博士,,土壤学,
+2730730,5905220,dwd_scholar_education_background,1584q59a,天津大学,3,1992.09,1996.06,0,机械工程系,Department of Mechanical Engineering,学士,Bachelor of Engineering,机械制造及其自动化,Mechanical Manufacturing and Automation
+2568914,5801070,dwd_scholar_education_background,15z05952,南京大学,2,,2007,0,,,博士学位,Doctoral degree,固体电子与微电子学,Solid State Electronics and Microelectronics
+70771,4371740,dwd_scholar_education_background,16849GK3,中国科学院,3,2007.09,2010.07,0,,,硕士学位,Master's degree,管理科学与工程,Management Science and Engineering
+2930064,6044370,dwd_scholar_education_background,16f59370,北京大学,1,,1963,0,,,学士,,数学与力学,
+19213,4361120,dwd_scholar_education_background,17258I2r,清华大学,2,1997,1999,0,,,硕士,Master,,
+2603668,5810790,dwd_scholar_education_background,172B241b,复旦大学,1,,2009.06,0,,,博士,,理学,
+2605850,5768700,dwd_scholar_education_background,173580r4,华南理工大学,2,2006.09,2009.06,0,,,博士,,,
+2714284,5847670,dwd_scholar_education_background,174m5k49,清华大学,1,1987.09,1991.07,0,,,理学学士和工学学士,,,
+2605450,5768300,dwd_scholar_education_background,178d09u7,贵州大学,2,1997.09,2000.06,0,,,硕士,Master's Degree,,
+2613054,5816080,dwd_scholar_education_background,17cm1973,东南大学,1,1993.09,1997.07,0,计算机科学与工程系,Department of Computer Science and Engineering,学士,Bachelor,计算机科学与工程,Computer Science and Engineering
+2679534,5831360,dwd_scholar_education_background,17f57u43,北京大学,1,,1967,0,,,,,,
+2720316,5900950,dwd_scholar_education_background,18505e59,哈尔滨工业大学,1,2000.09,2004.07,0,,,学士,Bachelor's Degree,环境工程,Environmental Engineering
+2749348,5734510,dwd_scholar_education_background,19107z3v,西北工业大学,2,2006,2010,0,,,学士,Bachelor,理学院,School of Science
+2744044,5856950,dwd_scholar_education_background,193413p5,西安交通大学,1,1987.09,1991.07,0,,,学士,Bachelor,机械系铸造专业,"Foundry, Department of Mechanical Engineering"
+2658330,5871740,dwd_scholar_education_background,193588m9,南京工学院,1,1978,1982,0,动力工程系,,工学学士,Bachelor of Engineering,发电厂及电力系统,Power Plant and Power System
+162489,4421030,dwd_scholar_education_background,19O3231m,清华大学,1,2010.09,2014.07,0,,,学士,Bachelor,电子工程,Electronic Engineering
+2657020,5870430,dwd_scholar_education_background,19x78m97,华东师范大学,2,1952.09,1953.07,0,化学系,,,,化学,Chemistry
+2689600,5837330,dwd_scholar_education_background,19y01804,南京大学,1,,2008,0,化学化工学院,,,,配位化学国家重点实验室,
+2421347,5682860,dwd_scholar_education_background,19z96191,中国科学技术大学,3,2016.08,2018.07,0,化学与材料科学学院,School of Chemistry and Material Science,博士,PhD,,
+1743498,5296050,dwd_scholar_education_background,1c9r9181,复旦大学,1,2008.09,2013.06,0,,,,,,
+2727244,5850390,dwd_scholar_education_background,1e189680,北京大学,4,,,0,,,博士学位,PhD,基础数学理学,Pure Mathematics
+2700376,5841960,dwd_scholar_education_background,1g6a4820,浙江大学,2,1989.09,1992.07,0,,,硕士,,材料科学与工程,
+2606706,5811780,dwd_scholar_education_background,1h8v6122,清华大学,3,,1996,0,,,理学博士,Doctor of Philosophy,物理化学,Physical Chemistry
+2835994,5928560,dwd_scholar_education_background,1l6943g2,美国华盛顿大学,4,2015,2016,0,城市规划与设计系,Department of Urban Design and Planning,访问学者,Visiting Scholar,,
+1725675,5243350,dwd_scholar_education_background,1n9851c5,东京大学,3,2000.04,2003.03,0,,,博士,Ph.D.,材料工程,Materials Engineering
+2639022,5819520,dwd_scholar_education_background,1o8d4159,天津大学,1,1984.09,1988.07,0,电子工程系,,学士,,半导体物理与器件,
+2538138,5791970,dwd_scholar_education_background,1q22t3nn,北京大学,1,2005.09,2009.07,0,,,学士,Bachelor's degree,工学,Engineering
+2627190,5704520,dwd_scholar_education_background,1r5223590,南开大学,1,2005.09,2008.06,0,化学学院,College of Chemistry,工学博士,Doctor of Engineering,材料物理与化学,Materials Physics and Chemistry
+33222,4367230,dwd_scholar_education_background,1ts49616,西安交通大学,2,,2000,0,,,博士,Ph.D.,机械工程,Mechanical Engineering
+1831752,5342160,dwd_scholar_education_background,1u79608p,中国科学院地质研究所,3,1994.09,1997.06,0,,,博士学位,,沉积室,
+870515,4846490,dwd_scholar_education_background,1u931175,华中科技大学,1,2014.09,2019.06,0,生命科学与技术学院,College of Life Science and Technology,博士,Dr.,,
+2596522,5807740,dwd_scholar_education_background,1x937N4t,西安交通大学,2,,2006,0,,,硕士,Master's Degree,,
+1372858,5084250,dwd_scholar_education_background,2027I251,浙江大学,1,2004.09,2008.06,0,,,学士,Bachelor,机械工程,Mechanical Engineering
+2648778,5713820,dwd_scholar_education_background,21162y1i,浙江大学,2,1984.01,1987.01,0,,,硕士,,,
+2692682,5718810,dwd_scholar_education_background,211e6494,上海交通大学,3,,2010,0,,,博士,,计算机应用专业,
+2578026,5758610,dwd_scholar_education_background,212f88e9,中国科学技术大学,2,2002.09,2005.07,0,,Department of Mechanics and Mechanical Engineering,硕士,Master of Science,固体力学,Solid Mechanics
+2585437,5802800,dwd_scholar_education_background,218e24xo,华中科技大学,2,2010,2010,0,,,学士,Bachelor's Degree,生物信息技术,Bioinformation Technology
+2615514,5772220,dwd_scholar_education_background,219i3113,北京师范大学,3,1994.09,1997.07,0,,,理学博士,,生态学,
+2688100,5835830,dwd_scholar_education_background,21j49435,中国科学技术大学,2,2013.09,2016.02,0,,,理学硕士,M.Sc.,国家同步辐射实验室,National Synchrotron Radiation Laboratory
+2184669,5512860,dwd_scholar_education_background,21vi1066,北京大学,1,,,0,环境科学与工程学院,College of Environmental Sciences and Engineering,理学博士,Ph.D,,
+10278,4354170,dwd_scholar_education_background,223e5188,天津大学,2,2016.08,2018.01,0,,,硕士,MS,环境工程,Environmental Engineering
+2732248,5727650,dwd_scholar_education_background,224107rK,清华大学,2,2008.08,2010.07,0,,,硕士,Master's degree,生物医学工程,Biomedical Engineering
+2595642,5806860,dwd_scholar_education_background,23ys2397,华中科技大学,3,1997.09,2001.01,0,,,博士,Doctor,生物医学工程专业,Biomedical Engineering
+2710514,5722300,dwd_scholar_education_background,24361js1,武汉大学,3,1995.09,1999.07,0,,,学士,Bachelor,计算数学及其应用软件专业,Computational Mathematics and Applied Software
+2284945,5524830,dwd_scholar_education_background,2450235c,南京大学,1,1992.09,1996.08,0,,,理学学士,Bachelor of Science,数学,Mathematics
+25572,4365390,dwd_scholar_education_background,2465d618,南开大学,3,2004,2007,0,化学学院,College of Chemistry,博士研究生,Doctoral Degree,,
+1597012,5213940,dwd_scholar_education_background,2473Y001,哈尔滨工业大学,1,2014.09,2018.06,0,材料科学与工程学院,School of Materials Science and Engineering,学士,Bachelor,,
+2628620,5705950,dwd_scholar_education_background,24b96241,华中科技大学,3,2005.09,2009.06,0,,,理学学士,Bachelor of Science,应用化学,Applied Chemistry
+1962739,5432940,dwd_scholar_education_background,256564t9,北京大学,1,1998.09,2001.08,0,,,博士,Ph.D.,生命科学学院,College of Life Sciences
+2742864,5855770,dwd_scholar_education_background,26354q03,浙江大学,1,1998.09,2002.06,0,,,学士,B.S.,,
+2744454,5857360,dwd_scholar_education_background,26q981lb,上海交通大学,2,2002.09,2009.04,0,,,工学博士,Doctor of Engineering,电子信息与电气工程学院,School of Electronic Information and Electrical Engineering
+2319236,5586430,dwd_scholar_education_background,2732u489,中国科学技术大学,2,2003.09,2008.07,0,地球和空间科学学院,School of Earth and Space Sciences,博士,PhD,,
+2633482,5777900,dwd_scholar_education_background,2745d3h8,清华大学,1,2006.09,2011.06,0,土木工程系,,工学博士,,,
+2758434,5942380,dwd_scholar_education_background,277180i5,清华大学,1,,1970,0,精密仪器系,Department of Precision Instruments,,,,
+1256331,5011680,dwd_scholar_education_background,2795645x,上海交通大学,2,,2010.01,0,,,硕士,Master,土木工程,Civil Engineering
+671981,4659490,dwd_scholar_education_background,294j0096,东京工业大学,2,2013.01,2016.01,0,,,博士,Doctor,环境科学与技术系,Department of Environmental Science and Technology
+2692392,5718520,dwd_scholar_education_background,294r114F,清华大学,2,,2004,0,,,博士,Ph.D.,电子工程,Electronic Engineering
+20501,4362400,dwd_scholar_education_background,29992k21,华中科技大学,1,,2000,0,,,本科,Bachelor's degree,,
+2575496,5756080,dwd_scholar_education_background,299P91l5,浙江大学,2,2009.09,2014.07,0,,,工学博士,Doctor of Engineering,固体力学,Solid Mechanics
+2930814,6045120,dwd_scholar_education_background,299v2k69,华中科技大学,2,1997.09,2000.01,0,,,工学博士,,物理电子学,
+2340084,5668540,dwd_scholar_education_background,2K511799,卡拉巴尔大学,1,2006,2010,0,,,理学学士（BSc）,Bachelors (BSc) in Applied Geophysics,应用地球物理学,Applied Geophysics
+9309,4353210,dwd_scholar_education_background,2Qb5619R,上海交通大学,3,2008.09,2012.01,0,,,博士,PhD,计算机,Computer Science and Engineering
+2806880,6003110,dwd_scholar_education_background,2X7489907,中国科学院广州地球化学研究所,2,2004.07,2010.07,0,,,博士,Doctor,地球化学,Geochemistry
+2571050,5752790,dwd_scholar_education_background,2b59r165,武汉钢铁学院,1,1992.09,1996.07,0,材料系,Department of Materials Science and Engineering,学士,Bachelor,,
+2586811,5761950,dwd_scholar_education_background,2cp633E6,复旦大学,1,2018,2023,0,,,博士,,,
+2616104,5772810,dwd_scholar_education_background,2g322412,东南大学,3,,1997,0,,,学士,Bachelor,工业管理工程,Industrial Management Engineering
+2678224,5830050,dwd_scholar_education_background,2g9139w6,浙江大学,3,1978.03,1982.01,0,材料科学与工程系,,学士,,,
+1358228,5025800,dwd_scholar_education_background,2l6y7856,哈尔滨工业大学,2,2015.03,2019.01,0,,,工学博士,PhD,,
+2632538,5707820,dwd_scholar_education_background,2n041678,哈尔滨建筑大学,2,1997,1999,0,,,硕士学位,Master's Degree,供热、供燃气、通风及空调工程,"Heating, Gas Supply, Ventilation and Air Conditioning Engineering"
+2628860,5817550,dwd_scholar_education_background,2o548924,哈尔滨工业大学,3,2012.09,2016.07,0,,,博士,PhD,动力机械及工程,Power Machinery and Engineering
+2634212,5778630,dwd_scholar_education_background,2o954462,清华大学,1,2003.08,2007.07,0,,,学士,Bachelor,土木工程系,Department of Civil Engineering
+22496,4356020,dwd_scholar_education_background,2x584b3b,复旦大学,2,2011.08,2014.08,0,,,硕士,Master,高分子科学,Macromolecular Science
+2599254,5766200,dwd_scholar_education_background,2zFB0541,浙江大学,2,1997,2000,0,,,硕士,M.S.,工程力学,Engineering Mechanics
+2614914,5771620,dwd_scholar_education_background,2zi19525,复旦大学,1,1992.09,1997.07,0,,,学士,Bachelor,遗传学,Genetics
+2609486,5814560,dwd_scholar_education_background,309x2294,清华大学,2,,2008,0,,,学士学位,Bachelor's degree,电气工程及其自动化,Electrical Engineering and Automation
+1608199,5217490,dwd_scholar_education_background,30M5929i,中国科学技术大学,1,,2005,0,少年班（00班）,Special Class for the Gifted Young (00 Class),理学学士,B.S.,物理学,Physics
+1844059,5278750,dwd_scholar_education_background,30s889Z6,清华大学,1,2007.08,2011.07,0,,,工学学士,B.E.,材料科学与工程,Materials Science and Engineering
+2760424,5985330,dwd_scholar_education_background,3159m962,西安交通大学,2,2002.09,2005.05,0,,,硕士,Master,,
+2599324,5766270,dwd_scholar_education_background,3176ID96,西安交通大学,3,2006.09,2010.06,0,,,理学博士,,凝聚态物理（电子显微镜学）,
+2592978,5764020,dwd_scholar_education_background,317b8t11,清华大学,1,1982.09,1987.07,0,化学系,Department of Chemistry,学士,Bachelor,,
+2614194,5817220,dwd_scholar_education_background,3180h541,南开大学,1,2003.09,2006.06,0,生命科学学院,,博士,,,
+2569660,5751400,dwd_scholar_education_background,318560s1,东南大学,2,2001.09,2004.03,0,,,硕士,Master,无线电工程系,Department of Radio Engineering
+430571,4559080,dwd_scholar_education_background,31898n7p,清华大学,1,,2003,0,生命科学与技术系，现生命科学学院,"Department of Biological Science and Technology, now School of Life Sciences",博士学位,Doctoral degree,,
+2850354,5932680,dwd_scholar_education_background,319b8246,北京大学,1,,,0,心理与认知科学学院,School of Psychological and Cognitive Sciences,博士,PhD,,
+2590275,5694230,dwd_scholar_education_background,31mh7112,中国科学院大学,3,2016.09,2019.06,0,,,理学博士,Doctor of Philosophy in Science,化学科学学院,School of Chemical Sciences
+2584337,5801700,dwd_scholar_education_background,31q2b465,西安交通大学,2,,1986,0,,,工学硕士,Master of Engineering,材料科学与工程,Materials Science and Engineering
+8303,4296790,dwd_scholar_education_background,3216791a,清华大学,3,2000.09,2004.07,0,,,博士,Doctoral Degree,固体力学,Solid Mechanics
+870895,4846860,dwd_scholar_education_background,3221333b,中国科学技术大学,3,1990.01,1993.05,0,,,博士,Ph.D,物理学,Physics
+2731538,5726940,dwd_scholar_education_background,327k453o,上海交通大学,1,2007.09,2014.09,0,,,博士(硕博连读),PhD,植物学,Botany
+2697206,5838790,dwd_scholar_education_background,328cu4l2,浙江大学,2,2001.09,2005.07,0,,,第二学位,,生物信息学,
+2588255,5803570,dwd_scholar_education_background,32sn4418,中山大学,1,1982.09,1986.07,0,,,学士,Bachelor,,
+2593368,5764410,dwd_scholar_education_background,32t347x1,中国科学技术大学,1,,2017.06,0,,,博士,,核能科学与工程,
+2601758,5697520,dwd_scholar_education_background,33510n7r,大连理工大学,1,2001.09,2004.09,0,,,博士学位,,环境工程,
+2911124,6086230,dwd_scholar_education_background,33931n78,中山大学,2,,2013,0,,,博士学位,PhD,数学（信息计算科学方向）,Mathematics (Information and Computing Science)
+2732938,5728340,dwd_scholar_education_background,33Gv4841,北京大学,3,,,0,,,,,,
+2679724,5831550,dwd_scholar_education_background,33t99248,北京大学,2,2006,2011,0,,,博士,PhD,构造地质学,Structural Geology
+1246490,5050690,dwd_scholar_education_background,3410389o,哈尔滨工业大学,1,2000.09,2004.07,0,物理系,Physics Department,理学学士,BSc,,
+2720796,5901430,dwd_scholar_education_background,3443015s,东南大学,2,1989.09,1992.04,0,,,硕士,Master,计算机系,Computer Science
+2746278,5731440,dwd_scholar_education_background,344r5335,北京师范大学,1,1995.09,1998.06,0,环境学院,,博士,,理学,
+403035,4567630,dwd_scholar_education_background,3493w189,北京师范大学,3,2008.09,2012.07,0,环境科学学院,School of Environmental Sciences,博士,PHD,,
+1248756,4965990,dwd_scholar_education_background,349443l7,东南大学,1,2005.09,2010.09,0,,,博士,PhD,化学与化工,Chemistry and Chemical Engineering
+9269,4353170,dwd_scholar_education_background,354469i4,哈尔滨工业大学,3,,1996,0,机器人研究所,Robotics Institute,博士学位,Doctoral Degree,,
+2569190,5750930,dwd_scholar_education_background,354e073h,南开大学,1,1985.09,1989.06,0,,,学士,BSc,化学（高分子专业）,Chemistry (Polymer)
+2591205,5695160,dwd_scholar_education_background,356lt424,南开大学,1,1999.09,2003.07,0,,,学士,Bachelor,化学,Chemistry
+2750238,5735400,dwd_scholar_education_background,358076uj,南京大学,1,1954.09,1958.06,0,,,学士,Bachelor,天文学,Astronomy
+2871280,6066870,dwd_scholar_education_background,359891d6,北京大学,1,,,0,,,博士,PhD,企业管理,Business Administration
+22833,4356350,dwd_scholar_education_background,35nz9900,西安交通大学,2,1997.09,1999.01,0,,,硕士学位,Master's Degree,制冷及低温工程,Refrigeration and Cryogenic Engineering
+2634422,5778840,dwd_scholar_education_background,35v1v832,美国迈阿密大学,3,1998.08,2002.01,0,,,博士,PhD,化学,Chemistry
+20744,4362640,dwd_scholar_education_background,362551p2,西安交通大学,2,2020.09,,1,,,博士,Ph.D.,机械工程,Mechanical Engineering
+2567884,5800040,dwd_scholar_education_background,3690v11l,浙江大学,1,1992.09,1996.07,0,,,学士,B.S.,化工,Chemical Engineering
+2906636,6033230,dwd_scholar_education_background,372d06k1,浙江大学,2,1991.01,1991.01,0,,,硕士,,电力系统及其自动化,
+916,4274950,dwd_scholar_education_background,37423ir4,同济大学,2,2012.08,2015.05,0,物理科学与工程学院,School of Physics Science and Engineering,物理学硕士,Master of Physics,物理学,Physics
+1704834,5295260,dwd_scholar_education_background,378213eN,南京图书馆,1,,,0,,,,,,
+2576236,5756820,dwd_scholar_education_background,37x36187,华中科技大学,6,2001.09,2005.06,0,教育科学研究院,Institute of Educational Sciences,教育学博士,Doctor of Education,高等教育学专业,Higher Education
+2775889,5994650,dwd_scholar_education_background,3814n992,伦敦大学学院,1,2012.09,2017.06,0,,,哲学博士,PhD,城市计算,Urban Computing
+2757104,5859770,dwd_scholar_education_background,381T477t,北京大学,2,1982.02,1982.07,0,,,出国预备研究生,Preparatory Graduate Student (for Overseas Study),英语专业,English
+2601928,5697690,dwd_scholar_education_background,38688j1z,南京大学,1,2008,,1,配位化学研究所,,博士,,,
+2739642,5728900,dwd_scholar_education_background,3921r024,中山大学,1,,2008,0,,,临床医学博士,Clinical Medicine Doctoral Degree,,
+2894734,6029520,dwd_scholar_education_background,39291z49,华中科技大学,1,2014.09,2019.06,0,,,理学博士,Doctoral Degree in Science,应用数学,Applied Mathematics
+2598022,5809240,dwd_scholar_education_background,392a1o67,北京大学,1,2004.09,2009.06,0,,,博士,,,
+2727514,5850660,dwd_scholar_education_background,3939r915,清华大学,1,2009.09,2015.01,0,热能工程系,Department of Thermal Engineering,博士,PhD,,
+2634122,5778540,dwd_scholar_education_background,39j04776,西安交通大学,2,,,0,,,博士后,Postdoctoral,,
+40224,4398590,dwd_scholar_education_background,3D640e6u,中山大学,2,2011.09,2016.06,0,,,博士,Ph.D.,药物分析,Pharmaceutical Analysis
+2632508,5707790,dwd_scholar_education_background,3Z5549117,天津大学,2,2016.09,2021.06,0,,,哲学博士,Doctor of Philosophy,化工学院,School of Chemical Engineering and Technology
+2602418,5809540,dwd_scholar_education_background,3cq70538,南开大学,1,2000,2004,0,材料化学系,,理学学士,,,
+2781492,5949050,dwd_scholar_education_background,3e6921438,生物物理研究所,1,2004.09,2009.07,0,,,,,,
+2761584,5986490,dwd_scholar_education_background,3i41b416,名古屋大学（日本）,2,1990.04,1992.03,0,研究生院,Graduate School,工学硕士,Master of Engineering,土木规划学,Civil Planning
+2816624,6006710,dwd_scholar_education_background,3iz93603,天津大学,1,2005,2008,0,,,博士,Doctor,管理科学与工程,Management Science and Engineering
+2672918,5828840,dwd_scholar_education_background,3k3873d7,北京大学,3,2008.09,2011.07,0,,,医学博士,Doctor of Medicine,营养与食品卫生,Nutrition and Food Hygiene
+561650,4515880,dwd_scholar_education_background,3k414667,中国科学技术大学,2,2005.09,2011.07,0,,,理学博士学位,Doctor of Science,物理化学,Physical Chemistry
+1946546,5426980,dwd_scholar_education_background,3n345198,哈尔滨工业大学,3,,,0,,,学士,Bachelor's Degree,精密机械与仪器制造工程专业,Precision Machinery and Instrument Manufacturing Engineering
+2829386,6011280,dwd_scholar_education_background,3p795838,西南大学,2,,1994,0,,,硕士,,,
+2042075,5394470,dwd_scholar_education_background,3r415949,清华大学,1,2010.09,2014.07,0,土木工程系，中国教育部土木工程安全与耐久性重点实验室,"Department of Civil Engineering, Key Laboratory of Civil Engineering Safety and Durability of China Education Ministry",博士,Ph.D,,
+2567084,5799240,dwd_scholar_education_background,3s2j59y2,南开大学,3,1993.09,1996.07,0,,,博士研究生，博士学位,PhD,,
+2725824,5848970,dwd_scholar_education_background,3x657040,同济大学,2,,1987,0,,,硕士,Master,,
+2783702,5951260,dwd_scholar_education_background,3y30f676,兰州大学,2,1992.09,1995.06,0,物理系,Department of Physics,硕士,Master,,
+1833319,5343700,dwd_scholar_education_background,4012t100,武汉大学,2,2010.09,2012.06,0,测绘学院,School of Geodesy and Geomatics,工学硕士,Master of Engineering,大地测量学与测量工程,Geodesy and Survey Engineering
+2653892,5824150,dwd_scholar_education_background,40402gk6,东南大学,2,,,0,,,硕士,,,
+33140,4367150,dwd_scholar_education_background,4151T142,西安交通大学,3,2015.03,2019.03,0,机械工程学院,School of Mechanical Engineering,博士,Ph.D.,,
+2727024,5850170,dwd_scholar_education_background,4151q111,同济大学,1,2007.09,2010.01,0,,,博士,PhD,材料学,Materials Science
+1444136,5035720,dwd_scholar_education_background,4171d51j,东南大学,1,2008.09,2012.06,0,,,工学博士,Doctor of Engineering,电气工程,Electrical Engineering
+2675056,5884370,dwd_scholar_education_background,419k7h59,代尔夫特理工大学,3,2000.01,2004.07,0,,,工学博士,Doctor of Engineering,岩土工程,Geotechnical Engineering
+986144,4823320,dwd_scholar_education_background,41b01109,南开大学,3,1995.09,1998.07,0,化学系,Department of Chemistry,博士,Doctoral Degree,,
+2816934,6007020,dwd_scholar_education_background,421223C1,同济大学,3,2012.09,2015.03,0,,,硕士,Master,第四纪地质学,Quaternary Geology
+169752,4451490,dwd_scholar_education_background,4246369g,清华大学,2,2004.09,2006.09,0,,,理学硕士,Master of Science,,
+2572020,5753760,dwd_scholar_education_background,42959b80,吉林大学,2,2005.09,2007.07,0,,,硕士,Master,交通信息工程及控制,Traffic Information Engineering and Control
+2599484,5766430,dwd_scholar_education_background,42PTm231,东南大学,2,2007,2011,0,,,学士,Bachelor,,
+2619412,5774070,dwd_scholar_education_background,434269v3,上海交通大学,1,2002,2006,0,,,学士,Bachelor,电子工程,Electronic Engineering
+2649198,5714240,dwd_scholar_education_background,434910d8,南开大学,1,1979.09,1983.07,0,,,本科,Bachelor's Degree,,
+2727184,5850330,dwd_scholar_education_background,436u32w4,清华大学,2,1997.09,2000.06,0,,,硕士,Master,,
+2617054,5698480,dwd_scholar_education_background,44119pD1,南京大学,1,,,0,,,理学学士,,物理学专业,
+2605030,5767880,dwd_scholar_education_background,4414H585,清华大学,2,1993,1996,0,,,硕士,Master,材料系,Department of Materials Science
+2592698,5763740,dwd_scholar_education_background,44283zuj,天津大学,3,2001.01,2003.01,0,,,博士,,生物化工,
+2627320,5704650,dwd_scholar_education_background,442g6239,南京大学,2,,,0,,,博士,PhD,化工系,Department of Chemical Engineering
+1860946,5282560,dwd_scholar_education_background,443B06m2,华中师范大学,1,2009.09,2013.06,0,,,理学学士,B.S.,,
+1780347,5313290,dwd_scholar_education_background,449i9122,北京航空航天大学,1,2007.09,2011.07,0,自动化科学与电气工程学院,School of Automation Sciences and Electrical Engineering,学士,Bachelor,,
+2332668,5529690,dwd_scholar_education_background,44n0626A,中山大学,4,2004.09,2007.01,0,生命科学学院,School of Life Sciences,博士,Ph.D,,
+2647718,5712760,dwd_scholar_education_background,454493p9,哈尔滨工业大学,2,2005.09,2007.01,0,,,硕士,Master,机械电子工程,Mechatronic Engineering
+2038236,5391790,dwd_scholar_education_background,454c0954,北京师范大学,1,1999,2008,0,,,博士,PhD,心理学,Psychology
+7963,4296450,dwd_scholar_education_background,454h2495,清华大学,2,2006.09,2008.06,0,工程力学系,Department of Engineering Mechanics,硕士,M.S.,,
+2620972,5700350,dwd_scholar_education_background,4569s533,南京大学,1,1993.09,1997.07,0,,,学士,Bachelor,生物学,Biology
+1859657,5281310,dwd_scholar_education_background,459A8q23,西安交通大学,2,2004.09,2007.06,0,能源与动力工程学院,School of Energy and Power Engineering,工学硕士,MEng,,
+2618882,5773540,dwd_scholar_education_background,459a4264,华中科技大学,2,,2001,0,,,硕士,Master,电子与信息工程,Electronic and Information Engineering
+400112,4565960,dwd_scholar_education_background,466h4J48,清华大学,1,2014.09,2018.06,0,,,理学学士,B.S.,物理学,Physics
+429991,4558570,dwd_scholar_education_background,46a2044f,东南大学,1,2015.09,2021.01,0,,,博士生,PhD Student,,
+2731468,5726870,dwd_scholar_education_background,46g97942,清华大学,2,2009.09,2014.07,0,,,博士,PhD,电机（电气工程）,Electrical Engineering
+2712254,5724040,dwd_scholar_education_background,46k11x16,北京大学,1,,2004,0,,,理学博士,PhD,信息科学技术学院,School of Electronics Engineering and Computer Science
+2737586,5907980,dwd_scholar_education_background,470556R2,美国明尼苏达大学,1,,,0,卡尔森管理学院,Carlson School of Management,博士,Ph.D.,人力资源与产业关系,Human Resources and Industrial Relations
+421210,4555420,dwd_scholar_education_background,471O1774,北京大学,2,2017.09,,1,,,博士,PhD,,
+2727864,5851010,dwd_scholar_education_background,475l141q,清华大学,3,1982.09,1986.07,0,,,学士,,管理信息系统专业,
+2836994,5929560,dwd_scholar_education_background,4886164P,四川大学,2,1999.03,2001.01,0,,,辅修,,工商管理,
+2598644,5765590,dwd_scholar_education_background,48b467a2,华中科技大学,1,2005.09,2009.06,0,,,工学学士学位,Bachelor of Engineering,通信工程,Communication Engineering
+2582593,5759780,dwd_scholar_education_background,48ie6839,北京大学,1,1993.09,1996.07,0,,,博士,PhD,分析化学,Analytical Chemistry
+2624492,5703870,dwd_scholar_education_background,48r04596,浙江大学,2,2008.09,2012.06,0,,,学士,B.S.,生物科学,Biological Sciences
+2311211,5664350,dwd_scholar_education_background,492448e4,南京大学,1,1995.09,1999.07,0,地球科学与工程学院,School of Earth Science and Engineering,理学学士,B.Sc.,,
+1922580,5379050,dwd_scholar_education_background,498m8dJp,武汉大学,1,2012.09,2017.07,0,,School of Public Health,医学学士,Bachelor of Medicine,,
+2641242,5821740,dwd_scholar_education_background,499l2983,东南大学,1,,2011,0,,,博士,PhD,,
+2587801,5762940,dwd_scholar_education_background,49b829r9,清华大学,1,2000.09,2004.07,0,生命科学学院,,本科,,,
+2643878,5708920,dwd_scholar_education_background,4R5667677,清华大学,2,2000,2006,0,医学院,,博士,,生物学,
+2577536,5758120,dwd_scholar_education_background,4c5891597,北京师范大学,1,,,0,数学系,,,,,
+2745648,5730810,dwd_scholar_education_background,4d7501431,武汉大学,1,1982.09,1986.07,0,,,学士,B.S.,物理学,Physics
+2649088,5714130,dwd_scholar_education_background,4eb1q394,南开大学,2,2003.09,2007.07,0,数学科学学院,School of Mathematical Sciences,学士,Bachelor,数学与应用数学,Mathematics and Applied Mathematics
+454341,4609180,dwd_scholar_education_background,4fV92449,华中科技大学,1,2006.09,2010.06,0,,,,,,
+2588285,5803600,dwd_scholar_education_background,4g493681,复旦大学,1,2002,2006,0,,,学士,Bachelor,化学,Chemistry
+883611,4852010,dwd_scholar_education_background,4g7637327,天津大学,2,2014.09,2019.06,0,,,博士学位,Doctoral degree,,
+2597852,5809070,dwd_scholar_education_background,4i166692,哈尔滨工业大学,1,1993.09,1999.09,0,,,工学博士,Eng. D.,材料学,Materials Science
+2639172,5819670,dwd_scholar_education_background,4q61q176,复旦大学,1,1997.09,2000.07,0,,,理学学士,,高分子科学系,
+3290618,6514470,dwd_scholar_education_background,4t90jy06,马来西亚理工大学,1,2011.08,2013.01,0,,Faculty of Biosciences and Medical Engineering,硕士,Master,生物技术,Biotechnology
+2585037,5802400,dwd_scholar_education_background,4u7T0W3o,清华大学,1,2002.09,2006.07,0,物理系,Department of Physics,学士,Bachelor's Degree,物理学,Physics
+2640722,5821220,dwd_scholar_education_background,4uf24083,南京大学,2,1990.09,1993.07,0,地球科学系,,硕士,,,
+10838,4354730,dwd_scholar_education_background,4w2d8822,复旦大学,2,2008.09,2013.06,0,化学系,,博士研究生,Doctor,有机化学专业,"Chemistry, Organic Chemistry"
+2586011,5761150,dwd_scholar_education_background,4z934069,复旦大学,1,,,0,,,博士,Ph D.,,
+2714674,5848060,dwd_scholar_education_background,5002096R,华中科技大学,1,2010.09,2015.06,0,,,博士研究生,PhD student,,
+2688480,5836210,dwd_scholar_education_background,5092231q,中南林业科技大学,2,2004.09,2008.06,0,,,学士,Bachelor,生物技术,Biotechnology
+2752878,5738040,dwd_scholar_education_background,50p1061r,北京大学,1,2001.09,2005.06,0,城市与环境学院,College of Urban and Environmental Sciences,学士,Bachelor,,
+2862892,6020210,dwd_scholar_education_background,5131362h,中山大学,1,,1994,0,,,理学博士,PhD,,
+2578386,5758970,dwd_scholar_education_background,514s8804,南开大学,3,,1982,0,,,,B.A.,,philosophy
+2632942,5777360,dwd_scholar_education_background,51996j4k,上海交通大学,3,1995,1999,0,,,工学博士,,,
+74842,4375680,dwd_scholar_education_background,51G9V902,中国科学技术大学,1,2009.08,2013.07,0,,,理学学士,Bachelor of Science,物理,Physics
+2578136,5758720,dwd_scholar_education_background,51sq8503,南京大学,2,1993.09,1996.09,0,地球科学系,Department of Earth Sciences,理学硕士,Master of Science,,
+263869,4468550,dwd_scholar_education_background,51u1171f,浙江大学,3,1995.01,1998.06,0,,,博士,Ph.D,能源工程,Energy Engineering
+2644378,5709420,dwd_scholar_education_background,51z8906v,美国犹他大学,2,,1998,0,,,博士学位,PhD,,
+2644868,5709910,dwd_scholar_education_background,520419r9,华中科技大学,1,2005.09,2009.07,0,,,工学博士,PhD,工业工程,Industrial Engineering
+2696626,5838210,dwd_scholar_education_background,52371c11,同济大学,1,1999.03,2003.03,0,,,博士研究生,PhD,海洋地质,Marine Geology
+2596412,5807630,dwd_scholar_education_background,5269465v,北京大学,2,1998.09,2003.07,0,地球物理系,Department of Geophysics,博士,PhD,空间物理,Space Physics
+2681364,5833190,dwd_scholar_education_background,52T27150,华中科技大学,2,2017,2020,0,,,硕士研究生,MS student,,
+2604158,5811280,dwd_scholar_education_background,5319Y901,中国科学技术大学,2,2006.09,2010.07,0,,,学士,Bachelor,,
+1099681,4898470,dwd_scholar_education_background,531v1241,天津大学,2,1997,2000,0,,,硕士,Master's Degree,通信与信息系统,Communication and Information Systems
+2603208,5810330,dwd_scholar_education_background,5325y153,北京师范大学,1,2013.09,2017.07,0,水科学研究院,,博士,,,
+2722836,5726430,dwd_scholar_education_background,5360f391,武汉大学,4,2008.09,2012.07,0,,,工学学士,Bachelor of Engineering,,
+2567524,5799680,dwd_scholar_education_background,5393v1f6,浙江农业大学（现浙江大学）,2,1986.09,1989.07,0,,,理学硕士,Master of Science,昆虫学,Entomology
+2606736,5811810,dwd_scholar_education_background,539v5470,安徽农业大学,2,1996,1999,0,,,硕士,Master,作物遗传育种,Crop Genetics and Breeding
+2613114,5816140,dwd_scholar_education_background,53F75385,哈尔滨工业大学,3,2012.08,2016.04,0,,,工学博士,Doctor of Engineering,工程力学,Engineering Mechanics
+21118,4363010,dwd_scholar_education_background,54134hm7,北京大学,2,,,0,,,学士,Bachelor,物理学,Physics
+2010587,5456930,dwd_scholar_education_background,5417792W,清华大学,2,2013.09,2018.07,0,化学系,Department of Chemistry,博士,Ph.D,,
+919341,4858670,dwd_scholar_education_background,54219aV6,中国科学技术大学,4,2016.09,2020.07,0,,,博士,PhD,数学科学,Mathematical Science
+2722566,5726160,dwd_scholar_education_background,542x4m31,西安交通大学,2,1982.09,1985.02,0,,,硕士,,电子工程系,
+1496,4275530,dwd_scholar_education_background,550jlA24,东南大学,1,1998,1998,0,,,硕士,Master,,
+26569,4366380,dwd_scholar_education_background,551329jj,中山大学,1,1999.09,2003.06,0,,School of Life Science,博士,Ph.D.,,
+1052201,4828470,dwd_scholar_education_background,5545497y,中国科学技术大学,2,2005.09,2011.06,0,,,博士,Phd,,
+2612216,5770970,dwd_scholar_education_background,559699y4,东南大学,2,,,0,,,工学学士学位,Bachelor of Engineering,,
+2607706,5812780,dwd_scholar_education_background,56001C3b,中山大学,1,,2004,0,,,博士,PhD,,
+2629310,5818000,dwd_scholar_education_background,5600z89x,东南大学,2,2011.09,2016.01,0,,,博士,,电气工程—电机与电器,
+2572650,5754390,dwd_scholar_education_background,5705do63,华中科技大学,3,1981,1984,0,机械工程二系,,本科,,,
+114455,4376640,dwd_scholar_education_background,5865t17l,东南大学,3,2013.09,2014.09,0,计算机科学与工程学院,School of Computer Science and Engineering,博士后,post doctorate,,
+2743834,5856740,dwd_scholar_education_background,5947t7t9,天津大学,3,1991.09,1995.07,0,应用化学系,,学士,,,
+2924864,6089730,dwd_scholar_education_background,596a920v,新加坡南洋理工大学,1,,2008,0,,,博士,Ph.D.,金融学,Finance
+2583807,5801170,dwd_scholar_education_background,5971t964,北京大学,1,1987.09,1991.07,0,,,理学学士,Bachelor of Science,地貌学与第四纪学,Geomorphology and Quaternary Geology
+968153,4795560,dwd_scholar_education_background,59pl1749,南京大学,1,1989.09,1993.06,0,,,理学学士,B.Sc,,
+2646958,5712000,dwd_scholar_education_background,5d5503429,浙江大学,1,,2006.06,0,,,工学博士,PhD,能源清洁利用,Clean Energy Utilization
+2697426,5839010,dwd_scholar_education_background,5r07869v,天津大学,2,1998.09,2001.03,0,理学院,,硕士,,,
+2654872,5825130,dwd_scholar_education_background,5tKi3454,天津大学,2,2009.09,2012.06,0,,,硕士研究生,M.S.,,
+2632468,5707750,dwd_scholar_education_background,5u45x212,哈尔滨工业大学,3,2006.07,2009.07,0,,,博士,,材料科学与工程,
+2620132,5774790,dwd_scholar_education_background,5v6996Z9,中山大学,1,2008,2012,0,,,理学学士（本科）,Bachelor of Science (Bachelor),化学,Chemistry
+2746968,5732130,dwd_scholar_education_background,6064n291,中国科学技术大学,2,2010.09,2015.01,0,近代物理系,,硕博连读,,,
+1706,4275740,dwd_scholar_education_background,61218e5G,清华大学,2,,1996,0,,,硕士,Master of Science,精密仪器,Precision Instrument
+2583727,5801090,dwd_scholar_education_background,6142d12m,Nanyang Technological University,2,2006.09,2011.06,0,,,,PhD,,
+2691040,5717170,dwd_scholar_education_background,617933ly,同济医科大学,2,1985.09,1988.06,0,,,外科学硕士,,外科学,
+46328,4304980,dwd_scholar_education_background,6185j949,清华大学,2,1999.07,2001.06,0,,,理学硕士,M.S.,化学工程,Chemical Engineering
+2678414,5830240,dwd_scholar_education_background,619i4999,清华大学,2,1997,2002,0,工程力学系,Department of Engineering Mechanics,博士,Doctoral degree,工程力学,Engineering Mechanics
+2605540,5768390,dwd_scholar_education_background,61n22w40,复旦大学,3,2009.09,2013.01,0,先进材料实验室,,理学博士,,高分子化学与物理,
+1567635,5212060,dwd_scholar_education_background,62249n9Z,华中科技大学,1,,1990,0,,,学士,Bachelor's Degree,无线电技术工程,Radio Technology Engineering
+2821980,5967010,dwd_scholar_education_background,6241357g,北京航空航天大学,1,2004.09,2011.01,0,,,博士,,机械工程,
+1634897,5225380,dwd_scholar_education_background,6272l488,哈尔滨工业大学,3,,,0,生命科学系,School of Life Science,博士研究生,Doctoral Degree,,
+12006,4298350,dwd_scholar_education_background,63615X61,东南大学,1,2012.08,2016.06,0,计算机科学与技术学院,School of Computer Science and Technology,学士,Bachelor,,
+2678054,5829880,dwd_scholar_education_background,636714t8,西安交通大学,1,2015.09,,1,,,博士学位,PhD,,
+1071677,4936570,dwd_scholar_education_background,642d5494,中国科学院大学,2,2017,2020,0,,,工程理学硕士,Master of Science in Engineering,模式识别与智能系统,Pattern Recognition & Intelligent System
+2605420,5768270,dwd_scholar_education_background,64460w96,哈尔滨工业大学,3,1995.03,2000.04,0,,,工学博士,Ph.D.,信息与通信工程,Information and Communications Engineering
+2746018,5731180,dwd_scholar_education_background,6451K0R1,复旦大学,1,,2007,0,,,博士,,,
+2613634,5816660,dwd_scholar_education_background,64b24279,南京大学,3,1996.02,1997.07,0,,,博士,PhD,生物化学,Biochemistry
+2740272,5729530,dwd_scholar_education_background,6531fM84,复旦大学,3,,2005,0,经济系,Department of Economics,学士,Bachelor,经济学,Economics
+2824890,5969920,dwd_scholar_education_background,658719f8,清华大学,2,1996.09,1999.07,0,土木水利学院,School of Civil and Hydraulic Engineering,硕士,Master's,结构工程,Structural Engineering
+1750512,5301900,dwd_scholar_education_background,664p33N3,北京大学,1,2010.09,2014.07,0,化学与分子工程学院,College of Chemistry and Molecular Engineering,理学学士,B.S.,,
+2750668,5735830,dwd_scholar_education_background,664t3581,北京大学,1,1979.08,1983.07,0,技术物理系,,学士,,,
+2687910,5835640,dwd_scholar_education_background,667190x4,清华大学,2,2007,2011,0,经济管理学院,School of Economics and Management,博士/硕士,PhD/Master,管理学（会计学）,Management (Accounting)
+2512506,5782060,dwd_scholar_education_background,66cf9u44,南京大学,1,2009.09,2013.07,0,天文与空间科学学院,School of Astronomy and space science,本科,Undergraduate,,
+2574976,5755560,dwd_scholar_education_background,66lf9836,东南大学,1,,2005,0,,,本科,Bachelor,数学系,Mathematics
+2648958,5714000,dwd_scholar_education_background,69114s39,浙江大学,1,2008.09,2012.09,0,,,农学博士学位,PhD in Agriculture,作物学,Crop Science
+2603798,5810920,dwd_scholar_education_background,6DE380H8,沈阳药科大学,2,2003.08,2008.06,0,中药学院,School of Traditional Chinese Materia Medica,博士,Doctoral Degree,药学(天然药物化学),Pharmacy (Natural Medicinal Chemistry)
+1420299,5135550,dwd_scholar_education_background,6O3855849,中山大学,1,2014.09,2018.06,0,,,工学学士,Bachelor Degree in Engineering,,
+1088694,4834520,dwd_scholar_education_background,6WL5Ij28,华中科技大学,3,1999.09,2003.01,0,图像识别与人工智能研究所,Institute of Image Recognition and Artificial Intelligence,工学博士,Doctor of Engineering,,
+2770719,5912440,dwd_scholar_education_background,6j955012,清华大学,3,1986,1986,0,工程力学系,,工学硕士,,,
+2569470,5751210,dwd_scholar_education_background,6ms46722,浙江大学,4,2003.09,2005.09,0,,,博士后,Postdoctoral,环境微生物工程,Environmental Microbial Engineering
+2605600,5768450,dwd_scholar_education_background,6n63c298,北京大学,2,1986.09,1989.07,0,,,理学硕士,Master of Science,构造地质学,Structural Geology
+2707328,5844810,dwd_scholar_education_background,6qy70349,华中科技大学,1,1995,1998,0,,,硕士,,,
+813623,4758240,dwd_scholar_education_background,6s175074,中山大学,1,1997,2001,0,,,工学学士,Bachelor of Engineering,通信工程,Communication Engineering
+2612614,5815640,dwd_scholar_education_background,6y540903,清华大学,1,2001.09,2005.07,0,,,学士,Bachelor,自动化,Automation
+2624082,5703460,dwd_scholar_education_background,6y61l29i,中国科学技术大学,1,1996,2001,0,,,学士、博士,"Bachelor, PhD",工程热物理,Engineering Thermophysics
+2659858,5826020,dwd_scholar_education_background,7013176f,武汉大学,3,2002.09,2005.06,0,化学与分子科学学院,,博士,,,
+2687780,5835510,dwd_scholar_education_background,70yc8163,中国科学技术大学,2,1999.09,2004.07,0,,,博士,Doctor,生命科学学院,School of Life Sciences
+2725254,5848400,dwd_scholar_education_background,70z93216,南开大学,3,1997,2001,0,元素所,,在职硕士,,,
+2749198,5734360,dwd_scholar_education_background,710766Z9,西安交通大学,2,2013.09,2019.07,0,电气工程学院,School of Electrical Engineering,博士（硕博连读）,Doctor of Engineering,电气工程,Electrical Engineering
+2812916,6005050,dwd_scholar_education_background,7168029m,哈尔滨工业大学,4,2005.09,2008.07,0,,,博士,PhD,供热供燃气通风及空调工程,"Heating, Gas Supply, Ventilation and Air Conditioning Engineering"
+52048,4307110,dwd_scholar_education_background,72569g6x,中山大学,2,,2009,0,,,理学博士学位,Doctor of Science,,
+2642512,5823010,dwd_scholar_education_background,72ax2948,东南大学,2,2006.09,2009.03,0,,,硕士,M.Sc.,,
+967180,4867230,dwd_scholar_education_background,7479l240,西安交通大学,1,1979,1986,0,,,工学学士、工学硕士,"Bachelor of Engineering, Master of Engineering",焊接,Welding
+2567534,5799690,dwd_scholar_education_background,74i99284,哈尔滨工业大学,1,,,0,,,博士,Ph D,,
+2425205,5640080,dwd_scholar_education_background,74n77194,北京大学,2,1996.09,2001.07,0,,,哲学博士,Ph.D.,化学,Chemistry
+163074,4421550,dwd_scholar_education_background,754q9143,哈尔滨工业大学,1,2001.09,2005.07,0,,School of Electrical Engineering & Automation,学士,B.S.,电气工程及自动化,
+2672618,5828540,dwd_scholar_education_background,75706s9U,东南大学,2,2011.09,2017.04,0,,,博士,Ph.D.,信息科学与工程学院（信号与信息处理）,School of Information Science and Engineering (Signal and Information Processing)
+3241927,6376660,dwd_scholar_education_background,75a1451i,普林斯顿大学,1,,,0,,,博士,PhD,软件工程,Software Engineering
+2713124,5846510,dwd_scholar_education_background,7731V6p3,武汉大学,2,1996.09,2001.06,0,,,博士,Ph.D.,基础数学,Fundamental Mathematics
+1233541,4983980,dwd_scholar_education_background,77564p5k,中国科学技术大学,2,1998.09,2001.07,0,,,硕士,M.S.,工程力学,Engineering Mechanics
+675041,4660380,dwd_scholar_education_background,77p99434,清华大学,2,2008.09,2013.07,0,,Department of Chemistry,博士,Ph. D.,化学,
+2604178,5811300,dwd_scholar_education_background,78h4u410,瑞士洛桑联邦理工学院,3,2002.06,2006.04,0,,,博士,Doctor,化学,Chemistry
+2056,4357370,dwd_scholar_education_background,794d0519,青岛理工大学,3,1984.09,1988.06,0,,,学士,Bachelor,工业与民用建筑,
+10868,4354760,dwd_scholar_education_background,799K1787,清华大学,1,2000,2004,0,化学工程系,Department of Chemical Engineering,本科,Bachelor,,
+2788460,5953970,dwd_scholar_education_background,79EV2426,加州大学洛杉矶分校,2,2019.01,2020.01,0,力学与航空航天系,Department of Mechanics and Aerospace Engineering,联合培养,Joint Training,,
+2820662,6008700,dwd_scholar_education_background,7af10789,中国科学院近代物理研究所,2,2000.08,2002.08,0,,,研究生,,,
+443489,4497890,dwd_scholar_education_background,7c289504,北京大学,1,2011.09,2016.01,0,,,博士,Ph.D.,分子医学研究所,Institute of Molecular Medicine
+2003348,5372970,dwd_scholar_education_background,7gb72607,华中科技大学,1,,1982,0,,,工学学士,Bachelor of Engineering,光学工程系,Optical Engineering
+2730970,5905460,dwd_scholar_education_background,7r65u577,北京大学,1,,,0,,,博士,,临床医学,
+2640802,5821300,dwd_scholar_education_background,7s0R2272,西安交通大学,1,1995,1995,0,,,学士,,电力系统及其自动化,
+194086,4388080,dwd_scholar_education_background,7v344979,哈尔滨工业大学,1,2014.09,2020.09,0,,,博士,Ph. D.,,
+2899122,6082420,dwd_scholar_education_background,7z977982,北京师范大学,3,1991,1994,0,,,文学博士,Doctor of Literature,中文,Chinese
+2752128,5737290,dwd_scholar_education_background,8049x67j,武汉大学,2,2012.09,2016.06,0,,,学士,Bachelor,理学,Science
+2630270,5818960,dwd_scholar_education_background,811A44J5,北京大学,2,2014,2019,0,前沿交叉学科研究院,Academy for Advanced Interdisciplinary Studies,博士,Doctor,整合生命科学(生物学),Integrative Life Sciences (Biology) · Advisor: Prof. Chengqi Yi · Thesis: Transcriptome-wide detection of 1-methyladenosine and its functional study
+2565584,5797740,dwd_scholar_education_background,813o815W,北京大学,2,2010.09,2015.07,0,,,理学博士,Doctor of Philosophy,理论物理,Theoretical Physics
+2627910,5705240,dwd_scholar_education_background,814225h9,武汉大学,3,2003.09,2005.01,0,水利水电学院,School of Water Resources and Hydropower Engineering,博士,PhD,,
+2682716,5714990,dwd_scholar_education_background,81497g7l,北京大学,1,1983,1987,0,,,学士,Bachelor,构造地质及地质力学,Structural Geology and Geomechanics
+2647088,5712130,dwd_scholar_education_background,81584u9m,南京大学,2,1987.09,1990.07,0,物理系,Department of Physics,硕士,Master,低温物理,Low Temperature Physics
+61019,4403080,dwd_scholar_education_background,81k30499,西安交通大学,2,2002.09,2005.03,0,,,工程硕士,Master of Engineering,,
+2740882,5730140,dwd_scholar_education_background,820297m1,同济大学,4,2003,2007,0,土木工程学院,,本科,,,
+2578206,5758790,dwd_scholar_education_background,822194ma,浙江大学,3,,2001,0,,,博士,,有机化学,
+2877570,6022600,dwd_scholar_education_background,82912w25,哈尔滨工业大学,3,1997,2000,0,,,博士,,电力系统及其自动化,
+878917,4777950,dwd_scholar_education_background,82915y7i,复旦大学,3,1996,1999,0,,,博士,PhD,,Macromolecular Chemistry and Physics
+2631908,5707190,dwd_scholar_education_background,8403j9l9,北京大学,1,2002.09,2005.06,0,药学院,,理学博士,,,
+2639612,5820110,dwd_scholar_education_background,8415029u,哈尔滨工业大学,1,2004.08,2008.07,0,航天学院控制科学与工程系,,本科,,,
+2690150,5837880,dwd_scholar_education_background,8452t989,哈尔滨工业大学,1,2011.09,2013.07,0,,,硕士,Master,材料工程,Materials Engineering
+2845828,5932250,dwd_scholar_education_background,845an132,同济大学,2,1996.09,1999.03,0,,,硕士,,结构工程,
+2625618,5776180,dwd_scholar_education_background,84m8597e,南京大学,1,1982.09,1986.06,0,,,学士,Bachelor,地质学,Geology
+2226,4351220,dwd_scholar_education_background,851O1484,南京大学,3,1982.09,1986.07,0,,,数学学士,Bachelor of Mathematics,数学,
+2672248,5828170,dwd_scholar_education_background,8595l10e,南开大学,1,1995.09,1999.07,0,化学学院,College of Chemistry,本科,Bachelor,,
+2872690,6068280,dwd_scholar_education_background,85g95d6q,国防科技大学,2,2000.09,2002.07,0,理学院,College of Science,硕士学位,Master's degree,应用数学,Applied Mathematics
+1792125,5266080,dwd_scholar_education_background,860216m1,中国科学技术大学,1,2016.09,,1,,,,,,
+2605690,5768540,dwd_scholar_education_background,8691fl37,陕西师范大学,2,1987.09,1990.07,0,,,硕士,Master,,
+2690520,5716650,dwd_scholar_education_background,878j7m1b,武汉工业大学,2,1983.09,1984.06,0,,,研究生班,,硅工系,
+1828199,5275710,dwd_scholar_education_background,8795h38L,中国科学技术大学,2,2016.09,2021.06,0,近代力学系,Department of Modern Mechanics,博士研究生,doctoral student,,
+2705138,5842620,dwd_scholar_education_background,87i0771J,武汉大学,1,,2008.06,0,软件工程国家重点实验室,,博士,,,
+2632358,5707640,dwd_scholar_education_background,8800t7m4,华中科技大学,2,,2008,0,,,博士,PhD,临床医学,Clinical Medicine
+2591145,5695100,dwd_scholar_education_background,886gjt42,北京大学,1,1999.09,2003.07,0,,,本科,,,
+2761154,5986060,dwd_scholar_education_background,88738413,西安科技大学,2,1987.09,1990.07,0,建筑与土木工程学院,,硕士,,岩土工程,
+2165840,5483400,dwd_scholar_education_background,89364i92,北京师范大学,2,2011.09,2014.07,0,心理学院,School of Psychology,硕士,Master,,
+919723,4859040,dwd_scholar_education_background,896e4702,清华大学,2,2012.08,2017.07,0,,,博士,PhD,高等研究院,IIIS
+729810,4698780,dwd_scholar_education_background,89H62107,西安交通大学,1,2004.09,2006.07,0,电气工程学院,School of Electrical Engineering,工程科学学士,Bachelor of Engineering Science,,
+2673508,5829430,dwd_scholar_education_background,89j44459,浙江大学,3,1992.09,1996.01,0,,,博士,PhD,生物医学工程及仪器,Biomedical Engineering and Instrumentation
+2629810,5818500,dwd_scholar_education_background,89z14295,哈尔滨工业大学,2,2004,2006,0,,,硕士,Master's Degree,,
+2326,4351320,dwd_scholar_education_background,8Oi8X1G5,中国科学技术大学,4,2003,2007,0,,,凝聚态物理学士,Bachelor of Science in Condensed Matter Physics,,
+2689090,5836820,dwd_scholar_education_background,8h42617y,南开大学,2,1999.09,2003.07,0,物理科学学院,College of Physics,本科/学士,Bachelor,物理学专业,Physics
+2698766,5840350,dwd_scholar_education_background,8h81592y,中国科学技术大学,1,2001.09,2005.07,0,,,学士,Bachelor,,
+349344,4478450,dwd_scholar_education_background,8l511504,清华大学,1,,,0,物理系（清华-富士康纳米科技研究中心）,Department of Physics (Tsinghua-Foxconn Nanotechnology Research Center),理学博士,Doctor of Science,物理学专业,Physics
+1773947,5309180,dwd_scholar_education_background,8l599242,哈尔滨工业大学,1,1998.09,2002.07,0,,,学士,Bachelor,计算机科学与技术,Computer Science and Technology
+281625,4437510,dwd_scholar_education_background,8mu60921,东京大学,1,2005.09,,0,工学研究生院土木工程系,"Department of Civil Engineering, Graduate School of Engineering",工学博士,Ph.D. Engineering,,
+2064354,5467020,dwd_scholar_education_background,8n110980,University of Agriculture Faisalabad,2,2012.09,2014.09,0,,,,MPhil,,Chemistry
+2589005,5804320,dwd_scholar_education_background,8o7434713,中山大学,1,2009.09,2012.06,0,,,博士,,物理化学专业,
+2654142,5824400,dwd_scholar_education_background,902121b2,天津纺织工学院（现天津工业大学）,2,1996.09,1999.06,0,,,硕士,Master,机械设计及理论,Mechanical Design and Theory
+2840210,5975000,dwd_scholar_education_background,907512z0,华东理工大学,1,,2003,0,,,学士,,生物科学,
+2609906,5814980,dwd_scholar_education_background,907wx111,上海交通大学,1,1998.09,2002.08,0,,,理学学士,,应用物理系,
+2130220,5496570,dwd_scholar_education_background,909m4441,南开大学,2,2001.09,2006.06,0,化学系,Department of Chemistry,博士,Ph.D.,,
+2572190,5753930,dwd_scholar_education_background,90y35844,大连铁道学院,3,1998.09,2002.07,0,,,学士,B Eng.,金属材料及热处理,Materials and Heat treatment
+2366,4351360,dwd_scholar_education_background,9104763n,哈尔滨工业大学,1,2003.09,2007.07,0,,,学士,Bachelor,,
+2692782,5718910,dwd_scholar_education_background,91601y21,北京航空航天大学,1,1996.09,2002.07,0,,,博士,PhD,,
+2659818,5825980,dwd_scholar_education_background,91z8n530,爱荷华州立大学,2,2004,2006,0,,,,,,Visiting Student
+2732048,5727450,dwd_scholar_education_background,921f592z,北京大学,3,2003.09,2006.07,0,地球与空间科学学院,School of Earth and Space Sciences,博士,Ph.D.,古生物学与地层学,Paleontology and Stratigraphy
+2605380,5768230,dwd_scholar_education_background,9232496a,南京大学,2,2005,2010,0,,,博士,PhD,天文,Astronomy
+648388,4688260,dwd_scholar_education_background,9259is13,西安交通大学,1,2012.09,2018.06,0,能源与动力工程学院,School of Energy and Power Engineering,博士,PhD Degree,,
+2670448,5881810,dwd_scholar_education_background,93159k13,同济大学,1,1997.03,2000.01,0,土木工程学院地下建筑与工程系,"Department of Geotechnical Engineering, College of Civil Engineering",博士,Doctoral Degree,,
+2584887,5802250,dwd_scholar_education_background,932344w0,武汉大学,1,2003.09,2012.06,0,化学与分子科学学院,College of Chemistry and Molecular Sciences,本硕博,"Bachelor's, Master's and PhD",,
+2611926,5770680,dwd_scholar_education_background,93zq5868,北京大学,1,2000.09,2004.07,0,,,学士,Bachelor,信息科学技术,Information Science and Technology
+509080,4623620,dwd_scholar_education_background,9403Z287,清华大学,1,2004.09,2008.07,0,物理系,Physics department,学士,Bachelor,,
+2751338,5736500,dwd_scholar_education_background,9409o206,南京大学,1,2007.09,2011.06,0,,,学士,Bachelor,大气科学,Atmospheric Sciences
+2687610,5835340,dwd_scholar_education_background,940l832q,西安交通大学,1,,1987.06,0,数学系,,理学硕士,,计算数学,
+1742763,5332660,dwd_scholar_education_background,9445633c,浙江大学,1,2015.02,,1,土木工程学院水文水资源研究所,"Institution of Hydrology and Water Resources, Department of Civil Engineering",,,,
+1853578,5325770,dwd_scholar_education_background,94547m83,武汉大学,1,2005.09,2009.06,0,,,,,,
+2586891,5762030,dwd_scholar_education_background,945d4133,武汉大学,2,2006.09,2010.07,0,,,本科,Bachelor,,
+2466,4351460,dwd_scholar_education_background,946U718e,华中科技大学,3,1987.01,1990.09,0,,,工业自动化博士,PhD in Industrial Automation,工学,Industrial Automation
+2694212,5720340,dwd_scholar_education_background,94e857m1,武汉大学,1,2002.09,2007.06,0,物理科学与技术学院,School of Physics and Technology,博士,Ph.D.,物理学,Physics
+2751218,5736380,dwd_scholar_education_background,94k4079b,中国科学院大学,1,2010.09,2015.07,0,中国科学院化学研究所,"Institute of Chemistry, Chinese Academy of Sciences",理学博士,Doctor of Science,,
+2679664,5831490,dwd_scholar_education_background,94p678x3,清华大学,1,1989.09,1993.04,0,,,博士,Ph.D.,工学,Engineering
+2602688,5809810,dwd_scholar_education_background,94x9515k,中国科学院大学,3,2009.09,2013.06,0,中科院地质与地球物理所,"Institute of Geology and Geophysics, Chinese Academy of Sciences",博士,Ph.D.,地球化学,Geochemistry
+2623872,5703250,dwd_scholar_education_background,954a4812,东京工业大学,3,1997,2000,0,经营工学系,Department of Industrial Engineering and Management,博士,Doctoral degree,,
+2022716,5460220,dwd_scholar_education_background,9618b358,清华大学,1,1997.07,2001.06,0,,,学士学位,B.S,工程物理系,Engineering Physics
+555072,4587420,dwd_scholar_education_background,963160d1,北京大学,2,2015.09,2020.08,0,物理学院,School of Physics,博士研究生,PhD student,,
+2219136,5519040,dwd_scholar_education_background,969e4943,华中科技大学,1,2009.09,2013.06,0,能源与动力学院,School of Energy and Power,工学学士,Bachelor of Engineering,,
+2731958,5727360,dwd_scholar_education_background,96k09048,清华大学,3,,2015.07,0,,,博士,PhD,数学（理学博士）,Mathematics
+2601878,5697640,dwd_scholar_education_background,96nX016q,华中科技大学,1,,2005,0,,,学士,Bachelor's Degree,,
+2711264,5723050,dwd_scholar_education_background,971142z2,复旦大学,1,,2001,0,,,博士,,分子生物学,
+2688760,5836490,dwd_scholar_education_background,9719q0r2,南京大学,2,2003.01,2008.01,0,,,博士,,物理系,
+104671,4314160,dwd_scholar_education_background,973013l5,哈尔滨工业大学,2,2017.09,2021.08,0,材料科学与工程学院,School of Materials Science and Engineering,,,,
+72752,4373630,dwd_scholar_education_background,9771c13U,华中科技大学,1,2008.09,2012.06,0,,,学士,bachelor,物理学,Physics
+2664478,5875840,dwd_scholar_education_background,978y075d,齐齐哈尔大学,3,2005.09,2009.07,0,,,学士,,高分子材料与工程,
+2657090,5870500,dwd_scholar_education_background,97bv3867,西南师范大学,3,1978.09,1982.07,0,地理系,Department of Geography,理学学士,B.S.,,
+2538380,5792210,dwd_scholar_education_background,982856am,浙江大学,1,2010.09,2013.03,0,,,硕士,Master,材料科学与工程系,MSE
+2138852,5498580,dwd_scholar_education_background,9939u144,中山大学,1,2013.08,2017.06,0,,,学士,BS,化学,Chemistry
+1059706,4930250,dwd_scholar_education_background,9944t081,哈尔滨工业大学,1,2009.09,2015.07,0,,,博士,Ph.D,,
+2690810,5716940,dwd_scholar_education_background,9a3e0769,清华大学,1,2019.08,2023.07,0,电机工程与应用电子技术系,Department of Electrical Engineering,博士,Doctoral Degree,,
+2697286,5838870,dwd_scholar_education_background,9a5q0109,中山大学,1,,,0,,,博士,Dr.,,
+705061,4734090,dwd_scholar_education_background,9a623459,中国科学院大连化学物理研究所,3,,2010,0,分子反应动力学国家重点实验室,State Key Laboratory of Molecular Reaction Dynamics,博士学位,Doctoral Degree,物理化学,Physical Chemistry
+2750078,5735240,dwd_scholar_education_background,9c407971,南京大学,1,,,0,商学院,,博士,,管理学,
+2647068,5712110,dwd_scholar_education_background,9g0n1766,浙江大学,3,,,0,,,博士,,医学,
+2794366,5955780,dwd_scholar_education_background,9g828782,武汉大学,3,2002,2005,0,,,博士,PhD,无线电物理,Radio Physics
+865414,4845890,dwd_scholar_education_background,9r524410,北京大学,1,2015.09,2022.07,0,,,博士,PhD,,PKU-THU center for life sciences
+2646778,5711820,dwd_scholar_education_background,9t59265j,中国科学院大学,1,2009.09,2012.01,0,,,博士,,高分子化学与物理,
+342513,4475310,dwd_scholar_education_background,9v463s38,上海交通大学,2,2006.09,2009.06,0,,,硕士,Master's degree,妇产科学,Obstetrics and Gynecology
+2711694,5723480,dwd_scholar_education_background,9v8o7609,南京大学,1,,1994,0,化学系,Department of Chemistry,理学学士,Bachelor of Science,,
+2631638,5706920,dwd_scholar_education_background,9x3526n7,上海交通大学,1,,1977,0,工程物理系,Department of Engineering Physics,学士,Bachelor's Degree,核反应堆工程,Nuclear Reactor Engineering
+2583323,5760510,dwd_scholar_education_background,A5515181,浙江大学,1,2012.09,2016.06,0,,,工学学士,Bachelor of Engineering,生物系统工程,Biological Systems Engineering
+2788310,5953820,dwd_scholar_education_background,AR7551739,武汉大学,1,2011.09,2015.06,0,,,博士,PhD,大地测量学与测量工程,Geodesy and Surveying Engineering
+2589735,5805050,dwd_scholar_education_background,AW4903930,清华大学,1,1988.09,1992.07,0,,,学士,Bachelor,化学工程与技术,Chemical Engineering and Technology
+2696496,5838080,dwd_scholar_education_background,B12304012,复旦大学,1,2018,2023,0,,,博士,,,
+2610126,5815200,dwd_scholar_education_background,BL5236119,哈尔滨工业大学,1,,1997.06,0,,,博士,PhD,电力系统及其自动化,Power System and Automation
+2639852,5820350,dwd_scholar_education_background,C11011152,清华大学,4,1988,1988,0,,,工学博士,,,
+2440980,5686270,dwd_scholar_education_background,C3W0913w,复旦大学,1,1981.09,1985.07,0,,,学士,BS,化学,Chemistry
+16114,4300380,dwd_scholar_education_background,C43D42r3,武汉大学,3,,2019.06,0,计算机学院,School of Computer,博士,Ph.D.,,
+2626398,5776960,dwd_scholar_education_background,Cj361787,中山大学,2,2001.09,2005.06,0,,,学士,Bachelor,材料化学,Materials Chemistry
+2606200,5769050,dwd_scholar_education_background,DQ5395451,北京航空航天大学,1,,1996,0,,,学士学位,Bachelor's degree,,
+3239915,6415290,dwd_scholar_education_background,E230A135,北卡罗来纳大学教堂山分校,1,2012,2017,0,,,博士,Doctor of Philosophy,计算机科学,Computer Science
+14816,4358800,dwd_scholar_education_background,FJ5720672,中山大学,2,,2006,0,,,硕士,M.E.,通信与信息系统,Communication and Information Systems
+3216,4352210,dwd_scholar_education_background,FYs86X82,浙江大学,1,,1981,0,力学系,Department of Mechanics,理学学士,Bachelor of Science,力学,
+735140,4700870,dwd_scholar_education_background,G10708837,华中科技大学,2,2016.09,2020.01,0,,,博士,PhD,电子信息与通信,Electronic Information and Communication
+2709014,5720800,dwd_scholar_education_background,GS8410490,哈尔滨工业大学,1,,2005.01,0,,,博士,,材料加工工程,
+2586251,5761390,dwd_scholar_education_background,Gw9205165,北京科技大学,2,1992.09,1994.08,0,,,硕士,,冶金物理化学,
+2521001,5784830,dwd_scholar_education_background,Hc6609887,天津大学,3,2004.09,2007.06,0,,,博士,Dr.,材料加工工程专业,Materials Processing Engineering
+2599514,5766460,dwd_scholar_education_background,I2i478G0,武汉大学,2,2006.09,2010.07,0,化学与分子科学学院,College of Chemistry and Molecular Sciences,理学学士,Bachelor of Science,,
+3129521,6313940,dwd_scholar_education_background,IN150168,卡尔斯鲁厄理工学院,1,1989.01,1993.07,0,,,博士,Ph.D.,计算机科学,Computer Science
+23143,4356660,dwd_scholar_education_background,IS5869125,武汉大学,1,2011.09,2017.06,0,化学与分子科学学院,College of Chemistry and Molecular Sciences,博士,PHD.,,
+1713510,5258390,dwd_scholar_education_background,Iv5113474,哈尔滨工业大学,2,2005.09,2007.07,0,市政与环境工程学院,School of Municipal and Environmental Engineering,硕士,Master,,
+2734570,5853620,dwd_scholar_education_background,J11419862,浙江大学,3,2013,2016,0,,,工学硕士,Master of Engineering,化学工程,Chemical Engineering
+2583043,5760230,dwd_scholar_education_background,J149cF25,上海交通大学,1,2008.09,2012.06,0,,,博士,Doctoral Degree,生物医学工程,Biomedical Engineering
+565844,4517910,dwd_scholar_education_background,J9360551,中国科学院大学,2,2012.09,2017.06,0,中国科学院地质与地球物理研究所,"Institute of Geology and Geophysics, Chinese Academy of Sciences",博士,Ph.D.,,
+2752918,5738080,dwd_scholar_education_background,JG6634584,哈尔滨工业大学,1,1985.09,1989.07,0,,,工学学士,,光学仪器专业,
+2630040,5818730,dwd_scholar_education_background,JS57576x,武汉大学,1,2006.09,2012.06,0,,,博士,PhD,物理科学与技术学院,School of Physics and Technology
+2687300,5835030,dwd_scholar_education_background,Jg18Uw8nP,上海交通大学,2,2007,2010,0,,,硕士（M.S.）,Master (M.S.),,
+2772969,5914690,dwd_scholar_education_background,K185861d,清华大学,1,2004,2009,0,计算机系,,工学博士,,,
+2863792,6021110,dwd_scholar_education_background,K58o9622,法国巴黎高等师范学院,1,2008.04,2013.02,0,,,博士,PhD,固体地球物理学,Solid Earth Physics
+2686130,5833860,dwd_scholar_education_background,Kk5893657,中国科学技术大学,2,2007.09,2012.07,0,,,博士,,物理系,
+1011058,4875710,dwd_scholar_education_background,L8688X78,华中科技大学,1,2008.09,2012.06,0,,,学士,Bachelor,光电子学,Optoelectronics
+2648048,5713090,dwd_scholar_education_background,LW8057901,复旦大学,1,2000.09,2004.06,0,药学院,,学士学位,,,
+2731588,5726990,dwd_scholar_education_background,Lq7716462,北京师范大学,1,,2007,0,信息学院,,学士,,,
+2578166,5758750,dwd_scholar_education_background,M06366900,中国科学技术大学,1,,,0,,,博士,PhD,高分子化学与物理,Polymer Chemistry and Physics
+126157,4415230,dwd_scholar_education_background,M11647333,中山大学,2,2016.09,2021.06,0,,School of Chemistry,博士,Ph. D.,化学,
+737757,4745160,dwd_scholar_education_background,M11647680,中山大学,1,,,0,,,博士学位,Doctoral Degree,,
+2577236,5757820,dwd_scholar_education_background,M3658a17,浙江大学,3,2007.09,2011.06,0,,,工学学士,Bachelor of Engineering,控制科学与工程,Control Science and Engineering
+2739672,5728930,dwd_scholar_education_background,Mk9550368,浙江大学,1,,2015,0,神经科学中心,Center for Neuroscience,博士,PhD,生物学,Biology
+2640132,5820630,dwd_scholar_education_background,NdO39237,北京大学,2,2009.09,2014.07,0,,,博士,PhD,工学院,College of Engineering
+2753648,5738810,dwd_scholar_education_background,Ox7408118,南开大学,1,2009.09,2012.07,0,,,博士,,,
+2610156,5815230,dwd_scholar_education_background,PA5711849,武汉大学,1,2006.09,2009.06,0,,,,,,
+2890284,6077680,dwd_scholar_education_background,QluXMOp6l,中国科学院近代物理研究所,2,1998.09,2001.07,0,,,硕士学位,Master's degree,理论物理,Theoretical Physics
+4154,4295660,dwd_scholar_education_background,Qz8440477,北京大学,3,1988.09,1991.06,0,概率统计系,Department of Probability and Statistics,理学博士,Doctor of Science,,
+2712474,5724260,dwd_scholar_education_background,R643282X,中山大学,1,2009.09,2013.06,0,,,学士,Bachelor,物理学,Physics
+2861696,5935830,dwd_scholar_education_background,RE8929787,加拿大Dalhousie大学,3,,2002.08,0,,,博士,Doctor of Philosophy,,
+2801542,5958860,dwd_scholar_education_background,Rk7382502,河北大学,1,1999,2003,0,,,学士,Bachelor,光信息科学（物理系）,Optical Information Science (Department of Physics)
+2721916,5725510,dwd_scholar_education_background,S5509531,复旦大学,2,2014.09,2019.07,0,,,博士,PhD,高分子科学系,Department of Macromolecule Science
+2660928,5827090,dwd_scholar_education_background,S75812016,中国科学技术大学,2,2002.09,2007.07,0,,,博士,Ph.D.,,
+2674196,5883510,dwd_scholar_education_background,SL5799568,河北农业大学,1,1996.09,2000.06,0,,,学士,,农学,
+1228086,4979790,dwd_scholar_education_background,T2152254,华中科技大学,2,2019.09,2021.08,0,流行病与卫生统计学系,Department of Epidemiology and Biostatistics,医学硕士,Master of Medicine,,
+2602088,5697850,dwd_scholar_education_background,T3563Wl1,清华大学,2,2013.09,2018.07,0,,,博士,PhD,化学工程与技术,Chemical Engineering and Technology
+2720816,5901450,dwd_scholar_education_background,TG7721870,北京大学,2,2001,2006,0,,,理学博士,Ph.D.,生物化学与分子生物学,Biochemistry and Molecular Biology
+2612046,5770800,dwd_scholar_education_background,TL5375692,北京科技大学,1,2010,2014,0,,,学士,Bachelor,材料科学与工程,Materials Science and Engineering
+2621242,5700620,dwd_scholar_education_background,TZ5978795,华中科技大学,2,2006.09,2010.06,0,,,本科,Bachelor,,
+2699416,5841000,dwd_scholar_education_background,Tt6156152,中国科学院大学,2,2008.09,2013.07,0,中国科学院烟台海岸带研究所,"Yantai Institute of Coastal Zone Research, Chinese Academy of Sciences",博士,Ph.D.,,
+2601438,5697200,dwd_scholar_education_background,U617E354,北京大学,2,,2020,0,前沿交叉学科研究院,Academy for Advanced Interdisciplinary Studies,博士,PhD,,
+935162,4817670,dwd_scholar_education_background,UO9443726,西安交通大学,1,1998.09,2003.07,0,,,医学学士,Bachelor of Medicine,,
+2876650,6021680,dwd_scholar_education_background,VCK2ppgwX,同济大学,2,2007.09,2010.06,0,,,硕士,Master,桥梁与隧道工程,Bridge and Tunnel Engineering
+2629770,5818460,dwd_scholar_education_background,Vq2h6162,哈尔滨工业大学,1,1994.09,1998.07,0,,,学士,B.S.,材料科学与工程,Materials Science and Engineering
+2673478,5829400,dwd_scholar_education_background,WE5941986,武汉大学,2,,1999,0,,,硕士学位,Master's Degree,水利水电工程,Hydraulic and Hydroelectric Engineering
+2614434,5817460,dwd_scholar_education_background,X55550453,北京大学,3,,2017,0,,,理学学士,Bachelor of Science,计算机科学,Computer Science
+2693752,5719880,dwd_scholar_education_background,XEqtntLbP,清华大学,1,1987.09,1992.07,0,,,本科,Bachelor,机械工程,Mechanical Engineering
+2721096,5724690,dwd_scholar_education_background,XF6216187,浙江大学,3,1999,2003,0,计算机科学与技术学院,Department of Computer Science and Engineering,学士,B.Eng,,
+2228591,5550260,dwd_scholar_education_background,Y11693125,北京大学,1,2011.09,2015.07,0,物理学院,School of Physics,学士,Bachelor,,
+1106571,4900690,dwd_scholar_education_background,Y11723577,北京师范大学,3,2006.09,2009.06,0,,Faculty of Geographical Science,博士,Ph.D Candidate,,
+2720236,5900870,dwd_scholar_education_background,Z7tKG872,美国弗吉尼亚联邦（州立）大学,1,2010,2012,0,,,博士,Doctor,电气与计算机工程,Electrical and Computer Engineering
+2575526,5756110,dwd_scholar_education_background,ZB714z30,北京航空航天大学,3,2010.09,2014.07,0,,,学士,Bachelor,软件工程,Software Engineering
+2621682,5701060,dwd_scholar_education_background,Zn5M6mFc5,中山大学,2,1999.09,2003.06,0,,,本科,Bachelor,物理学,Physics
+852021,4806820,dwd_scholar_education_background,a06402512,西安交通大学,1,2010.09,2015.06,0,,,,,,
+370558,4547380,dwd_scholar_education_background,a0712533,国立台湾大学,1,1992.09,1996.06,0,,,学士,B.A.,经济学,Economics
+38372,4302760,dwd_scholar_education_background,a1q28278,华中科技大学,1,2014.09,2019.07,0,生命科学与技术学院,College of Life Science and Technology,博士,Doctor,,
+2614074,5817100,dwd_scholar_education_background,a574183a,斯坦福大学,1,2012,2017,0,,,博士学位,PhD,材料科学与工程,Materials Science and Engineering
+2625568,5776130,dwd_scholar_education_background,ad6718820,南京大学,1,1984.09,1988.07,0,,,本科,Bachelor,物理,Physics
+2918050,6113780,dwd_scholar_education_background,ai2kKzcjJ,安特卫普大学,3,2007.09,2012.06,0,,,博士,PhD,,
+1750462,5301850,dwd_scholar_education_background,as7457972,哈尔滨工业大学,1,2011.03,2015.04,0,,,博士,PH.D,,
+2591095,5695050,dwd_scholar_education_background,b120g088,北京大学,3,1998.09,2001.07,0,基础医学院,School of Basic Medical Sciences,博士,PhD,免疫学系,Immunology
+293647,4532710,dwd_scholar_education_background,b186419y,普渡大学,1,1978.08,1982.05,0,,,学士,BS,微生物学,Microbiology
+2822580,5967610,dwd_scholar_education_background,b2716142,湖南大学,2,2005,2012,0,,,学士、硕士,Bachelor's and Master's,,
+1068840,4935840,dwd_scholar_education_background,b45129413,北京大学,2,1987.09,1992.07,0,化学系,Department of Chemistry,理学博士,Ph. D.,,
+516679,4626740,dwd_scholar_education_background,b7819t95,天津大学,2,2003.09,2006.03,0,,,硕士学位,M.S.,材料加工工程,Materials Processing Engineering
+2691310,5717440,dwd_scholar_education_background,b9982011,哈尔滨工业大学,2,2009.08,2013.06,0,,,工学学士学位,Bachelor of Engineering,自动化,Automation
+1205574,4969810,dwd_scholar_education_background,b9g836S3,西安交通大学,2,2007.07,2009.06,0,,,硕士学位,M.S.,法医遗传学,Forensic Genetics
+60850,4402920,dwd_scholar_education_background,bk5604270,哈尔滨工业大学,1,1998,2002,0,,,工学学士学位,Bachelor of Engineering,,
+1459111,5039630,dwd_scholar_education_background,c1391049,清华大学,1,2003.09,2007.07,0,,,博士,Ph.D,,
+2642522,5823020,dwd_scholar_education_background,c62K72l5,天津大学,2,2014.09,2017.01,0,材料科学与工程学院,School of Materials Science and Engineering,工学硕士,Master of Engineering,材料科学与工程,Materials Science and Engineering
+2567844,5800000,dwd_scholar_education_background,c72u4314,清华大学,2,,1985,0,,,硕士,,,
+2689680,5837410,dwd_scholar_education_background,cUd19454,中国科学院大学,1,2007.09,2010.07,0,中国科学院动物研究所,"Institute of Zoology, Chinese Academy of Sciences",博士,Doctor,,
+2632348,5707630,dwd_scholar_education_background,cy5650875,北京航空航天大学,1,2018.09,2021.01,0,,,硕士,MEng,计算机科学,Computer Sicence
+2639932,5820430,dwd_scholar_education_background,d05926028,中南大学,2,1999.09,2002.06,0,,,工学硕士,,,
+2602288,5809410,dwd_scholar_education_background,d147z884,南京农业大学,1,1978.09,1982.06,0,,,农学学士,Bachelor of Agriculture,土壤农业化学,Soil Agricultural Chemistry
+2010203,5456550,dwd_scholar_education_background,d9175464,北京大学,2,,2019.06,0,,,经济学学士,Bachelor of Economics,经济学,Economics
+2342258,5533770,dwd_scholar_education_background,d9424307,西安交通大学,2,,,0,,,管理学硕士,Master of Management,,
+2771359,5913080,dwd_scholar_education_background,e696y118,西安交通大学,1,1982.09,1986.07,0,,,工学学士,Bachelor of Engineering,计算机科学与技术,Computer Science and Technology
+2722226,5725820,dwd_scholar_education_background,en6404779,西安交通大学,2,,2008,0,,,硕士,M.S.,控制科学与工程,Control Science and Engineering
+2671258,5882620,dwd_scholar_education_background,f12544096,天津大学,1,1995.09,1999.07,0,,,本科（学士）,B.S.,环境工程,Environmental Engineering
+2568034,5800190,dwd_scholar_education_background,f47476i8,西北师范大学,3,1987,1987,0,,,本科,Bachelor,物理,Physics
+2354418,5618660,dwd_scholar_education_background,f64618375,清华大学,1,2010.09,2014.08,0,生命科学学院,School of Life Sciences,学士,Bachelor,,
+1446210,5144060,dwd_scholar_education_background,f8421235,哈尔滨工业大学,3,2012.09,2016.07,0,,,博士,Doctoral Degree,材料加工工程（焊接）,Materials Processing Engineering (Welding)
+2588185,5803500,dwd_scholar_education_background,f9365499,天津大学,2,1999.09,2003.07,0,,,学士,B.S.,金属材料专业,Metallic Materials
+2710584,5722370,dwd_scholar_education_background,fc347824,哈尔滨工业大学,2,2006.09,2008.07,0,,,硕士,Master,材料成型及控制工程（材料加工工程）,Materials Forming and Control Engineering (Materials Processing Engineering)
+2577826,5758410,dwd_scholar_education_background,fx16t708,复旦大学,1,,1991,0,,,学士,Bachelor,应用化学,Applied Chemistry
+2690440,5716570,dwd_scholar_education_background,g16413514,中山大学,1,2016,2019,0,,,理学博士,PhD,生态学,Ecology
+2631348,5706630,dwd_scholar_education_background,g1798ni9,中国科学技术大学,2,2005.09,2009.07,0,热科学和能源工程系,,工学学士,,热能与动力工程专业,
+2632518,5707800,dwd_scholar_education_background,g184590b,南京大学,2,2011.09,2014.01,0,,,工程硕士,,环境科学,
+2607966,5813040,dwd_scholar_education_background,g4b5d528,华中科技大学,1,2010,2014,0,,,博士,PhD,人工智能与自动化学院,School of Artificial Intelligence and Automation
+2681554,5833380,dwd_scholar_education_background,g8n14es9,中山大学,1,1987.09,1991.06,0,物理系,,本科,,物理学,
+2605290,5768140,dwd_scholar_education_background,g9052492,中国科学技术大学,1,,2008,0,,,学士,Bachelor,材料科学与工程,Materials Science and Engineering
+2929652,6092470,dwd_scholar_education_background,gHv3BXdHV,哈尔滨工业大学,1,,,0,,,工学博士,PhD in Engineering,材料科学与工程,Materials Science and Engineering
+981144,4821630,dwd_scholar_education_background,gy976830,武汉大学,2,1986.08,1989.07,0,,,硕士,MS,遗传学,Genetics
+1167236,4911700,dwd_scholar_education_background,h10726349,中国科学技术大学,1,2008.09,2012.06,0,,,理学学士,Bachelor of Science,,
+1472417,5152700,dwd_scholar_education_background,h11028032,浙江大学,1,2017.09,2021.01,0,,,博士,Ph.D,化学工程与技术,Chemical Engineering and Technology
+2576626,5757210,dwd_scholar_education_background,h475u702,浙江大学,1,2000.09,2004.07,0,,,博士,,,
+2615384,5772090,dwd_scholar_education_background,h76g9266,哈尔滨建筑大学,3,1996.09,1999.06,0,,,博士,Doctoral Degree,市政工程,Municipal Engineering
+8863,4297330,dwd_scholar_education_background,i10787829,天津大学,3,,,0,材料学院金属材料系,"School of Materials, Department of Metallic Materials",硕士,Master's Degree,,
+1436757,5095310,dwd_scholar_education_background,i11100703,东南大学,1,2014.03,2017.01,0,,School of Electrical Engineering,博士,Ph.D,,
+650119,4688880,dwd_scholar_education_background,i1467790,中山大学,1,2015.09,,1,海洋科学学院,School of Marine Science,,,,
+2661618,5872980,dwd_scholar_education_background,i2051756,复旦大学,1,,2006,0,,,博士,,医学,
+2689140,5836870,dwd_scholar_education_background,i631064p,西安交通大学,3,2003,2006,0,,,工学博士,Doctor of Engineering,材料科学与工程,Materials Science and Engineering
+2692070,5718200,dwd_scholar_education_background,iH6226165,青岛大学,1,2010,2014,0,,,学士,Bachelor,化学,Chemistry
+2763494,5911360,dwd_scholar_education_background,iN7169586,"Institute of Automation, Chinese Academy of Sciences",2,2002,2005,0,,,,M.S.,,Pattern Recognition/Artificial Intelligence
+2720006,5900640,dwd_scholar_education_background,iU6585598,上海交通大学,1,2013.09,2019.09,0,,,博士,PhD,生物学,Biology
+2410187,5681450,dwd_scholar_education_background,j0355628,西安交通大学,1,,1999,0,机械工程学院,School of Mechanical Engineering,工学学士学位,Bachelor of Engineering,,
+2680574,5832400,dwd_scholar_education_background,j10557213,北京大学,1,,1999,0,,,学士,Bachelor,物理,Physics
+10558,4354450,dwd_scholar_education_background,j35Q96p5,哈尔滨工业大学,3,2007.09,2011.07,0,,,工学博士,Doctor,,
+1265491,5053350,dwd_scholar_education_background,j5186728,哈尔滨工业大学,1,1991.09,1995.07,0,,,学士,Bachelor,焊接工艺及设备专业,Welding Technology and Equipment
+897611,4780570,dwd_scholar_education_background,j7621650,复旦大学,2,2016.09,,1,医学院,Medical College,博士,Doctor Degree,,
+2784794,5995360,dwd_scholar_education_background,jl741804,上海交通大学,1,2014.09,2018.06,0,,,博士,PhD,土木工程,Civil Engineering
+816446,4759920,dwd_scholar_education_background,k105j946,浙江大学,1,2006.09,2010.06,0,,,学士学位,bachelor degree,,
+2600318,5696080,dwd_scholar_education_background,k1i71120,浙江大学,2,2001.09,2004.07,0,动物科技学院动物营养与饲料系,,硕士,,,
+452716,4608610,dwd_scholar_education_background,k3539K29,东南大学,1,2000.09,2005.06,0,,,学士,Bachelor,,
+9093,4297560,dwd_scholar_education_background,k4496936,上海大学,2,2005,,0,,,硕士,Master,生物化工专业,Biochemical Engineering
+2682796,5715070,dwd_scholar_education_background,k8940k35,哈尔滨工业大学,3,2000.09,2004.07,0,,,本科,Bachelor,软件工程,Software Engineering
+2847996,5978690,dwd_scholar_education_background,k9249148,中国人民大学,1,1998.09,2001.07,0,,,博士,,管理学,
+2588535,5803850,dwd_scholar_education_background,k99908yl,南京大学,1,1992.09,1996.07,0,,,学士（本科生）,Bachelor,高分子化学与物理,Polymer Chemistry and Physics
+2602608,5809730,dwd_scholar_education_background,ku9788p6,哈尔滨工业大学,2,,2008,0,,,硕士,Master's degree,控制工程,Control Engineering
+2620572,5775230,dwd_scholar_education_background,ky6432f8,哈尔滨工业大学,2,1987.09,1990.01,0,机械工程系,Department of Mechanical Engineering,硕士学位,Master's Degree,,
+2676746,5886060,dwd_scholar_education_background,l3994990,圣路易斯华盛顿大学,2,2010.09,2015.05,0,,,博士,Ph.D,,
+2769083,5991940,dwd_scholar_education_background,l62e8263,浙江大学,2,2009.09,2014.06,0,,,硕博连读（博士）,Combined Master-Doctoral Program (PhD),植物学,Botany
+2669638,5881000,dwd_scholar_education_background,l75794326,中国科技大学,3,1996,1999,0,结构中心,,博士,,,
+2651912,5867370,dwd_scholar_education_background,m0812174,武汉水利电力学院,3,1985.02,1988.06,0,,,博士,PhD,水文学及水资源,Hydrology and Water Resources
+2680844,5832670,dwd_scholar_education_background,m12504395,北京大学,2,1996.09,2000.06,0,城市与环境学院,College of Urban and Environmental Sciences,理学学士,Bachelor of Science,,
+2239834,5577130,dwd_scholar_education_background,m63175299,中山大学,1,2010,2014,0,,,学士,Bachelor,地理与规划,Geography and Planning
+1840461,5277270,dwd_scholar_education_background,m6463952,中山大学,1,2001.09,2005.06,0,理工学院,,本科,B.Sc.,国家物理学基地班,National Physics Base Class
+2601538,5697300,dwd_scholar_education_background,m9559458,华中科技大学,2,,2011,0,,,学士,Bachelor,理学,Science
+2625008,5775570,dwd_scholar_education_background,n12088907,南京大学,1,1994.09,1998.06,0,,,学士,Bachelor,天文学,Astronomy
+593884,4640250,dwd_scholar_education_background,n3718r98,同济大学,2,2007.09,2010.03,0,土木工程学院,College of Civil Engineering,硕士,M.Sc,结构工程,Structural Engineering
+2712444,5724230,dwd_scholar_education_background,n76885v0,清华大学,1,1998,2007,0,数学科学系,Department of Mathematical Sciences,博士,PhD,,
+2616364,5773070,dwd_scholar_education_background,o10527803,东南大学,2,1993.09,1996.04,0,材料科学与工程学院,School of Materials Science and Engineering,硕士学位,Master's Degree,无机非金属材料,Inorganic Non-metallic Materials
+2747618,5732780,dwd_scholar_education_background,o11388643,中国科学院大学,2,,,0,,,博士后,Postdoc,,
+1743609,5296160,dwd_scholar_education_background,o11787383,浙江大学,1,2018,2023,0,建筑工程学院,College of Civil Engineering and Architecture,博士,Ph.D.,,
+2878120,6023150,dwd_scholar_education_background,o68m6919,北京大学,3,1990.09,1994.07,0,地理学系,,博士,,,
+2618184,5699610,dwd_scholar_education_background,o74752861,清华大学,1,2017.09,2021.01,0,,,博士,PhD,材料科学与工程,Materials Science and Engineering
+2691610,5717740,dwd_scholar_education_background,oa7289476,清华大学,1,1995.01,2000.06,0,,,工学学士,Bachelor of Engineering,能源与动力工程及控制,Energy and Power Engineering and Control
+2848626,5979320,dwd_scholar_education_background,p0958171,西安交通大学,2,,1998,0,,,硕士,Master,机械工程,Mechanical Engineering
+2748868,5734030,dwd_scholar_education_background,p17124b7,浙江大学,2,1993.09,1996.04,0,,,硕士,Master (M.S.),给排水（土木工程，供水工程方向）,"Water Supply and Drainage (Civil Engineering, Water Supply Engineering)"
+1686442,5129080,dwd_scholar_education_background,p3053211,中山大学,3,2009.09,2012.01,0,,,博士,Doctoral degree,,
+2740702,5729960,dwd_scholar_education_background,p340g086,法国里昂高等师范,4,,2012,0,,,博士学位,PhD,物理学,Physics
+2654222,5824480,dwd_scholar_education_background,p8585p92,浙江大学,1,1988.09,1999.07,0,材料科学与工程学系,Department of Materials Science and Engineering,学士、博士,,,
+2697856,5839440,dwd_scholar_education_background,p8z45662,清华大学,2,,1967,0,,,研究生,Master's Degree,焊接专业,Welding
+2683856,5716130,dwd_scholar_education_background,q12199507,北京航空航天大学,2,2010.09,2013.07,0,,,工学硕士,Master of Engineering,应用化学,Applied Chemistry
+2339732,5668190,dwd_scholar_education_background,q176z897,南京大学,1,2006.07,2009.07,0,,,,,,
+2725354,5848500,dwd_scholar_education_background,q3649032,北京大学,1,1992.09,1997.06,0,,,学士,BS,,
+2704698,5842180,dwd_scholar_education_background,q7492g7v,北京航空航天大学,3,,2002,0,,,博士,Ph.D.,材料学,Materials Science
+162999,4421480,dwd_scholar_education_background,q79pS244,清华大学,2,2003,2006,0,,,硕士,Master,化学工程,Chemical Engineering
+2680394,5832220,dwd_scholar_education_background,qi5788688,北京大学,2,2015.09,2016.07,0,,,博士,,高分子化学与物理,
+2708078,5845560,dwd_scholar_education_background,r375t283,清华大学,3,,2011,0,物理系,Department of Physics,博士,Ph.D.,凝聚态物理专业,Condensed Matter Physics
+2572360,5754100,dwd_scholar_education_background,r9386491,北京师范大学,2,2011.09,2014.07,0,,,硕士,,发展与教育心理学,
+22963,4356480,dwd_scholar_education_background,rm7680015,北京大学,1,2009.09,2013.07,0,,,学士,Bachelor's Degree,,
+2828236,6010130,dwd_scholar_education_background,ry8619190,南京大学,3,1998.09,2003.01,0,,,博士,Ph.D.,生态学,Ecology
+2714664,5848050,dwd_scholar_education_background,s1005922,浙江大学,2,2008.09,2013.09,0,高分子科学与工程学系,Department of Polymer Science and Engineering,理学博士,Doctor of Science (Ph.D.),高分子科学与工程,Polymer Science and Engineering
+1358371,5025940,dwd_scholar_education_background,s11835140,清华大学,1,2004.09,2008.05,0,,,学士,BS,化学工程,Chemical Engineering
+2435592,5602930,dwd_scholar_education_background,s2u69g36,西安交通大学,1,2004.09,2008.07,0,,,工学学士,Bachelor of Engineering,热能与动力工程专业,热能与动力工程
+1592127,5113740,dwd_scholar_education_background,s4484924,复旦大学,2,2009.09,2013.06,0,附属华山医院,Huashan Hospital,哲学博士,PhD,麻醉学,Anesthesiology
+1444473,5036050,dwd_scholar_education_background,s466D347,华中科技大学,1,2018.09,2022.09,0,,,博士,PhD in Business Adminstration & Sustainable Finance,工商管理与可持续金融,
+33130,4367140,dwd_scholar_education_background,sE5357902,湖南大学,1,,1992,0,,,硕士,Master,电机工程,Electrical Engineering
+2571930,5753670,dwd_scholar_education_background,sR5249751,中国科学院大气物理研究所,2,2010,2015,0,,,博士,,气象学,
+2680914,5832740,dwd_scholar_education_background,sS8007685,哈尔滨工业大学,1,1995.09,1999.07,0,,,本科,Bachelor,,
+2596552,5807770,dwd_scholar_education_background,sx5509191,武汉大学,3,,1997.05,0,,,理学博士,Doctor of Philosophy,电化学,Electrochemistry
+2687230,5834960,dwd_scholar_education_background,t02195m7,哈尔滨工业大学,3,2001.09,2005.07,0,,,博士,,材料加工,
+2564864,5797020,dwd_scholar_education_background,t4992855,北京大学,1,1978,1982,0,,,学士,,物理化学,
+2306343,5660490,dwd_scholar_education_background,t7f30120,上海大学,1,,,0,上海市应用数学和力学研究所,Shanghai Institute of Applied Mathematics and Mechanics,硕士、博士（澳大利亚西悉尼大学联合培养）,"Master and Doctor (Jointly trained by Western Sydney University, Australia)",固体力学专业,Solid Mechanics
+2811576,6003710,dwd_scholar_education_background,t9681891,清华大学,2,,2001.01,0,电机系,,工学硕士,,,
+2934342,6046600,dwd_scholar_education_background,tALFnfXEr,中国科学院,1,,2016,0,生态环境研究中心,Research Center for Eco-Environmental Sciences,博士,Ph.D.,,
+1975959,5363230,dwd_scholar_education_background,tI8517136,中山大学,1,,,0,化学与化学工程学院,School of Chemistry and Chemical Engineering,,,,
+2686670,5834400,dwd_scholar_education_background,te5807900,哈尔滨工业大学,3,2004.03,2010.07,0,,,博士,PhD,控制科学与工程,Control Science and Engineering
+2876960,6021990,dwd_scholar_education_background,tfGTPYqO4,浙江大学,5,1986.09,1990.07,0,,,工学学士,Bachelor of Engineering,化工机械及设备专业,Chemical Machinery and Equipment
+680938,4726320,dwd_scholar_education_background,tl33f408,南开大学,1,2005.09,2009.06,0,,,学士,B.S,环境科学,Environmental Sciences
+8953,4297420,dwd_scholar_education_background,tu7027272,清华大学,1,2004.08,2008.07,0,物理系,Physics Department,理学学士,B.S.,,
+2587311,5762450,dwd_scholar_education_background,uL4942565,清华大学,2,2004.01,2007.01,0,,,硕士,,材料科学与工程系,
+1042717,4926250,dwd_scholar_education_background,v47N2l65,阿尔卡拉大学,2,2007.01,2008.09,0,,,硕士,MSc,,
+2747128,5732290,dwd_scholar_education_background,vB2749755,浙江大学,1,2009.09,2013.08,0,,,学士学位,Bachelor's Degree,高分子科学与工程,Polymer Science and Engineering
+2755248,5984250,dwd_scholar_education_background,vVeTrsDGF,香港城市大学,3,2018.07,2021.07,0,,,博士,PhD,能源与环境,Energy and Environment
+2613894,5816920,dwd_scholar_education_background,vm7160546,浙江大学,1,2014.09,2017.06,0,,,博士,PhD,神经科学,Neuroscience
+2731888,5727290,dwd_scholar_education_background,w10700756,达特茅斯学院,1,2016,2021,0,,,博士,PhD,化学,Chemistry
+2786044,5996610,dwd_scholar_education_background,w1u579w1,天津大学,1,2006.03,2009.03,0,电信学院,School of Electronic and Information Engineering,博士,Doctor of Philosophy,微电子学,Microelectronics
+2711294,5723080,dwd_scholar_education_background,w26153v2,浙江大学,2,2004.09,2008.06,0,,,学士,Bachelor's degree,土木工程,Civil Engineering
+2566544,5798700,dwd_scholar_education_background,w376816r,北京大学,1,1965.09,1970.03,0,,,学士,B.S.,生物学,Biology
+2615074,5771780,dwd_scholar_education_background,w433mp82,西安交通大学,2,1985.09,1988.07,0,,,硕士,Master,机械制造,Mechanical Manufacturing
+2666058,5877420,dwd_scholar_education_background,w580172t,哈尔滨工业大学,1,1989,1993,0,,,学士学位,Bachelor's Degree,计算机及应用,Computer and Application
+2607356,5812430,dwd_scholar_education_background,w73h1431,北京大学,2,1961.09,1967.07,0,,,研究生,,普通心理学专业,
+2606756,5811830,dwd_scholar_education_background,w76i19e1,瑞士巴塞尔大学/弗里德里奇-米歇尔生物医学研究所,2,,2004,0,,,博士,PhD,,
+2589745,5805060,dwd_scholar_education_background,w814247b,纽约州立大学布法罗分校,2,,2009,0,,,博士,Ph.D.,计算机科学与工程,Computer Science and Engineering
+162339,4420900,dwd_scholar_education_background,w856058I,中国科学技术大学,1,2002.09,2006.07,0,,,学士,Bachelor,,
+2592968,5764010,dwd_scholar_education_background,wV5281864,北京大学,3,1992.09,1997.07,0,,,学士,Bachelor,生命科学,Life Sciences
+3096189,6270240,dwd_scholar_education_background,wl5175709,Dartmouth College,1,,,1,,,,Ph.D. student,,
+2646448,5711490,dwd_scholar_education_background,x10857871,北京大学,1,2004.09,2009.07,0,,,博士,,凝聚态物理,
+1575307,5186910,dwd_scholar_education_background,x41939k4,清华大学,2,2006.08,2012.01,0,计算机科学与技术系,Dept. of Computer Science and Technology,博士,Ph.D,,
+2778392,5945950,dwd_scholar_education_background,x5170652,北京科技大学,1,2010.09,2014.06,0,,,学士,Undergraduate Student (B.Eng.),材料科学与工程,School of Materials Science and Engineering
+2615894,5772600,dwd_scholar_education_background,x740s852,南开大学,2,2009.09,2015.06,0,物理科学学院,,博士,,,
+1876547,5348380,dwd_scholar_education_background,xa9639697,清华大学,1,2008.09,2012.07,0,,,学士,Bachelor,,IIIS
+2703586,5894460,dwd_scholar_education_background,y66020968,美国普渡大学,3,2004,2009,0,,,博士,PhD,化学系,Department of Chemistry
+2638042,5863740,dwd_scholar_education_background,yW5432142,马斯达尔学院,1,2015.04,2016.04,0,,,,,,
+2644958,5710000,dwd_scholar_education_background,yv6829591,清华大学,3,1991.09,1996.07,0,材料科学与工程系,,工学学士,,材料科学与工程,
+2678434,5830260,dwd_scholar_education_background,z021r311,山东大学,2,2004.09,2008.07,0,,,本科,,环境科学,
+2688550,5836280,dwd_scholar_education_background,z861s700,武汉大学,1,1978.09,1982.07,0,化学系,,,,,
+2596032,5807250,dwd_scholar_education_background,zn5008907,浙江大学,1,1998,2001,0,,,博士,,,

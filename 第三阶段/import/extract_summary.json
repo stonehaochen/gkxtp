@@ -1,0 +1,25 @@
+{
+  "extracted_at": "2026-12-14 02:17:37",
+  "elapsed_seconds": 188.58,
+  "mysql_database": "gkx",
+  "nodes": {
+    "Scholar": 1612,
+    "Organization": 604,
+    "Paper": 896,
+    "ResearchField": 1360,
+    "total": 4472
+  },
+  "relationships": {
+    "COAUTHOR_WITH": 355,
+    "WORKED_AT": 1936,
+    "STUDIED_AT": 662,
+    "PUBLISHED": 900,
+    "RESEARCHES_IN": 1433,
+    "total": 5286
+  },
+  "highlights": {
+    "academicians": 2,
+    "enriched_orgs": 49,
+    "supplemented_current_worked_at": 932
+  }
+}

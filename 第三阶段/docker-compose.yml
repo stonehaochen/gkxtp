@@ -1,0 +1,47 @@
+name: gkxtp2-phase3
+
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: gkxtp2-phase3-neo4j
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - "47474:7474"   # Neo4j Browser Web UI (http://211.81.248.211:47474)
+      - "47687:7687"   # Bolt protocol (bolt://211.81.248.211:47687)
+    environment:
+      - NEO4J_AUTH=neo4j/Gkxtp@2026
+      - NEO4J_server_memory_heap_initial__size=1G
+      - NEO4J_server_memory_heap_max__size=2G
+      - NEO4J_server_memory_pagecache_size=1G
+    volumes:
+      - ./data:/data
+      - ./logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p 'Gkxtp@2026' 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+
+  webapp:
+    image: gkxtp2-phase3-webapp
+    build:
+      context: ./webapp
+      dockerfile: Dockerfile
+    container_name: gkxtp2-phase3-webapp
+    restart: unless-stopped
+    network_mode: bridge
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "48765:8765"   # 第三阶段 Web 可视化与单节点间接关系系统 (http://211.81.248.211:48765)
+    environment:
+      - NEO4J_URI=bolt://host.docker.internal:47687
+      - NEO4J_USER=neo4j
+      - NEO4J_PASSWORD=Gkxtp@2026
+      - REPORT_DIR=/app/import
+    volumes:
+      - ./import:/app/import:ro

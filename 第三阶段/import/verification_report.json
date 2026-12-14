@@ -1,0 +1,454 @@
+{
+  "verified_at": "2026-12-14 02:20:37",
+  "neo4j_uri": "bolt://211.81.248.211:47687",
+  "mysql_host": "183.240.141.251:3318/gkx",
+  "graph_counts": {
+    "nodes": {
+      "Scholar": 1612,
+      "ResearchField": 1360,
+      "Paper": 896,
+      "Organization": 604
+    },
+    "relationships": {
+      "WORKED_AT": 1936,
+      "RESEARCHES_IN": 1433,
+      "PUBLISHED": 900,
+      "STUDIED_AT": 662,
+      "COAUTHOR_WITH": 355
+    }
+  },
+  "demo_center_scholar": {
+    "scholar_id": "0s46o832",
+    "display_name": "张远航",
+    "name_zh": "张远航",
+    "name_en": "Yuanhang Zhang",
+    "current_org_zh": "北京大学",
+    "h_index": 91,
+    "co_cnt": 2,
+    "work_cnt": 1,
+    "edu_cnt": 1,
+    "paper_cnt": 2,
+    "field_cnt": 10
+  },
+  "indirect_relation_samples": [
+    {
+      "target_id": "zn5008907",
+      "target_name": "张金超",
+      "target_org": "河北大学",
+      "target_h": 50,
+      "rel_tag": "同机构同事",
+      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 张金超",
+      "score": 0.65
+    },
+    {
+      "target_id": "UR5414492",
+      "target_name": "陈大春",
+      "target_org": "北京回龙观医院",
+      "target_h": 35,
+      "rel_tag": "同机构同事",
+      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 陈大春",
+      "score": 0.65
+    },
+    {
+      "target_id": "3216791a",
+      "target_name": "李法新",
+      "target_org": "北京大学",
+      "target_h": 31,
+      "rel_tag": "同机构同事",
+      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 李法新",
+      "score": 0.65
+    },
+    {
+      "target_id": "Y11693125",
+      "target_name": "Sibai Li",
+      "target_org": "北京大学",
+      "target_h": 12,
+      "rel_tag": "同机构同事",
+      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- Sibai Li",
+      "score": 0.65
+    },
+    {
+      "target_id": "v8844309",
+      "target_name": "xiaoting zhang",
+      "target_org": "北京大学",
+      "target_h": 8,
+      "rel_tag": "同机构同事",
+      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- xiaoting zhang",
+      "score": 0.65
+    },
+    {
+      "target_id": "813o815W",
+      "target_name": "刘天博",
+      "target_org": "山东大学前沿交叉科学青岛研究院",
+      "target_h": 125,
+      "rel_tag": "同校校友",
+      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 刘天博",
+      "score": 0.55
+    },
+    {
+      "target_id": "392a1o67",
+      "target_name": "姚亚刚",
+      "target_org": "中国科学院大学",
+      "target_h": 63,
+      "rel_tag": "同校校友",
+      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 姚亚刚",
+      "score": 0.55
+    },
+    {
+      "target_id": "811A44J5",
+      "target_name": "熊旭深",
+      "target_org": "浙江大学",
+      "target_h": 19,
+      "rel_tag": "同校校友",
+      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 熊旭深",
+      "score": 0.55
+    },
+    {
+      "target_id": "471O1774",
+      "target_name": "Zhibin Zhang",
+      "target_org": "北京大学",
+      "target_h": 19,
+      "rel_tag": "同校校友",
+      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- Zhibin Zhang",
+      "score": 0.55
+    },
+    {
+      "target_id": "33Gv4841",
+      "target_name": "张小威",
+      "target_org": "中国科学院大学",
+      "target_h": 18,
+      "rel_tag": "同校校友",
+      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 张小威",
+      "score": 0.55
+    }
+  ],
+  "relation_verifications": [
+    {
+      "rel_type": "COAUTHOR_WITH",
+      "source_table": "dwd_scholar_coauthor",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "31q2b465",
+        "s1_name": "孙军",
+        "co_scholar_id": "2b59r165",
+        "s2_name": "刘刚",
+        "source_t_id": "138668560",
+        "record_id": "92333524",
+        "co_paper_count": 185
+      },
+      "mysql": {
+        "t_id": 138668560,
+        "id": 92333524,
+        "scholar_id": "31q2b465",
+        "co_scholar_id": "2b59r165",
+        "co_paper_count": 185
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "co_scholar_id": true,
+        "co_paper_count": true
+      },
+      "mysql_verification_sql": "SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count FROM dwd_scholar_coauthor WHERE t_id = 138668560;"
+    },
+    {
+      "rel_type": "COAUTHOR_WITH",
+      "source_table": "dwd_scholar_coauthor",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "73w6l136",
+        "s1_name": "刘雨溪",
+        "co_scholar_id": "65616a49",
+        "s2_name": "邓积光",
+        "source_t_id": "157292220",
+        "record_id": "92820881",
+        "co_paper_count": 182
+      },
+      "mysql": {
+        "t_id": 157292220,
+        "id": 92820881,
+        "scholar_id": "73w6l136",
+        "co_scholar_id": "65616a49",
+        "co_paper_count": 182
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "co_scholar_id": true,
+        "co_paper_count": true
+      },
+      "mysql_verification_sql": "SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count FROM dwd_scholar_coauthor WHERE t_id = 157292220;"
+    },
+    {
+      "rel_type": "WORKED_AT",
+      "source_table": "dwd_scholar_work_experience",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "348e5669",
+        "scholar_name": "陈军",
+        "org_zh": "南开大学",
+        "source_t_id": "14127730",
+        "record_id": "1383",
+        "position_zh": "院长",
+        "start_time": "2016.01",
+        "end_time": "2019.07",
+        "is_current": 0
+      },
+      "mysql": {
+        "t_id": 14127730,
+        "id": 1383,
+        "scholar_id": "348e5669",
+        "name_en": "Jun Chen",
+        "name_zh": "陈军",
+        "org_name_zh": "南开大学",
+        "position_zh": "院长",
+        "start_time": "2016.01",
+        "end_time": "2019.07",
+        "is_current": 0
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "org_name_zh": true,
+        "position_zh": true,
+        "start_time": true,
+        "is_current": true
+      },
+      "mysql_verification_sql": "SELECT w.t_id, w.id, w.scholar_id, s.name_en, s.name_zh, w.org_name_zh, w.position_zh, w.start_time, w.end_time, w.is_current FROM dwd_scholar_work_experience w JOIN dwd_scholar s ON w.scholar_id = s.scholar_id WHERE w.t_id = 14127730;"
+    },
+    {
+      "rel_type": "WORKED_AT",
+      "source_table": "dwd_scholar_work_experience",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "t22h749w",
+        "scholar_name": "黄维",
+        "org_zh": "教育部柔性电子前沿科学中心",
+        "source_t_id": "16082890",
+        "record_id": "3398148",
+        "position_zh": "首席科学家",
+        "start_time": "2020.04",
+        "end_time": "",
+        "is_current": 1
+      },
+      "mysql": {
+        "t_id": 16082890,
+        "id": 3398148,
+        "scholar_id": "t22h749w",
+        "name_en": "Wei Huang",
+        "name_zh": "黄维",
+        "org_name_zh": "教育部柔性电子前沿科学中心",
+        "position_zh": "首席科学家",
+        "start_time": "2020.04",
+        "end_time": "",
+        "is_current": 1
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "org_name_zh": true,
+        "position_zh": true,
+        "start_time": true,
+        "is_current": true
+      },
+      "mysql_verification_sql": "SELECT w.t_id, w.id, w.scholar_id, s.name_en, s.name_zh, w.org_name_zh, w.position_zh, w.start_time, w.end_time, w.is_current FROM dwd_scholar_work_experience w JOIN dwd_scholar s ON w.scholar_id = s.scholar_id WHERE w.t_id = 16082890;"
+    },
+    {
+      "rel_type": "STUDIED_AT",
+      "source_table": "dwd_scholar_education_background",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "8Oi8X1G5",
+        "scholar_name": "李伟",
+        "org_zh": "中国科学技术大学",
+        "source_t_id": "4351320",
+        "record_id": "2326",
+        "degree_zh": "凝聚态物理学士",
+        "major_zh": "",
+        "start_time": "2003",
+        "end_time": "2007"
+      },
+      "mysql": {
+        "t_id": 4351320,
+        "id": 2326,
+        "scholar_id": "8Oi8X1G5",
+        "name_en": "Wei Li",
+        "name_zh": "李伟",
+        "org_name_zh": "中国科学技术大学",
+        "degree_zh": "凝聚态物理学士",
+        "major_zh": "",
+        "start_time": "2003",
+        "end_time": "2007"
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "org_name_zh": true,
+        "degree_zh": true,
+        "start_time": true
+      },
+      "mysql_verification_sql": "SELECT e.t_id, e.id, e.scholar_id, s.name_en, s.name_zh, e.org_name_zh, e.degree_zh, e.major_zh, e.start_time, e.end_time FROM dwd_scholar_education_background e JOIN dwd_scholar s ON e.scholar_id = s.scholar_id WHERE e.t_id = 4351320;"
+    },
+    {
+      "rel_type": "STUDIED_AT",
+      "source_table": "dwd_scholar_education_background",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "t4992855",
+        "scholar_name": "Jiujun Zhang",
+        "org_zh": "北京大学",
+        "source_t_id": "5797020",
+        "record_id": "2564864",
+        "degree_zh": "学士",
+        "major_zh": "物理化学",
+        "start_time": "1978",
+        "end_time": "1982"
+      },
+      "mysql": {
+        "t_id": 5797020,
+        "id": 2564864,
+        "scholar_id": "t4992855",
+        "name_en": "Jiujun Zhang",
+        "name_zh": "",
+        "org_name_zh": "北京大学",
+        "degree_zh": "学士",
+        "major_zh": "物理化学",
+        "start_time": "1978",
+        "end_time": "1982"
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "org_name_zh": true,
+        "degree_zh": true,
+        "start_time": true
+      },
+      "mysql_verification_sql": "SELECT e.t_id, e.id, e.scholar_id, s.name_en, s.name_zh, e.org_name_zh, e.degree_zh, e.major_zh, e.start_time, e.end_time FROM dwd_scholar_education_background e JOIN dwd_scholar s ON e.scholar_id = s.scholar_id WHERE e.t_id = 5797020;"
+    },
+    {
+      "rel_type": "PUBLISHED",
+      "source_table": "dwd_scholar_paper_relation",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "s4484924",
+        "scholar_name": "Peiying Li",
+        "paper_id": "25831203",
+        "paper_title": "小胶质细胞/巨噬细胞极化动力学揭示局灶性脑缺血后损伤扩展的新机制",
+        "doi": "10.1161/strokeaha.112.659656",
+        "source_t_id": "14337750",
+        "record_id": "37549062",
+        "year": 2012,
+        "citations": 1563
+      },
+      "mysql": {
+        "t_id": 14337750,
+        "id": 37549062,
+        "scholar_id": "s4484924",
+        "paper_id": 25831203,
+        "year": 2012,
+        "citations": 1563,
+        "zh_name": "小胶质细胞/巨噬细胞极化动力学揭示局灶性脑缺血后损伤扩展的新机制",
+        "en_name": "Microglia/macrophage polarization dynamics reveal novel mechanism of injury expansion after focal cerebral ischemia",
+        "doi": "10.1161/strokeaha.112.659656"
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "paper_id": true,
+        "year": true,
+        "citations": true,
+        "doi": true
+      },
+      "mysql_verification_sql": "SELECT pr.t_id, pr.id, pr.scholar_id, pr.paper_id, pr.year, pr.citations, p.zh_name, p.en_name, p.doi FROM dwd_scholar_paper_relation pr JOIN dwd_scholar_papers p ON pr.paper_id = p.id WHERE pr.t_id = 14337750 AND p.is_deleted = 0;"
+    },
+    {
+      "rel_type": "PUBLISHED",
+      "source_table": "dwd_scholar_paper_relation",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "sw77z280",
+        "scholar_name": "封东来",
+        "paper_id": "10121026",
+        "paper_title": "高温超导体中普遍存在强电子声子耦合的证据",
+        "doi": "10.1038/35087518",
+        "source_t_id": "23495940",
+        "record_id": "59400705",
+        "year": 2001,
+        "citations": 1113
+      },
+      "mysql": {
+        "t_id": 23495940,
+        "id": 59400705,
+        "scholar_id": "sw77z280",
+        "paper_id": 10121026,
+        "year": 2001,
+        "citations": 1113,
+        "zh_name": "高温超导体中普遍存在强电子声子耦合的证据",
+        "en_name": "Evidence for Ubiquitous Strong Electron–phonon Coupling in High-Temperature Superconductors",
+        "doi": "10.1038/35087518"
+      },
+      "field_checks": {
+        "record_id": true,
+        "scholar_id": true,
+        "paper_id": true,
+        "year": true,
+        "citations": true,
+        "doi": true
+      },
+      "mysql_verification_sql": "SELECT pr.t_id, pr.id, pr.scholar_id, pr.paper_id, pr.year, pr.citations, p.zh_name, p.en_name, p.doi FROM dwd_scholar_paper_relation pr JOIN dwd_scholar_papers p ON pr.paper_id = p.id WHERE pr.t_id = 23495940 AND p.is_deleted = 0;"
+    },
+    {
+      "rel_type": "RESEARCHES_IN",
+      "source_table": "dwd_scholar_research_direction",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "348e5669",
+        "scholar_name": "陈军",
+        "field_name": "Field Emission Technology",
+        "source_t_id": "9797080",
+        "record_id": "5529",
+        "field_index": 4
+      },
+      "mysql": {
+        "t_id": 9797080,
+        "id": 5529,
+        "scholar_id": "348e5669",
+        "fields": "Rechargeable Battery Materials;Electrocatalysis;Carbon Nanotubes;Field Emission Technology;Triboelectric Nanogenerators;Stroke Neuroscience;Incremental Sheet Forming;Geospatial Information Science;Ion Channel Biophysics;Titanium Alloy Processing"
+      },
+      "field_checks": {
+        "scholar_id": true,
+        "field_in_mysql_fields": true
+      },
+      "mysql_verification_sql": "SELECT t_id, id, scholar_id, fields FROM dwd_scholar_research_direction WHERE t_id = 9797080;"
+    },
+    {
+      "rel_type": "RESEARCHES_IN",
+      "source_table": "dwd_scholar_research_direction",
+      "passed": true,
+      "neo4j": {
+        "scholar_id": "348e5669",
+        "scholar_name": "陈军",
+        "field_name": "Stroke Neuroscience",
+        "source_t_id": "9797080",
+        "record_id": "5529",
+        "field_index": 6
+      },
+      "mysql": {
+        "t_id": 9797080,
+        "id": 5529,
+        "scholar_id": "348e5669",
+        "fields": "Rechargeable Battery Materials;Electrocatalysis;Carbon Nanotubes;Field Emission Technology;Triboelectric Nanogenerators;Stroke Neuroscience;Incremental Sheet Forming;Geospatial Information Science;Ion Channel Biophysics;Titanium Alloy Processing"
+      },
+      "field_checks": {
+        "scholar_id": true,
+        "field_in_mysql_fields": true
+      },
+      "mysql_verification_sql": "SELECT t_id, id, scholar_id, fields FROM dwd_scholar_research_direction WHERE t_id = 9797080;"
+    }
+  ],
+  "summary": {
+    "total_checked": 10,
+    "passed": 10,
+    "failed": 0
+  }
+}

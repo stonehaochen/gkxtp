@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第三阶段 · 科技单节点间接关系业务知识图谱</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <script src="/static/vendor/echarts.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>科技单节点间接关系 · 真实业务知识图谱</h1>
+        <p class="subtitle">智谱深圳第二实习组（第三阶段 · 12月19日里程碑） | 4 类实体 · 5 类关系 · MySQL 源库可核验</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <a class="nav-pill" href="#verify-section">MySQL 核验报告</a>
+      <span id="health-badge" class="badge badge-loading">正在连接 Neo4j...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI 卡片行 -->
+    <section class="stats-row" id="stats-row">
+      <div class="stat-card">
+        <div class="stat-label">科技专家 (Scholar)</div>
+        <div class="stat-value" id="stat-scholars">--</div>
+        <div class="stat-sub">源自 dwd_scholar</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">机构 / 高校 (Organization)</div>
+        <div class="stat-value" id="stat-orgs">--</div>
+        <div class="stat-sub">多源标准化 + 维度表补全</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">学术论文 (Paper)</div>
+        <div class="stat-value" id="stat-papers">--</div>
+        <div class="stat-sub">源自 dwd_scholar_papers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">研究方向 (ResearchField)</div>
+        <div class="stat-value" id="stat-fields">--</div>
+        <div class="stat-sub">源自 research_direction</div>
+      </div>
+      <div class="stat-card stat-card-wide">
+        <div class="stat-label">业务关系总量 (5 类关系)</div>
+        <div class="stat-value" id="stat-rels">--</div>
+        <div class="stat-sub" id="stat-rels-detail">加载中...</div>
+      </div>
+      <div class="stat-card stat-card-ok" onclick="document.getElementById('verify-section').scrollIntoView({behavior:'smooth'})">
+        <div class="stat-label">MySQL 源库核验</div>
+        <div class="stat-value" id="stat-verify">--</div>
+        <div class="stat-sub">点击查看逐字段核对</div>
+      </div>
+    </section>
+
+    <!-- 主工作区：左图+Cypher，右侧专家检索/详情/间接关系 -->
+    <section class="workspace">
+      <div class="left-col">
+        <!-- 图谱可视化卡片 -->
+        <div class="card graph-card">
+          <div class="card-header">
+            <div>
+              <h2>多关系交互图谱 <span id="active-scholar-label" class="muted-tag"></span></h2>
+            </div>
+            <div class="toolbar">
+              <div class="btn-group">
+                <button id="btn-depth-1" class="btn btn-primary" onclick="setDepth(1)">1 跳全景</button>
+                <button id="btn-depth-2" class="btn btn-outline" onclick="setDepth(2)">2 跳间接关系网</button>
+              </div>
+              <button class="btn btn-ghost" onclick="resetGraphZoom()">重置视图</button>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <span class="filter-title">关系筛选：</span>
+            <label class="chip chip-coauthor"><input type="checkbox" value="COAUTHOR_WITH" checked onchange="reloadNetwork()" /> COAUTHOR_WITH 合作</label>
+            <label class="chip chip-worked"><input type="checkbox" value="WORKED_AT" checked onchange="reloadNetwork()" /> WORKED_AT 任职</label>
+            <label class="chip chip-studied"><input type="checkbox" value="STUDIED_AT" checked onchange="reloadNetwork()" /> STUDIED_AT 求学</label>
+            <label class="chip chip-published"><input type="checkbox" value="PUBLISHED" checked onchange="reloadNetwork()" /> PUBLISHED 论文</label>
+            <label class="chip chip-field"><input type="checkbox" value="RESEARCHES_IN" checked onchange="reloadNetwork()" /> RESEARCHES_IN 方向</label>
+          </div>
+
+          <div id="graph-canvas" class="graph-canvas"></div>
+          <div class="graph-footer">
+            <span>图例：<i class="dot dot-center"></i>核心专家 <i class="dot dot-scholar"></i>科技专家 <i class="dot dot-org"></i>机构/高校 <i class="dot dot-paper"></i>学术论文 <i class="dot dot-field"></i>研究方向</span>
+            <span id="graph-meta" class="muted"></span>
+          </div>
+        </div>
+
+        <!-- Cypher 查询控制台 -->
+        <div class="card cypher-card">
+          <div class="card-header">
+            <h2>Cypher 只读查询控制台</h2>
+            <button class="btn btn-primary" onclick="runCypher()">运行查询 (Ctrl+Enter)</button>
+          </div>
+          <div class="preset-row" id="preset-row"></div>
+          <textarea id="cypher-input" class="cypher-input" rows="4" placeholder="输入只读 Cypher 查询语句..."></textarea>
+          <div id="cypher-status" class="cypher-status"></div>
+          <div id="cypher-table-wrap" class="table-wrap"></div>
+        </div>
+      </div>
+
+      <!-- 右侧洞察栏 -->
+      <aside class="sidebar">
+        <!-- 专家检索 -->
+        <div class="card">
+          <div class="card-header">
+            <h2>专家检索（切换中心节点）</h2>
+          </div>
+          <div class="search-row">
+            <input id="search-input" type="text" placeholder="姓名 / 机构 / scholar_id（如 清华大学）" />
+            <button class="btn btn-primary" onclick="searchScholars()">检索</button>
+          </div>
+          <div id="scholar-list" class="scroll-list"></div>
+        </div>
+
+        <!-- 单节点间接关系排行（核心业务） -->
+        <div class="card">
+          <div class="card-header">
+            <h2>单节点间接关系挖掘</h2>
+            <span id="indirect-count" class="muted-tag"></span>
+          </div>
+          <p class="hint">融合间接合作、同论文、同机构、校友、职教交叉、同方向 6 类路径，自动计算关联强度分（0~100）并标注关系类型。</p>
+          <div id="indirect-list" class="scroll-list tall-list"></div>
+        </div>
+
+        <!-- 实体属性详情 -->
+        <div class="card">
+          <div class="card-header">
+            <h2>当前选中实体属性</h2>
+          </div>
+          <div id="entity-detail" class="entity-detail">点击图谱任意节点查看全部属性与 MySQL 溯源主键。</div>
+        </div>
+
+        <!-- 机构 Top 10 -->
+        <div class="card">
+          <div class="card-header">
+            <h2>高频机构 Top 10</h2>
+          </div>
+          <div id="top-orgs-list" class="tag-list"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- MySQL 源数据核验报告区 -->
+    <section class="card verify-card" id="verify-section">
+      <div class="card-header">
+        <div>
+          <h2>MySQL 源库逐字段核验报告（全 5 类关系）</h2>
+          <p class="hint" id="verify-meta">加载核验结果中...</p>
+        </div>
+      </div>
+      <div id="verify-list" class="verify-grid"></div>
+    </section>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

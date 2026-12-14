@@ -1,0 +1,1434 @@
+record_id,source_t_id,source_table,scholar_id,field_key,field_index
+3408560,12461030,dwd_scholar_research_direction,01a80222,massive mimo systems,1
+3408560,12461030,dwd_scholar_research_direction,01a80222,wireless channel modeling,2
+3408560,12461030,dwd_scholar_research_direction,01a80222,partial discharge localization,3
+2840958,11942610,dwd_scholar_research_direction,020521G2,small interfering rna therapeutics,1
+2840958,11942610,dwd_scholar_research_direction,020521G2,sirna delivery systems,2
+2840958,11942610,dwd_scholar_research_direction,020521G2,epigenetic regulation in cancer,3
+2840958,11942610,dwd_scholar_research_direction,020521G2,dental and craniofacial disease genetics,4
+2840958,11942610,dwd_scholar_research_direction,020521G2,osteogenic differentiation regulation,5
+1640618,10987520,dwd_scholar_research_direction,03o49863,solar physics,1
+1640618,10987520,dwd_scholar_research_direction,03o49863,space physics,2
+2382427,11496330,dwd_scholar_research_direction,0461867n,subway fire safety,1
+2382427,11496330,dwd_scholar_research_direction,0461867n,tunnel fire smoke control,2
+2382427,11496330,dwd_scholar_research_direction,0461867n,urban rail transit emergency management,3
+2382427,11496330,dwd_scholar_research_direction,0461867n,pool fire combustion characteristics,4
+2382427,11496330,dwd_scholar_research_direction,0461867n,radiation temperature measurement,5
+2382427,11496330,dwd_scholar_research_direction,0461867n,fire risk assessment,6
+2382427,11496330,dwd_scholar_research_direction,0461867n,building fire safety,7
+2382427,11496330,dwd_scholar_research_direction,0461867n,industrial accident emergency response,8
+2382427,11496330,dwd_scholar_research_direction,0461867n,mine fire control,9
+2382427,11496330,dwd_scholar_research_direction,0461867n,forest fire dynamics,10
+2356401,11439290,dwd_scholar_research_direction,067pz957,water purification and pollutant removal technology,1
+2356401,11439290,dwd_scholar_research_direction,067pz957,persistent organic pollutants detection and risk assessment,2
+2356401,11439290,dwd_scholar_research_direction,067pz957,water quality monitoring,3
+2356401,11439290,dwd_scholar_research_direction,067pz957,electrocatalytic water splitting,4
+2356401,11439290,dwd_scholar_research_direction,067pz957,co2 electrochemical reduction,5
+2356401,11439290,dwd_scholar_research_direction,067pz957,supercapacitor electrode materials,6
+2356401,11439290,dwd_scholar_research_direction,067pz957,sewage sludge heavy metal extraction,7
+2356401,11439290,dwd_scholar_research_direction,067pz957,titanium dioxide photocatalysis,8
+2356401,11439290,dwd_scholar_research_direction,067pz957,sodium ion battery electrolytes,9
+2356401,11439290,dwd_scholar_research_direction,067pz957,remote sensing environmental monitoring,10
+2477506,11548830,dwd_scholar_research_direction,07514e87,resonant sensors,1
+2477506,11548830,dwd_scholar_research_direction,07514e87,micro-electro-mechanical systems,2
+2477506,11548830,dwd_scholar_research_direction,07514e87,coriolis mass flowmeter,3
+2477506,11548830,dwd_scholar_research_direction,07514e87,microfluidic cell culture systems,4
+2477506,11548830,dwd_scholar_research_direction,07514e87,weak signal detection,5
+2477506,11548830,dwd_scholar_research_direction,07514e87,sensor technology education,6
+2477506,11548830,dwd_scholar_research_direction,07514e87,ultrasonic imaging,7
+2477506,11548830,dwd_scholar_research_direction,07514e87,multi-sensor data fusion,8
+2477506,11548830,dwd_scholar_research_direction,07514e87,microscopy imaging systems,9
+2477506,11548830,dwd_scholar_research_direction,07514e87,capacitive sensors,10
+2466108,11598730,dwd_scholar_research_direction,081n1234,chinese local governance,1
+2466108,11598730,dwd_scholar_research_direction,081n1234,social protest studies,2
+2466108,11598730,dwd_scholar_research_direction,081n1234,political sociology of china,3
+2466108,11598730,dwd_scholar_research_direction,081n1234,social trust research,4
+2466108,11598730,dwd_scholar_research_direction,081n1234,environmental politics,5
+2466108,11598730,dwd_scholar_research_direction,081n1234,private entrepreneurship in china,6
+2466108,11598730,dwd_scholar_research_direction,081n1234,comparative higher education studies,7
+331464,9996360,dwd_scholar_research_direction,0e040223,icephobic surfaces,1
+331464,9996360,dwd_scholar_research_direction,0e040223,surface wetting,2
+331464,9996360,dwd_scholar_research_direction,0e040223,polydimethylsiloxane surface modification,3
+331464,9996360,dwd_scholar_research_direction,0e040223,superhydrophobic surfaces,4
+331464,9996360,dwd_scholar_research_direction,0e040223,biomimetic surfaces,5
+2337506,11476440,dwd_scholar_research_direction,0s46o832,atmospheric fine particulate matter research,1
+2337506,11476440,dwd_scholar_research_direction,0s46o832,tropospheric ozone pollution control,2
+2337506,11476440,dwd_scholar_research_direction,0s46o832,atmospheric radical chemistry,3
+2337506,11476440,dwd_scholar_research_direction,0s46o832,regional haze formation mechanism,4
+2337506,11476440,dwd_scholar_research_direction,0s46o832,aerosol physical and chemical properties,5
+2337506,11476440,dwd_scholar_research_direction,0s46o832,air pollutant source apportionment,6
+2337506,11476440,dwd_scholar_research_direction,0s46o832,vehicular emission control strategy,7
+2337506,11476440,dwd_scholar_research_direction,0s46o832,secondary aerosol formation mechanism,8
+2337506,11476440,dwd_scholar_research_direction,0s46o832,atmospheric oxidation capacity,9
+2337506,11476440,dwd_scholar_research_direction,0s46o832,volatile organic compounds pollution control,10
+1640002,11038220,dwd_scholar_research_direction,0x76p750,hard coatings,1
+1640002,11038220,dwd_scholar_research_direction,0x76p750,cathodic arc deposition,2
+1640002,11038220,dwd_scholar_research_direction,0x76p750,high entropy alloys,3
+1640002,11038220,dwd_scholar_research_direction,0x76p750,solar selective absorbers,4
+1640002,11038220,dwd_scholar_research_direction,0x76p750,piezoelectric transducers,5
+1640002,11038220,dwd_scholar_research_direction,0x76p750,radiation tolerance,6
+1640002,11038220,dwd_scholar_research_direction,0x76p750,corrosion resistance,7
+1640002,11038220,dwd_scholar_research_direction,0x76p750,diamond-like carbon coatings,8
+1640002,11038220,dwd_scholar_research_direction,0x76p750,surface modification,9
+1640002,11038220,dwd_scholar_research_direction,0x76p750,oxidation resistance,10
+838717,10559580,dwd_scholar_research_direction,112q5598,waste pyrolysis,1
+838717,10559580,dwd_scholar_research_direction,112q5598,waste valorization,2
+838717,10559580,dwd_scholar_research_direction,112q5598,thermochemical conversion of biomass,3
+838717,10559580,dwd_scholar_research_direction,112q5598,contaminated soil remediation,4
+838717,10559580,dwd_scholar_research_direction,112q5598,biochar-based remediation materials,5
+838717,10559580,dwd_scholar_research_direction,112q5598,waste gasification,6
+838717,10559580,dwd_scholar_research_direction,112q5598,waste-to-hydrogen production,7
+838717,10559580,dwd_scholar_research_direction,112q5598,aqueous phase reforming,8
+838717,10559580,dwd_scholar_research_direction,112q5598,wastewater treatment,9
+838717,10559580,dwd_scholar_research_direction,112q5598,solid waste management,10
+2457446,11539010,dwd_scholar_research_direction,11k33218,consumer behavior,1
+2457446,11539010,dwd_scholar_research_direction,11k33218,user acceptance and continuance intention,2
+2457446,11539010,dwd_scholar_research_direction,11k33218,digital interactive technology application,3
+2457446,11539010,dwd_scholar_research_direction,11k33218,augmented reality application,4
+2457446,11539010,dwd_scholar_research_direction,11k33218,virtual reality application,5
+2457446,11539010,dwd_scholar_research_direction,11k33218,technology enhanced learning,6
+2457446,11539010,dwd_scholar_research_direction,11k33218,autonomous driving service acceptance,7
+2457446,11539010,dwd_scholar_research_direction,11k33218,sustainable consumption behavior,8
+2581319,11677220,dwd_scholar_research_direction,11o31o33,formal software verification,1
+2581319,11677220,dwd_scholar_research_direction,11o31o33,self-adaptive software,2
+2581319,11677220,dwd_scholar_research_direction,11o31o33,software architecture,3
+2581319,11677220,dwd_scholar_research_direction,11o31o33,formal specification,4
+2581319,11677220,dwd_scholar_research_direction,11o31o33,programming languages,5
+2581319,11677220,dwd_scholar_research_direction,11o31o33,software evolution,6
+2581319,11677220,dwd_scholar_research_direction,11o31o33,software process engineering,7
+2581319,11677220,dwd_scholar_research_direction,11o31o33,cyber-physical systems engineering,8
+2581319,11677220,dwd_scholar_research_direction,11o31o33,web services engineering,9
+2581319,11677220,dwd_scholar_research_direction,11o31o33,service-oriented computing,10
+2468807,11566000,dwd_scholar_research_direction,1243l516,electric propulsion,1
+2468807,11566000,dwd_scholar_research_direction,1243l516,solid rocket motor design,2
+2468807,11566000,dwd_scholar_research_direction,1243l516,flexible joint mechanics,3
+2468807,11566000,dwd_scholar_research_direction,1243l516,plasma simulation,4
+2468807,11566000,dwd_scholar_research_direction,1243l516,plasma diagnostics,5
+2468807,11566000,dwd_scholar_research_direction,1243l516,aerospace propulsion,6
+2468807,11566000,dwd_scholar_research_direction,1243l516,precision machining technology,7
+2468807,11566000,dwd_scholar_research_direction,1243l516,ionogel materials,8
+2468807,11566000,dwd_scholar_research_direction,1243l516,plant polyphenol chemistry,9
+2466568,11599190,dwd_scholar_research_direction,125501a7,elderly diabetes clinical pharmacy,1
+2466568,11599190,dwd_scholar_research_direction,125501a7,hypertension pharmacotherapy evaluation,2
+2466568,11599190,dwd_scholar_research_direction,125501a7,pharmacoeconomics,3
+2466568,11599190,dwd_scholar_research_direction,125501a7,adverse drug reaction monitoring,4
+2466568,11599190,dwd_scholar_research_direction,125501a7,clinical pharmacology of neurodegenerative diseases,5
+2466568,11599190,dwd_scholar_research_direction,125501a7,clinical trial methodology,6
+2413346,11529730,dwd_scholar_research_direction,130g8694,ai for life science,1
+2413346,11529730,dwd_scholar_research_direction,130g8694,deep brain stimulation,2
+2413346,11529730,dwd_scholar_research_direction,130g8694,parkinson's disease neuroscience,3
+2413346,11529730,dwd_scholar_research_direction,130g8694,neural network dynamics,4
+2413346,11529730,dwd_scholar_research_direction,130g8694,basal ganglia circuit modeling,5
+2413346,11529730,dwd_scholar_research_direction,130g8694,brain functional network analysis,6
+2413346,11529730,dwd_scholar_research_direction,130g8694,electroencephalography signal processing,7
+2413346,11529730,dwd_scholar_research_direction,130g8694,closed-loop neuromodulation control,8
+2413346,11529730,dwd_scholar_research_direction,130g8694,neuromorphic hardware implementation,9
+2413346,11529730,dwd_scholar_research_direction,130g8694,disorders of consciousness neuroscience,10
+6262,9763200,dwd_scholar_research_direction,132n15f5,acoustic tweezers,1
+6262,9763200,dwd_scholar_research_direction,132n15f5,acoustic radiation force,2
+6262,9763200,dwd_scholar_research_direction,132n15f5,bessel beam acoustics,3
+6262,9763200,dwd_scholar_research_direction,132n15f5,t-matrix method,4
+6262,9763200,dwd_scholar_research_direction,132n15f5,underwater acoustic scattering,5
+6262,9763200,dwd_scholar_research_direction,132n15f5,smoothed finite element method,6
+2429713,11514940,dwd_scholar_research_direction,1403345x,ai for life science,1
+2429713,11514940,dwd_scholar_research_direction,1403345x,neuropsychiatric disorder biomarker discovery,2
+2429713,11514940,dwd_scholar_research_direction,1403345x,epilepsy pathophysiology and localization,3
+2429713,11514940,dwd_scholar_research_direction,1403345x,sleep neurophysiology and automatic sleep staging,4
+2429713,11514940,dwd_scholar_research_direction,1403345x,neuronal oscillation and cognitive neuroscience,5
+2429713,11514940,dwd_scholar_research_direction,1403345x,neuroimaging signal processing,6
+2429713,11514940,dwd_scholar_research_direction,1403345x,meditation neurophysiology,7
+2429713,11514940,dwd_scholar_research_direction,1403345x,brain-computer interfaces,8
+2429713,11514940,dwd_scholar_research_direction,1403345x,non-human primate brain connectomics,9
+1974107,11210460,dwd_scholar_research_direction,162x62p4,software engineering,1
+1974107,11210460,dwd_scholar_research_direction,162x62p4,software testing,2
+1974107,11210460,dwd_scholar_research_direction,162x62p4,defect prediction,3
+1974107,11210460,dwd_scholar_research_direction,162x62p4,fuzzy description logics,4
+1974107,11210460,dwd_scholar_research_direction,162x62p4,ontology reasoning,5
+1974107,11210460,dwd_scholar_research_direction,162x62p4,python programming,6
+1974107,11210460,dwd_scholar_research_direction,162x62p4,machine learning software,7
+1974107,11210460,dwd_scholar_research_direction,162x62p4,code documentation,8
+1974107,11210460,dwd_scholar_research_direction,162x62p4,mobile software security,9
+2381737,11495640,dwd_scholar_research_direction,17f57u43,massive sulphide deposits,1
+2381737,11495640,dwd_scholar_research_direction,17f57u43,magmatic petrology,2
+2381737,11495640,dwd_scholar_research_direction,17f57u43,isotope geochemistry,3
+2381737,11495640,dwd_scholar_research_direction,17f57u43,eclogite and retrograde metamorphism,4
+2381737,11495640,dwd_scholar_research_direction,17f57u43,hydrocarbon reservoir geology,5
+2381737,11495640,dwd_scholar_research_direction,17f57u43,sulphide deformation and remobilization,6
+2381737,11495640,dwd_scholar_research_direction,17f57u43,ore deposit geology,7
+2381737,11495640,dwd_scholar_research_direction,17f57u43,tectonic geology,8
+2381737,11495640,dwd_scholar_research_direction,17f57u43,experimental geology,9
+2381737,11495640,dwd_scholar_research_direction,17f57u43,molecular virology,10
+2419577,11510950,dwd_scholar_research_direction,19158h55,computer aided process planning,1
+2419577,11510950,dwd_scholar_research_direction,19158h55,precision linear motor control,2
+2419577,11510950,dwd_scholar_research_direction,19158h55,noncircular turning technology,3
+2419577,11510950,dwd_scholar_research_direction,19158h55,design for manufacturing,4
+2419577,11510950,dwd_scholar_research_direction,19158h55,advanced manufacturing technology,5
+2419577,11510950,dwd_scholar_research_direction,19158h55,polycrystalline diamond machining,6
+2419577,11510950,dwd_scholar_research_direction,19158h55,product data management,7
+2419577,11510950,dwd_scholar_research_direction,19158h55,abrasive tool dressing,8
+2419577,11510950,dwd_scholar_research_direction,19158h55,magnetic ferrofluid technology,9
+2419577,11510950,dwd_scholar_research_direction,19158h55,fixture design,10
+2419577,11510950,dwd_scholar_research_direction,19158h55,machine tool dynamics,11
+2412966,11529350,dwd_scholar_research_direction,193413p5,structural ceramics,1
+2412966,11529350,dwd_scholar_research_direction,193413p5,wear and corrosion resistance of materials,2
+2412966,11529350,dwd_scholar_research_direction,193413p5,ceramic matrix composites,3
+2412966,11529350,dwd_scholar_research_direction,193413p5,ceramic additive manufacturing,4
+2412966,11529350,dwd_scholar_research_direction,193413p5,ceramic sintering technology,5
+2412966,11529350,dwd_scholar_research_direction,193413p5,metal matrix composites,6
+2412966,11529350,dwd_scholar_research_direction,193413p5,porous ceramics,7
+2412966,11529350,dwd_scholar_research_direction,193413p5,thermal barrier coatings,8
+2412966,11529350,dwd_scholar_research_direction,193413p5,ceramic coating technology,9
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,program transformation,1
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,linux kernel reliability,2
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,operating system scheduling,3
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,domain-specific languages,4
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,api usage update,5
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,partial evaluation,6
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,software bug localization,7
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,programming language theory,8
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,patch identification,9
+4106584,13100150,dwd_scholar_research_direction,1G2810L7,software empirical study,10
+2404322,11526850,dwd_scholar_research_direction,1e189680,finite field theory,1
+2404322,11526850,dwd_scholar_research_direction,1e189680,linear codes,2
+2404322,11526850,dwd_scholar_research_direction,1e189680,permutation polynomials,3
+2404322,11526850,dwd_scholar_research_direction,1e189680,cayley graphs,4
+2404322,11526850,dwd_scholar_research_direction,1e189680,frequency-hopping sequences,5
+2404322,11526850,dwd_scholar_research_direction,1e189680,boolean functions,6
+2404322,11526850,dwd_scholar_research_direction,1e189680,character sums,7
+2404322,11526850,dwd_scholar_research_direction,1e189680,difference sets,8
+2404322,11526850,dwd_scholar_research_direction,1e189680,cyclic codes,9
+2404322,11526850,dwd_scholar_research_direction,1e189680,combinatorial designs,10
+2435584,11464720,dwd_scholar_research_direction,1k731228,demodex research,1
+2435584,11464720,dwd_scholar_research_direction,1k731228,mite molecular identification and phylogenetics,2
+2435584,11464720,dwd_scholar_research_direction,1k731228,dermatophagoides farinae research,3
+2435584,11464720,dwd_scholar_research_direction,1k731228,medical mite functional genomics,4
+2435584,11464720,dwd_scholar_research_direction,1k731228,mite-related dermatosis epidemiology,5
+2435584,11464720,dwd_scholar_research_direction,1k731228,psoriasis genetic association study,6
+2435584,11464720,dwd_scholar_research_direction,1k731228,anti-mite drug screening,7
+2435584,11464720,dwd_scholar_research_direction,1k731228,mite transcriptomics and functional annotation,8
+2435584,11464720,dwd_scholar_research_direction,1k731228,arthropod vector molecular identification,9
+2435584,11464720,dwd_scholar_research_direction,1k731228,temperature stress response of mites,10
+2336566,11475500,dwd_scholar_research_direction,1s90n093,ai for life science,1
+2336566,11475500,dwd_scholar_research_direction,1s90n093,computational toxicology,2
+2336566,11475500,dwd_scholar_research_direction,1s90n093,endocrine disrupting chemicals,3
+2336566,11475500,dwd_scholar_research_direction,1s90n093,environmental toxicology,4
+2336566,11475500,dwd_scholar_research_direction,1s90n093,effect-directed analysis,5
+2336566,11475500,dwd_scholar_research_direction,1s90n093,per- and polyfluoroalkyl substances,6
+2336566,11475500,dwd_scholar_research_direction,1s90n093,suspect and non-target screening,7
+2336566,11475500,dwd_scholar_research_direction,1s90n093,machine learning,8
+2336566,11475500,dwd_scholar_research_direction,1s90n093,biochar application,9
+2336566,11475500,dwd_scholar_research_direction,1s90n093,molecular docking,10
+2336566,11475500,dwd_scholar_research_direction,1s90n093,quantitative structure-activity relationship,11
+2336566,11475500,dwd_scholar_research_direction,1s90n093,channel coding,12
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosome structural biology,1
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosomal translocation mechanism,2
+4507568,13537660,dwd_scholar_research_direction,2101oo82,translation termination mechanism,3
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosomal frameshifting,4
+4507568,13537660,dwd_scholar_research_direction,2101oo82,single-molecule studies of ribosome function,5
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosomal rna structure and function,6
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosomal protein function,7
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosome assembly,8
+4507568,13537660,dwd_scholar_research_direction,2101oo82,co-translational protein folding,9
+4507568,13537660,dwd_scholar_research_direction,2101oo82,ribosome-targeting antibiotic research,10
+2441173,11468260,dwd_scholar_research_direction,2126302o,precision optical metrology,1
+2441173,11468260,dwd_scholar_research_direction,2126302o,complex surface measurement,2
+2441173,11468260,dwd_scholar_research_direction,2126302o,three-dimensional profile measurement,3
+2441173,11468260,dwd_scholar_research_direction,2126302o,structured light measurement,4
+2441173,11468260,dwd_scholar_research_direction,2126302o,error compensation of measuring system,5
+2441173,11468260,dwd_scholar_research_direction,2126302o,laser sensing and measurement,6
+2441173,11468260,dwd_scholar_research_direction,2126302o,point cloud data processing,7
+2441173,11468260,dwd_scholar_research_direction,2126302o,mechanical fault diagnosis,8
+2441173,11468260,dwd_scholar_research_direction,2126302o,interferometric phase retrieval,9
+2441173,11468260,dwd_scholar_research_direction,2126302o,nonlinear structural parameter identification,10
+2352412,11483200,dwd_scholar_research_direction,219i3113,shrimp physiology and immunology,1
+2352412,11483200,dwd_scholar_research_direction,219i3113,aquatic animal nutrition and feed science,2
+2352412,11483200,dwd_scholar_research_direction,219i3113,fish physiology and immunology,3
+2352412,11483200,dwd_scholar_research_direction,219i3113,aquaculture wastewater treatment and microbial regulation,4
+2352412,11483200,dwd_scholar_research_direction,219i3113,aquatic animal disease and pathogen control,5
+2352412,11483200,dwd_scholar_research_direction,219i3113,freshwater crustacean physiology,6
+2352412,11483200,dwd_scholar_research_direction,219i3113,reptile aquaculture physiology and nutrition,7
+2352412,11483200,dwd_scholar_research_direction,219i3113,aquatic ecosystem service evaluation,8
+2352412,11483200,dwd_scholar_research_direction,219i3113,aquatic science bibliometrics,9
+2231927,11338830,dwd_scholar_research_direction,23i64413,quorum quenching,1
+2231927,11338830,dwd_scholar_research_direction,23i64413,membrane biofouling control,2
+2231927,11338830,dwd_scholar_research_direction,23i64413,membrane bioreactors,3
+2231927,11338830,dwd_scholar_research_direction,23i64413,quorum sensing,4
+2231927,11338830,dwd_scholar_research_direction,23i64413,wastewater treatment,5
+2343647,11424810,dwd_scholar_research_direction,23ys2397,taxol,1
+2343647,11424810,dwd_scholar_research_direction,23ys2397,taxus chinensis,2
+2343647,11424810,dwd_scholar_research_direction,23ys2397,carbonic anhydrase (ca),3
+2343647,11424810,dwd_scholar_research_direction,23ys2397,xanthophyllomyces dendrorhous,4
+2343647,11424810,dwd_scholar_research_direction,23ys2397,mortierella alpina,5
+2343647,11424810,dwd_scholar_research_direction,23ys2397,apoptosis,6
+2343647,11424810,dwd_scholar_research_direction,23ys2397,brassica napus,7
+2343647,11424810,dwd_scholar_research_direction,23ys2397,arachidonic acid,8
+2343647,11424810,dwd_scholar_research_direction,23ys2397,carbonic anhydrase,9
+2343647,11424810,dwd_scholar_research_direction,23ys2397,transformation,10
+2343647,11424810,dwd_scholar_research_direction,23ys2397,16s rdna,11
+2343647,11424810,dwd_scholar_research_direction,23ys2397,antioxidant activity,12
+2343647,11424810,dwd_scholar_research_direction,23ys2397,taxus,13
+2343647,11424810,dwd_scholar_research_direction,23ys2397,eicosapentaenoic acid,14
+2343647,11424810,dwd_scholar_research_direction,23ys2397,endophytic fungi,15
+2343647,11424810,dwd_scholar_research_direction,23ys2397,c2c12 cells,16
+2343647,11424810,dwd_scholar_research_direction,23ys2397,cell migration,17
+2343647,11424810,dwd_scholar_research_direction,23ys2397,myotube hypertrophy,18
+2343647,11424810,dwd_scholar_research_direction,23ys2397,rapamycin,19
+2343647,11424810,dwd_scholar_research_direction,23ys2397,astaxanthin,20
+2063800,11225110,dwd_scholar_research_direction,2450235c,mathematical biology,1
+2063800,11225110,dwd_scholar_research_direction,2450235c,partial differential equations,2
+2063800,11225110,dwd_scholar_research_direction,2450235c,angiogenesis modeling,3
+2063800,11225110,dwd_scholar_research_direction,2450235c,tumor growth modeling,4
+2063800,11225110,dwd_scholar_research_direction,2450235c,numerical methods for partial differential equations,5
+2063800,11225110,dwd_scholar_research_direction,2450235c,computational fluid dynamics,6
+2063800,11225110,dwd_scholar_research_direction,2450235c,biomedical mathematical modeling,7
+2063800,11225110,dwd_scholar_research_direction,2450235c,mathematical epidemiology,8
+2063800,11225110,dwd_scholar_research_direction,2450235c,phase reconstruction,9
+2382017,11495920,dwd_scholar_research_direction,24y695t9,real-time rendering,1
+2382017,11495920,dwd_scholar_research_direction,24y695t9,gpu computing,2
+2382017,11495920,dwd_scholar_research_direction,24y695t9,computer graphics programming languages,3
+2382017,11495920,dwd_scholar_research_direction,24y695t9,facial animation,4
+2382017,11495920,dwd_scholar_research_direction,24y695t9,light transport simulation,5
+2382017,11495920,dwd_scholar_research_direction,24y695t9,hair modeling and rendering,6
+2382017,11495920,dwd_scholar_research_direction,24y695t9,3d shape analysis,7
+7531583,16367470,dwd_scholar_research_direction,26211e87,shanghai urban studies,1
+7531583,16367470,dwd_scholar_research_direction,26211e87,urban identity and community building,2
+7531583,16367470,dwd_scholar_research_direction,26211e87,industrial waterfront regeneration,3
+7531583,16367470,dwd_scholar_research_direction,26211e87,sustainable urban planning,4
+7531583,16367470,dwd_scholar_research_direction,26211e87,new town development,5
+7531583,16367470,dwd_scholar_research_direction,26211e87,urban heritage conservation,6
+7531583,16367470,dwd_scholar_research_direction,26211e87,peri-urban spatial transformation,7
+7531583,16367470,dwd_scholar_research_direction,26211e87,low-carbon urban development,8
+7531583,16367470,dwd_scholar_research_direction,26211e87,urban sprawl governance,9
+7531583,16367470,dwd_scholar_research_direction,26211e87,hukou system and urbanization,10
+2390841,11523610,dwd_scholar_research_direction,274v1531,photocatalytic materials,1
+2390841,11523610,dwd_scholar_research_direction,274v1531,heavy metal and radionuclide removal,2
+2390841,11523610,dwd_scholar_research_direction,274v1531,modified clay materials,3
+2390841,11523610,dwd_scholar_research_direction,274v1531,wastewater treatment technology,4
+2390841,11523610,dwd_scholar_research_direction,274v1531,adsorption separation technology,5
+2390841,11523610,dwd_scholar_research_direction,274v1531,electrocatalysis,6
+2390841,11523610,dwd_scholar_research_direction,274v1531,metal-organic framework derived materials,7
+2390841,11523610,dwd_scholar_research_direction,274v1531,pressure swing adsorption,8
+2390841,11523610,dwd_scholar_research_direction,274v1531,industrial catalysis,9
+2390841,11523610,dwd_scholar_research_direction,274v1531,oil adsorption materials,10
+2460606,11542170,dwd_scholar_research_direction,292981x7,ai for life science,1
+2460606,11542170,dwd_scholar_research_direction,292981x7,cybersecurity,2
+2460606,11542170,dwd_scholar_research_direction,292981x7,privacy preservation,3
+2460606,11542170,dwd_scholar_research_direction,292981x7,internet of things security,4
+2460606,11542170,dwd_scholar_research_direction,292981x7,social network security,5
+2460606,11542170,dwd_scholar_research_direction,292981x7,cryptographic protocol design,6
+2460606,11542170,dwd_scholar_research_direction,292981x7,cloud security,7
+2460606,11542170,dwd_scholar_research_direction,292981x7,medical image analysis,8
+2460606,11542170,dwd_scholar_research_direction,292981x7,electrocardiogram signal processing,9
+2460606,11542170,dwd_scholar_research_direction,292981x7,remote sensing image processing,10
+2407468,11452990,dwd_scholar_research_direction,2969c83b,pharmacokinetics,1
+2407468,11452990,dwd_scholar_research_direction,2969c83b,inflammatory bowel disease pharmacology,2
+2407468,11452990,dwd_scholar_research_direction,2969c83b,chronic kidney disease pharmacotherapy,3
+2407468,11452990,dwd_scholar_research_direction,2969c83b,analytical chemistry for pharmaceuticals,4
+2407468,11452990,dwd_scholar_research_direction,2969c83b,gut microbiome and host interaction,5
+2407468,11452990,dwd_scholar_research_direction,2969c83b,natural product chemistry,6
+2407468,11452990,dwd_scholar_research_direction,2969c83b,molecularly imprinted polymer technology,7
+2407468,11452990,dwd_scholar_research_direction,2969c83b,sample extraction technology,8
+2407468,11452990,dwd_scholar_research_direction,2969c83b,biomedical polymer materials,9
+2407468,11452990,dwd_scholar_research_direction,2969c83b,hemodialysis biomarkers,10
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,launch vehicle guidance,1
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,reusable launch vehicle control,2
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,hypersonic vehicle trajectory optimization,3
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,sliding mode control,4
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,missile guidance,5
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,missile formation control,6
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,trajectory optimization,7
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,convex optimization,8
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,disturbance observation,9
+2443403,11533160,dwd_scholar_research_direction,2h7k4112,unmanned aerial vehicle control,10
+4108048,13182840,dwd_scholar_research_direction,2k699214,surface hydrology,1
+4108048,13182840,dwd_scholar_research_direction,2k699214,watersheds,2
+4108048,13182840,dwd_scholar_research_direction,2k699214,fluvial geomorphology,3
+4108048,13182840,dwd_scholar_research_direction,2k699214,biogeochemistry,4
+4108048,13182840,dwd_scholar_research_direction,2k699214,water quality,5
+2358420,11430890,dwd_scholar_research_direction,2o548924,engine cooling,1
+727474,10113130,dwd_scholar_research_direction,3100M368,white dwarf astrophysics,1
+727474,10113130,dwd_scholar_research_direction,3100M368,evolved planetary systems,2
+727474,10113130,dwd_scholar_research_direction,3100M368,dark energy spectroscopic instrument survey science,3
+727474,10113130,dwd_scholar_research_direction,3100M368,stellar archaeology,4
+727474,10113130,dwd_scholar_research_direction,3100M368,circumstellar debris disks,5
+727474,10113130,dwd_scholar_research_direction,3100M368,cataclysmic variables,6
+727474,10113130,dwd_scholar_research_direction,3100M368,stellar spectroscopy,7
+727474,10113130,dwd_scholar_research_direction,3100M368,gaia survey data analysis,8
+2336936,11475870,dwd_scholar_research_direction,32sn4418,persistent organic pollutant contamination assessment,1
+2336936,11475870,dwd_scholar_research_direction,32sn4418,halogenated organic pollutant environmental behavior,2
+2336936,11475870,dwd_scholar_research_direction,32sn4418,flame retardant environmental fate,3
+2336936,11475870,dwd_scholar_research_direction,32sn4418,polycyclic aromatic hydrocarbon pollution monitoring,4
+2336936,11475870,dwd_scholar_research_direction,32sn4418,emerging contaminant ecological risk assessment,5
+2336936,11475870,dwd_scholar_research_direction,32sn4418,organochlorine pesticide residue analysis,6
+2336936,11475870,dwd_scholar_research_direction,32sn4418,chlorinated paraffin bioaccumulation study,7
+2336936,11475870,dwd_scholar_research_direction,32sn4418,per- and polyfluoroalkyl substance environmental detection,8
+2336936,11475870,dwd_scholar_research_direction,32sn4418,environmental pollutant human exposure assessment,9
+2336936,11475870,dwd_scholar_research_direction,32sn4418,persistent organic pollutant trophic transfer mechanism,10
+5529,9797080,dwd_scholar_research_direction,348e5669,rechargeable battery materials,1
+5529,9797080,dwd_scholar_research_direction,348e5669,electrocatalysis,2
+5529,9797080,dwd_scholar_research_direction,348e5669,carbon nanotubes,3
+5529,9797080,dwd_scholar_research_direction,348e5669,field emission technology,4
+5529,9797080,dwd_scholar_research_direction,348e5669,triboelectric nanogenerators,5
+5529,9797080,dwd_scholar_research_direction,348e5669,stroke neuroscience,6
+5529,9797080,dwd_scholar_research_direction,348e5669,incremental sheet forming,7
+5529,9797080,dwd_scholar_research_direction,348e5669,geospatial information science,8
+5529,9797080,dwd_scholar_research_direction,348e5669,ion channel biophysics,9
+5529,9797080,dwd_scholar_research_direction,348e5669,titanium alloy processing,10
+2475124,11603650,dwd_scholar_research_direction,359891d6,organizational behavior,1
+2475124,11603650,dwd_scholar_research_direction,359891d6,leadership research,2
+2475124,11603650,dwd_scholar_research_direction,359891d6,employee turnover intention,3
+2475124,11603650,dwd_scholar_research_direction,359891d6,older worker management,4
+2475124,11603650,dwd_scholar_research_direction,359891d6,human resource management,5
+2475124,11603650,dwd_scholar_research_direction,359891d6,corporate social responsibility,6
+2475124,11603650,dwd_scholar_research_direction,359891d6,health communication,7
+2475124,11603650,dwd_scholar_research_direction,359891d6,work-life balance,8
+2475124,11603650,dwd_scholar_research_direction,359891d6,digital transformation,9
+2475124,11603650,dwd_scholar_research_direction,359891d6,consumer behavior,10
+3923661,13025960,dwd_scholar_research_direction,35y2331F,ai for life science,1
+3923661,13025960,dwd_scholar_research_direction,35y2331F,rna structure prediction,2
+3923661,13025960,dwd_scholar_research_direction,35y2331F,rna modifications,3
+3923661,13025960,dwd_scholar_research_direction,35y2331F,structural bioinformatics,4
+3923661,13025960,dwd_scholar_research_direction,35y2331F,molecular modeling,5
+3923661,13025960,dwd_scholar_research_direction,35y2331F,restriction enzymes,6
+3923661,13025960,dwd_scholar_research_direction,35y2331F,rna-protein interactions,7
+3923661,13025960,dwd_scholar_research_direction,35y2331F,rna-ligand interactions,8
+3923661,13025960,dwd_scholar_research_direction,35y2331F,methyltransferases,9
+3923661,13025960,dwd_scholar_research_direction,35y2331F,synthetic biology,10
+2330532,11438450,dwd_scholar_research_direction,3690v11l,ionic liquids,1
+2330532,11438450,dwd_scholar_research_direction,3690v11l,carbon dioxide capture,2
+2330532,11438450,dwd_scholar_research_direction,3690v11l,sulfur dioxide capture,3
+2330532,11438450,dwd_scholar_research_direction,3690v11l,ammonia adsorption,4
+2330532,11438450,dwd_scholar_research_direction,3690v11l,nitric oxide capture,5
+2330532,11438450,dwd_scholar_research_direction,3690v11l,organic photochromics,6
+2330532,11438450,dwd_scholar_research_direction,3690v11l,vapor-liquid equilibria,7
+2330532,11438450,dwd_scholar_research_direction,3690v11l,organic catalysis,8
+2330532,11438450,dwd_scholar_research_direction,3690v11l,co2 conversion,9
+2330532,11438450,dwd_scholar_research_direction,3690v11l,porous organic polymers,10
+2330532,11438450,dwd_scholar_research_direction,3690v11l,fluorescent ionic liquids,11
+2469976,11600550,dwd_scholar_research_direction,37374v34,reinforced concrete structural performance,1
+2469976,11600550,dwd_scholar_research_direction,37374v34,reinforcement-concrete bond behavior,2
+2469976,11600550,dwd_scholar_research_direction,37374v34,fiber reinforced concrete mechanics,3
+2469976,11600550,dwd_scholar_research_direction,37374v34,concrete material constitutive models,4
+2469976,11600550,dwd_scholar_research_direction,37374v34,probabilistic performance assessment of concrete structures,5
+2469976,11600550,dwd_scholar_research_direction,37374v34,concrete structural seismic performance,6
+2469976,11600550,dwd_scholar_research_direction,37374v34,machine learning for structural engineering,7
+2469976,11600550,dwd_scholar_research_direction,37374v34,concrete long-term performance degradation,8
+2469976,11600550,dwd_scholar_research_direction,37374v34,precast concrete structure mechanics,9
+2345584,11478920,dwd_scholar_research_direction,3cq70538,biomass catalytic conversion,1
+2345584,11478920,dwd_scholar_research_direction,3cq70538,heterogeneous catalysis,2
+2345584,11478920,dwd_scholar_research_direction,3cq70538,biofuel synthesis,3
+2345584,11478920,dwd_scholar_research_direction,3cq70538,biomass derived chemicals production,4
+2345584,11478920,dwd_scholar_research_direction,3cq70538,lignin valorization,5
+2345584,11478920,dwd_scholar_research_direction,3cq70538,bioinformatics,6
+2345584,11478920,dwd_scholar_research_direction,3cq70538,methane dry reforming catalysis,7
+2345584,11478920,dwd_scholar_research_direction,3cq70538,carbon dioxide catalytic conversion,8
+2345584,11478920,dwd_scholar_research_direction,3cq70538,plant functional genomics,9
+2345584,11478920,dwd_scholar_research_direction,3cq70538,clinical omics data analysis,10
+3237797,12278500,dwd_scholar_research_direction,3t042068,colonoscopy image analysis,1
+3237797,12278500,dwd_scholar_research_direction,3t042068,3d reconstruction of medical images,2
+3237797,12278500,dwd_scholar_research_direction,3t042068,medical image segmentation,3
+3237797,12278500,dwd_scholar_research_direction,3t042068,deformable geometric modeling,4
+3237797,12278500,dwd_scholar_research_direction,3t042068,gynecologic brachytherapy imaging,5
+3237797,12278500,dwd_scholar_research_direction,3t042068,intravascular ultrasound image analysis,6
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,ai for materials,1
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,laser powder bed fusion,2
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,magnesium alloy,3
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,selective laser melting,4
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,microstructure characterization of metallic materials,5
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,mechanical properties of metallic materials,6
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,heat treatment of metallic materials,7
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,aluminum alloy,8
+913881,10615360,dwd_scholar_research_direction,40E65Hz7,artificial neural network for material property prediction,9
+2384490,11444350,dwd_scholar_research_direction,4165030a,microfluidic analytical technology,1
+2384490,11444350,dwd_scholar_research_direction,4165030a,electrochemical biosensing,2
+2384490,11444350,dwd_scholar_research_direction,4165030a,proteomic analysis technology,3
+2384490,11444350,dwd_scholar_research_direction,4165030a,takayasu arteritis,4
+2384490,11444350,dwd_scholar_research_direction,4165030a,vasculitis pathogenesis and diagnosis,5
+2384490,11444350,dwd_scholar_research_direction,4165030a,biomarker detection technology,6
+2384490,11444350,dwd_scholar_research_direction,4165030a,hepatic injury and protection,7
+2384490,11444350,dwd_scholar_research_direction,4165030a,chronic hepatitis b immunopathogenesis,8
+2384490,11444350,dwd_scholar_research_direction,4165030a,electrocatalytic materials,9
+2384490,11444350,dwd_scholar_research_direction,4165030a,myocarditis treatment,10
+1310858,10852150,dwd_scholar_research_direction,4171d51j,linear electrical machines,1
+1310858,10852150,dwd_scholar_research_direction,4171d51j,wave energy conversion,2
+1310858,10852150,dwd_scholar_research_direction,4171d51j,permanent magnet machines,3
+1310858,10852150,dwd_scholar_research_direction,4171d51j,electromagnetic launch technology,4
+1310858,10852150,dwd_scholar_research_direction,4171d51j,magnetic levitation technology,5
+1310858,10852150,dwd_scholar_research_direction,4171d51j,hybrid energy storage systems,6
+1310858,10852150,dwd_scholar_research_direction,4171d51j,power electronics control,7
+1310858,10852150,dwd_scholar_research_direction,4171d51j,superconducting electrical machines,8
+1310858,10852150,dwd_scholar_research_direction,4171d51j,wind energy generation,9
+1310858,10852150,dwd_scholar_research_direction,4171d51j,integrated circuit design,10
+2181750,11326700,dwd_scholar_research_direction,424013p9,pumped storage hydropower system control,1
+2181750,11326700,dwd_scholar_research_direction,424013p9,hydropower unit stability analysis,2
+2181750,11326700,dwd_scholar_research_direction,424013p9,hydraulic turbine governing system parameter identification,3
+2181750,11326700,dwd_scholar_research_direction,424013p9,wind power and wind speed prediction,4
+2181750,11326700,dwd_scholar_research_direction,424013p9,rotating machinery fault diagnosis,5
+2181750,11326700,dwd_scholar_research_direction,424013p9,t-s fuzzy system modeling,6
+2181750,11326700,dwd_scholar_research_direction,424013p9,intelligent optimization algorithm,7
+2181750,11326700,dwd_scholar_research_direction,424013p9,power system optimal scheduling,8
+2181750,11326700,dwd_scholar_research_direction,424013p9,vibration signal processing for rotating machinery,9
+2181750,11326700,dwd_scholar_research_direction,424013p9,pumped storage unit degradation prediction,10
+2350753,11427320,dwd_scholar_research_direction,439492k9,neuromorphic computing,1
+2350753,11427320,dwd_scholar_research_direction,439492k9,nanopore sensor,2
+2362760,11443100,dwd_scholar_research_direction,4461880f,health insurance and payment reform,1
+2362760,11443100,dwd_scholar_research_direction,4461880f,health service management,2
+2362760,11443100,dwd_scholar_research_direction,4461880f,covid-19 clinical and public health research,3
+2362760,11443100,dwd_scholar_research_direction,4461880f,medical bibliometrics and health informatics,4
+2362760,11443100,dwd_scholar_research_direction,4461880f,perioperative delirium research,5
+2362760,11443100,dwd_scholar_research_direction,4461880f,chronic disease epidemiology and outcomes research,6
+2362760,11443100,dwd_scholar_research_direction,4461880f,hyperspectral remote sensing for atmospheric environment,7
+2406358,11451880,dwd_scholar_research_direction,46g97942,electrical engineering,1
+2406358,11451880,dwd_scholar_research_direction,46g97942,measurement,2
+2406358,11451880,dwd_scholar_research_direction,46g97942,metrology...,3
+2417487,11508860,dwd_scholar_research_direction,46p26g66,urban green infrastructure,1
+2417487,11508860,dwd_scholar_research_direction,46p26g66,urban green space planning,2
+2417487,11508860,dwd_scholar_research_direction,46p26g66,urban thermal environment,3
+2417487,11508860,dwd_scholar_research_direction,46p26g66,cultural ecosystem services,4
+2417487,11508860,dwd_scholar_research_direction,46p26g66,ecological risk assessment,5
+2417487,11508860,dwd_scholar_research_direction,46p26g66,urban land use planning,6
+2417487,11508860,dwd_scholar_research_direction,46p26g66,landscape ecology,7
+2417487,11508860,dwd_scholar_research_direction,46p26g66,mining area ecology,8
+2417487,11508860,dwd_scholar_research_direction,46p26g66,ecological security,9
+2417487,11508860,dwd_scholar_research_direction,46p26g66,gis and remote sensing,10
+2417487,11508860,dwd_scholar_research_direction,46p26g66,agricultural information resources,11
+2417487,11508860,dwd_scholar_research_direction,46p26g66,library information management,12
+2417487,11508860,dwd_scholar_research_direction,46p26g66,carbon sequestration,13
+2417487,11508860,dwd_scholar_research_direction,46p26g66,rainfall interception,14
+2417487,11508860,dwd_scholar_research_direction,46p26g66,financial market analysis,15
+2417487,11508860,dwd_scholar_research_direction,46p26g66,wireless sensor networks,16
+2417487,11508860,dwd_scholar_research_direction,46p26g66,numerical control machining,17
+2417487,11508860,dwd_scholar_research_direction,46p26g66,land resources management,18
+2417487,11508860,dwd_scholar_research_direction,46p26g66,urban stormwater management,19
+2364035,11486130,dwd_scholar_research_direction,499l2983,steel,1
+2364035,11486130,dwd_scholar_research_direction,499l2983,metallurgy,2
+2364035,11486130,dwd_scholar_research_direction,499l2983,materials science and enigineering,3
+2364035,11486130,dwd_scholar_research_direction,499l2983,phase transition,4
+2364035,11486130,dwd_scholar_research_direction,499l2983,interface,5
+2463954,11543470,dwd_scholar_research_direction,49v12225,toeplitz operator,1
+2463954,11543470,dwd_scholar_research_direction,49v12225,finite decomposition complexity,2
+2463954,11543470,dwd_scholar_research_direction,49v12225,uniform roe algebra,3
+2463954,11543470,dwd_scholar_research_direction,49v12225,l-shaped domain,4
+2463954,11543470,dwd_scholar_research_direction,49v12225,rigidity,5
+2463954,11543470,dwd_scholar_research_direction,49v12225,46l80,6
+2463954,11543470,dwd_scholar_research_direction,49v12225,k-theory,7
+2463954,11543470,dwd_scholar_research_direction,49v12225,the coarse novikov conjecture,8
+2463954,11543470,dwd_scholar_research_direction,49v12225,quasi-ordered group,9
+2463954,11543470,dwd_scholar_research_direction,49v12225,discrete abelian group,10
+2463954,11543470,dwd_scholar_research_direction,49v12225,fredholm operator,11
+2463954,11543470,dwd_scholar_research_direction,49v12225,word-metric,12
+2463954,11543470,dwd_scholar_research_direction,49v12225,roe algebra,13
+2463954,11543470,dwd_scholar_research_direction,49v12225,system of n subspaces,14
+2463954,11543470,dwd_scholar_research_direction,49v12225,indecomposable system,15
+2463954,11543470,dwd_scholar_research_direction,49v12225,system of n submodules,16
+2463954,11543470,dwd_scholar_research_direction,49v12225,operator norm localization,17
+2463954,11543470,dwd_scholar_research_direction,49v12225,primary 46l80,18
+2463954,11543470,dwd_scholar_research_direction,49v12225,spectral invariant subalgebras,19
+2463954,11543470,dwd_scholar_research_direction,49v12225,toeplitz c*-algebra,20
+563190,10509860,dwd_scholar_research_direction,4D1285up,soft robotics,1
+563190,10509860,dwd_scholar_research_direction,4D1285up,pneumatic actuator design,2
+563190,10509860,dwd_scholar_research_direction,4D1285up,modular robot design,3
+563190,10509860,dwd_scholar_research_direction,4D1285up,rehabilitation robotics,4
+563190,10509860,dwd_scholar_research_direction,4D1285up,bionic robot design,5
+1397500,10894190,dwd_scholar_research_direction,4X3K03H3,iimge processing and multimedia security,1
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,high voltage insulation,1
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,composite insulators,2
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,silicone rubber,3
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,dielectric spectroscopy,4
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,space charge,5
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,dielectric materials,6
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,polyethylene,7
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,superhydrophobic materials,8
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,transmission line insulation,9
+2360060,11432530,dwd_scholar_research_direction,4c1p2915,electrical treeing,10
+400309,9982650,dwd_scholar_research_direction,4fV92449,ai for life science,1
+400309,9982650,dwd_scholar_research_direction,4fV92449,active traffic management,2
+400309,9982650,dwd_scholar_research_direction,4fV92449,traffic flow modelling,3
+400309,9982650,dwd_scholar_research_direction,4fV92449,urban rail transit operation,4
+400309,9982650,dwd_scholar_research_direction,4fV92449,traffic safety analysis,5
+400309,9982650,dwd_scholar_research_direction,4fV92449,deep learning for transportation,6
+400309,9982650,dwd_scholar_research_direction,4fV92449,adaptive cruise control,7
+400309,9982650,dwd_scholar_research_direction,4fV92449,electric vehicle charging system management,8
+400309,9982650,dwd_scholar_research_direction,4fV92449,seismic and fault dynamics modelling,9
+400309,9982650,dwd_scholar_research_direction,4fV92449,convolutional neural network architecture design,10
+2383410,11443270,dwd_scholar_research_direction,4k461601,bone tissue engineering,1
+2383410,11443270,dwd_scholar_research_direction,4k461601,medication-related osteonecrosis of the jaw,2
+2383410,11443270,dwd_scholar_research_direction,4k461601,high harmonic generation,3
+2383410,11443270,dwd_scholar_research_direction,4k461601,attosecond pulse generation,4
+2383410,11443270,dwd_scholar_research_direction,4k461601,oral and maxillofacial surgery,5
+2383410,11443270,dwd_scholar_research_direction,4k461601,dental tissue development,6
+2383410,11443270,dwd_scholar_research_direction,4k461601,extreme ultraviolet plasma spectroscopy,7
+2383410,11443270,dwd_scholar_research_direction,4k461601,mesenchymal stem cell biology,8
+2383410,11443270,dwd_scholar_research_direction,4k461601,temporomandibular joint pathology,9
+2383410,11443270,dwd_scholar_research_direction,4k461601,laser wakefield acceleration,10
+5583,9797130,dwd_scholar_research_direction,4t769159,innate immunity,1
+5583,9797130,dwd_scholar_research_direction,4t769159,nf-κb signaling,2
+5583,9797130,dwd_scholar_research_direction,4t769159,antiviral immunity,3
+5583,9797130,dwd_scholar_research_direction,4t769159,apoptosis regulation,4
+5583,9797130,dwd_scholar_research_direction,4t769159,tumor necrosis factor signaling,5
+5583,9797130,dwd_scholar_research_direction,4t769159,microtubule biology,6
+5583,9797130,dwd_scholar_research_direction,4t769159,tumor immunology,7
+2420530,11457860,dwd_scholar_research_direction,50635ljK,discontinuous galerkin methods,1
+2420530,11457860,dwd_scholar_research_direction,50635ljK,superconvergence analysis,2
+2420530,11457860,dwd_scholar_research_direction,50635ljK,primal-dual weak galerkin methods,3
+2420530,11457860,dwd_scholar_research_direction,50635ljK,spectral volume methods,4
+2420530,11457860,dwd_scholar_research_direction,50635ljK,error estimates for numerical methods,5
+2420530,11457860,dwd_scholar_research_direction,50635ljK,finite volume methods,6
+2420530,11457860,dwd_scholar_research_direction,50635ljK,convection-diffusion equations,7
+2420530,11457860,dwd_scholar_research_direction,50635ljK,hyperbolic equations,8
+2420530,11457860,dwd_scholar_research_direction,50635ljK,wave equations,9
+2420530,11457860,dwd_scholar_research_direction,50635ljK,interface problems,10
+2414364,11455790,dwd_scholar_research_direction,5254w064,bridge engineering,1
+2414364,11455790,dwd_scholar_research_direction,5254w064,structural health monitoring,2
+2414364,11455790,dwd_scholar_research_direction,5254w064,concrete materials mechanics,3
+2414364,11455790,dwd_scholar_research_direction,5254w064,steel-concrete composite structures,4
+2414364,11455790,dwd_scholar_research_direction,5254w064,prestressed concrete structures,5
+2414364,11455790,dwd_scholar_research_direction,5254w064,corrugated steel web structures,6
+2414364,11455790,dwd_scholar_research_direction,5254w064,bridge condition assessment and maintenance,7
+2414364,11455790,dwd_scholar_research_direction,5254w064,anomaly detection for bridge structures,8
+2414364,11455790,dwd_scholar_research_direction,5254w064,bridge fire resistance,9
+2414364,11455790,dwd_scholar_research_direction,5254w064,preflex beam structures,10
+2347874,11481210,dwd_scholar_research_direction,5319Y901,electrocatalysis,1
+2347874,11481210,dwd_scholar_research_direction,5319Y901,photocatalysis,2
+2347874,11481210,dwd_scholar_research_direction,5319Y901,water splitting,3
+2347874,11481210,dwd_scholar_research_direction,5319Y901,oxygen evolution reaction,4
+2347874,11481210,dwd_scholar_research_direction,5319Y901,single-atom catalysis,5
+2347874,11481210,dwd_scholar_research_direction,5319Y901,metal-organic frameworks,6
+2347874,11481210,dwd_scholar_research_direction,5319Y901,carbon dioxide electroreduction,7
+2347874,11481210,dwd_scholar_research_direction,5319Y901,synchrotron radiation spectroscopy,8
+2346944,11480280,dwd_scholar_research_direction,5325y153,power system operation and optimization,1
+2346944,11480280,dwd_scholar_research_direction,5325y153,renewable energy forecasting,2
+2346944,11480280,dwd_scholar_research_direction,5325y153,wind farm design and optimization,3
+2346944,11480280,dwd_scholar_research_direction,5325y153,local energy market and energy trading,4
+2346944,11480280,dwd_scholar_research_direction,5325y153,surrogate modeling and engineering design optimization,5
+2346944,11480280,dwd_scholar_research_direction,5325y153,battery thermal management system design,6
+2346944,11480280,dwd_scholar_research_direction,5325y153,drought monitoring and impact assessment,7
+2346944,11480280,dwd_scholar_research_direction,5325y153,wind resource assessment,8
+2346944,11480280,dwd_scholar_research_direction,5325y153,climate change impact on crop yield,9
+2346944,11480280,dwd_scholar_research_direction,5325y153,evaporative demand and hydrological change analysis,10
+1811614,11103140,dwd_scholar_research_direction,5417792W,polyoxometalate chemistry,1
+1811614,11103140,dwd_scholar_research_direction,5417792W,inorganic-organic hybrid materials,2
+1811614,11103140,dwd_scholar_research_direction,5417792W,polyoxometalate synthesis and functionalization,3
+1811614,11103140,dwd_scholar_research_direction,5417792W,metal oxo cluster chemistry,4
+1811614,11103140,dwd_scholar_research_direction,5417792W,polyoxometalate biomedical applications,5
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,cyanobacterial genomics,1
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,microalgal biotechnology,2
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,synthetic biology for bioproduction,3
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,microalgal biofuel production,4
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,wastewater bioremediation,5
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,cyanobacterial metabolic engineering,6
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,cold-adapted enzyme biotechnology,7
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,chitin and chitosan enzymology,8
+1426276,10920390,dwd_scholar_research_direction,586Jo5I2,high-value microalgal bioproducts,9
+2443323,11533080,dwd_scholar_research_direction,5c990v63,membrane science and technology,1
+2443323,11533080,dwd_scholar_research_direction,5c990v63,olefin polymerization catalysis,2
+2443323,11533080,dwd_scholar_research_direction,5c990v63,tunnel boring machine mechanism design,3
+2443323,11533080,dwd_scholar_research_direction,5c990v63,tire building drum structural design,4
+2443323,11533080,dwd_scholar_research_direction,5c990v63,dam construction quality evaluation,5
+2443323,11533080,dwd_scholar_research_direction,5c990v63,tungsten oxide nanomaterial gas sensing,6
+2443323,11533080,dwd_scholar_research_direction,5c990v63,milling process monitoring,7
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,brand management,1
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,consumer behavior,2
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,advertising effect,3
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,product-harm crisis management,4
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,adolescent consumer psychology,5
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,international marketing comparative study,6
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,digital consumption behavior,7
+2435944,11465080,dwd_scholar_research_direction,5d3936z5,tourism research methodology,8
+2330052,11437970,dwd_scholar_research_direction,5j53525x,quantum dot light-emitting diodes,1
+2330052,11437970,dwd_scholar_research_direction,5j53525x,triboelectric nanogenerators,2
+2330052,11437970,dwd_scholar_research_direction,5j53525x,thin film solar cells,3
+2330052,11437970,dwd_scholar_research_direction,5j53525x,langmuir-blodgett films,4
+2330052,11437970,dwd_scholar_research_direction,5j53525x,zinc oxide nanostructures,5
+2330052,11437970,dwd_scholar_research_direction,5j53525x,carbon nanotubes,6
+2330052,11437970,dwd_scholar_research_direction,5j53525x,semiconductor quantum dots,7
+2330052,11437970,dwd_scholar_research_direction,5j53525x,nanowire arrays,8
+2330052,11437970,dwd_scholar_research_direction,5j53525x,titanium oxide nanostructures,9
+2330052,11437970,dwd_scholar_research_direction,5j53525x,polyoxometalate hybrids,10
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,sodium-ion batteries,1
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,aqueous batteries,2
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,lithium-ion batteries,3
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,battery electrode materials,4
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,electrochemical energy storage,5
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,electrocatalysis,6
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,single-atom catalysts,7
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,battery recycling,8
+2354042,11484830,dwd_scholar_research_direction,5v6996Z9,photocatalysis,9
+2369704,11516810,dwd_scholar_research_direction,60a8556x,supramolecular chemistry,1
+2369704,11516810,dwd_scholar_research_direction,60a8556x,cyclodextrin chemistry,2
+2369704,11516810,dwd_scholar_research_direction,60a8556x,host-guest chemistry,3
+2369704,11516810,dwd_scholar_research_direction,60a8556x,cucurbituril chemistry,4
+2369704,11516810,dwd_scholar_research_direction,60a8556x,crown ether chemistry,5
+2369704,11516810,dwd_scholar_research_direction,60a8556x,supramolecular drug delivery,6
+2369704,11516810,dwd_scholar_research_direction,60a8556x,cancer therapy,7
+2369704,11516810,dwd_scholar_research_direction,60a8556x,calixarene chemistry,8
+2369704,11516810,dwd_scholar_research_direction,60a8556x,biomedical imaging,9
+2369704,11516810,dwd_scholar_research_direction,60a8556x,pillararene chemistry,10
+37326,9774190,dwd_scholar_research_direction,6185j949,drug delivery,1
+37326,9774190,dwd_scholar_research_direction,6185j949,immunoengineering,2
+37326,9774190,dwd_scholar_research_direction,6185j949,biomaterials,3
+37326,9774190,dwd_scholar_research_direction,6185j949,polyelectrolytes,4
+37326,9774190,dwd_scholar_research_direction,6185j949,cancer immunotherapy,5
+37326,9774190,dwd_scholar_research_direction,6185j949,nanomedicine,6
+37326,9774190,dwd_scholar_research_direction,6185j949,cell membrane nanomaterials,7
+37326,9774190,dwd_scholar_research_direction,6185j949,photoresponsive polymers,8
+2345227,11426390,dwd_scholar_research_direction,61c306k0,mercury biogeochemistry,1
+2345227,11426390,dwd_scholar_research_direction,61c306k0,polycyclic aromatic hydrocarbons pollution,2
+2345227,11426390,dwd_scholar_research_direction,61c306k0,air pollution emissions,3
+2345227,11426390,dwd_scholar_research_direction,61c306k0,aquatic nutrient cycling,4
+2345227,11426390,dwd_scholar_research_direction,61c306k0,organochlorine pesticides pollution,5
+2345227,11426390,dwd_scholar_research_direction,61c306k0,vector biology,6
+2345227,11426390,dwd_scholar_research_direction,61c306k0,environmental geography,7
+2345227,11426390,dwd_scholar_research_direction,61c306k0,watershed water quality modeling,8
+2345227,11426390,dwd_scholar_research_direction,61c306k0,circular economy,9
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,ai for life science,1
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,computer vision,2
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,medical image analysis,3
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,remote sensing image processing,4
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,synthetic aperture radar image analysis,5
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,image segmentation,6
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,biomedical signal processing,7
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,underwater image processing,8
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,object tracking,9
+1418451,10954810,dwd_scholar_research_direction,62249n9Z,image enhancement,10
+3482388,12485030,dwd_scholar_research_direction,62i345x0,droplet microfluidics,1
+3482388,12485030,dwd_scholar_research_direction,62i345x0,two-dimensional materials research,2
+3482388,12485030,dwd_scholar_research_direction,62i345x0,zinc oxide nanomaterial processing,3
+3482388,12485030,dwd_scholar_research_direction,62i345x0,transmission electron microscopy,4
+3482388,12485030,dwd_scholar_research_direction,62i345x0,single-cell biological phenotyping,5
+3482388,12485030,dwd_scholar_research_direction,62i345x0,protein-metal organic framework composite synthesis,6
+3482388,12485030,dwd_scholar_research_direction,62i345x0,mobile robot design,7
+2881072,11954310,dwd_scholar_research_direction,63ff0434,photocatalytic materials,1
+2881072,11954310,dwd_scholar_research_direction,63ff0434,zinc oxide nanomaterials,2
+2881072,11954310,dwd_scholar_research_direction,63ff0434,lithium ion battery electrode materials,3
+2881072,11954310,dwd_scholar_research_direction,63ff0434,persistent organic pollutant emission characterization,4
+2881072,11954310,dwd_scholar_research_direction,63ff0434,wastewater treatment technology,5
+2881072,11954310,dwd_scholar_research_direction,63ff0434,synthetic musk environmental behavior,6
+2881072,11954310,dwd_scholar_research_direction,63ff0434,bone tissue engineering,7
+2881072,11954310,dwd_scholar_research_direction,63ff0434,co2 laser technology,8
+2881072,11954310,dwd_scholar_research_direction,63ff0434,anesthesia pharmacology,9
+2881072,11954310,dwd_scholar_research_direction,63ff0434,nonlinear partial differential equation solutions,10
+2079626,11270150,dwd_scholar_research_direction,64y81534,creative geography,1
+2079626,11270150,dwd_scholar_research_direction,64y81534,music geography,2
+2079626,11270150,dwd_scholar_research_direction,64y81534,urban amenity research,3
+2079626,11270150,dwd_scholar_research_direction,64y81534,land use planning,4
+2079626,11270150,dwd_scholar_research_direction,64y81534,geographic information system application,5
+2079626,11270150,dwd_scholar_research_direction,64y81534,cybergeography,6
+2079626,11270150,dwd_scholar_research_direction,64y81534,cultural landscape research,7
+2079626,11270150,dwd_scholar_research_direction,64y81534,urban epidemic governance,8
+2079626,11270150,dwd_scholar_research_direction,64y81534,spatial planning decision support system,9
+2079626,11270150,dwd_scholar_research_direction,64y81534,urban spatial structure,10
+89456,9812770,dwd_scholar_research_direction,694451e2,image processing and understanding,1
+89456,9812770,dwd_scholar_research_direction,694451e2,pattern recognition,2
+89456,9812770,dwd_scholar_research_direction,694451e2,machine learning,3
+2425364,11512640,dwd_scholar_research_direction,6j955012,turbulent combustion modeling,1
+2425364,11512640,dwd_scholar_research_direction,6j955012,bluff-body flame dynamics,2
+2425364,11512640,dwd_scholar_research_direction,6j955012,swirl combustion simulation,3
+2425364,11512640,dwd_scholar_research_direction,6j955012,solid fuel combustion kinetics,4
+2425364,11512640,dwd_scholar_research_direction,6j955012,gas-particle two-phase flow,5
+2425364,11512640,dwd_scholar_research_direction,6j955012,vortex combustor design,6
+2425364,11512640,dwd_scholar_research_direction,6j955012,low nox combustion technology,7
+2425364,11512640,dwd_scholar_research_direction,6j955012,high temperature gas-cooled reactor physics,8
+2425364,11512640,dwd_scholar_research_direction,6j955012,power system low-carbon transition,9
+2425364,11512640,dwd_scholar_research_direction,6j955012,fire dynamics simulation,10
+2382797,11496700,dwd_scholar_research_direction,706141o2,pharmaceutical analysis,1
+2382797,11496700,dwd_scholar_research_direction,706141o2,biomedical chromatography,2
+2382797,11496700,dwd_scholar_research_direction,706141o2,natural product analysis,3
+2382797,11496700,dwd_scholar_research_direction,706141o2,sample pretreatment technology,4
+2382797,11496700,dwd_scholar_research_direction,706141o2,pharmaceutical quality control,5
+2382797,11496700,dwd_scholar_research_direction,706141o2,pharmacokinetics,6
+2382797,11496700,dwd_scholar_research_direction,706141o2,mass spectrometry analysis,7
+2382797,11496700,dwd_scholar_research_direction,706141o2,magnetic nanomaterial synthesis,8
+2382797,11496700,dwd_scholar_research_direction,706141o2,forensic toxicology analysis,9
+2382797,11496700,dwd_scholar_research_direction,706141o2,traditional chinese medicine extraction technology,10
+2354771,11429290,dwd_scholar_research_direction,70e97484,organic rankine cycle,1
+2354771,11429290,dwd_scholar_research_direction,70e97484,waste heat recovery,2
+2354771,11429290,dwd_scholar_research_direction,70e97484,thermodynamic analysis,3
+2354771,11429290,dwd_scholar_research_direction,70e97484,free piston expander-linear generator,4
+2354771,11429290,dwd_scholar_research_direction,70e97484,lithium-ion battery state estimation,5
+2354771,11429290,dwd_scholar_research_direction,70e97484,thermoeconomic optimization,6
+2354771,11429290,dwd_scholar_research_direction,70e97484,compressed air energy storage,7
+2354771,11429290,dwd_scholar_research_direction,70e97484,supercapacitor state estimation,8
+2354771,11429290,dwd_scholar_research_direction,70e97484,quantitative structure-property relationship modeling,9
+2354771,11429290,dwd_scholar_research_direction,70e97484,electric vehicle energy management,10
+2343807,11424970,dwd_scholar_research_direction,72dx538j,organic semiconductors,1
+2343807,11424970,dwd_scholar_research_direction,72dx538j,organic field-effect transistors,2
+2343807,11424970,dwd_scholar_research_direction,72dx538j,organic cocrystal engineering,3
+2343807,11424970,dwd_scholar_research_direction,72dx538j,organic phototransistors,4
+2343807,11424970,dwd_scholar_research_direction,72dx538j,organic solar cells,5
+2343807,11424970,dwd_scholar_research_direction,72dx538j,perovskite solar cells,6
+2343807,11424970,dwd_scholar_research_direction,72dx538j,electrocatalysis,7
+2343807,11424970,dwd_scholar_research_direction,72dx538j,mass spectrometry analysis,8
+2487234,11568040,dwd_scholar_research_direction,7347w171,bridge tower,1
+2487234,11568040,dwd_scholar_research_direction,7347w171,dynamic response,2
+2487234,11568040,dwd_scholar_research_direction,7347w171,piezoresistivity,3
+2487234,11568040,dwd_scholar_research_direction,7347w171,reactive powder concrete,4
+2487234,11568040,dwd_scholar_research_direction,7347w171,wave load,5
+2487234,11568040,dwd_scholar_research_direction,7347w171,model experiment,6
+2487234,11568040,dwd_scholar_research_direction,7347w171,conductivity,7
+2487234,11568040,dwd_scholar_research_direction,7347w171,field emission effect,8
+2487234,11568040,dwd_scholar_research_direction,7347w171,cement-based composites with nickel powders,9
+2487234,11568040,dwd_scholar_research_direction,7347w171,field emission,10
+2487234,11568040,dwd_scholar_research_direction,7347w171,quantum tunneling effect,11
+2487234,11568040,dwd_scholar_research_direction,7347w171,cementitious composites,12
+2487234,11568040,dwd_scholar_research_direction,7347w171,electrical resistivity,13
+2487234,11568040,dwd_scholar_research_direction,7347w171,current load,14
+2487234,11568040,dwd_scholar_research_direction,7347w171,wave current,15
+2487234,11568040,dwd_scholar_research_direction,7347w171,super-fine stainless wire,16
+2487234,11568040,dwd_scholar_research_direction,7347w171,steel jacket offshore platform,18
+2487234,11568040,dwd_scholar_research_direction,7347w171,experiment,19
+2487234,11568040,dwd_scholar_research_direction,7347w171,wave,20
+2503706,11641970,dwd_scholar_research_direction,749344s5,strapdown inertial navigation,1
+2503706,11641970,dwd_scholar_research_direction,749344s5,integrated navigation,2
+2503706,11641970,dwd_scholar_research_direction,749344s5,inertial measurement unit calibration,3
+2503706,11641970,dwd_scholar_research_direction,749344s5,navigation information fusion,4
+2503706,11641970,dwd_scholar_research_direction,749344s5,fiber optic gyroscope signal processing,5
+2503706,11641970,dwd_scholar_research_direction,749344s5,polarization aided navigation,6
+2503706,11641970,dwd_scholar_research_direction,749344s5,gravity aided navigation,7
+2503706,11641970,dwd_scholar_research_direction,749344s5,global positioning system technology,8
+2503706,11641970,dwd_scholar_research_direction,749344s5,kalman filtering,9
+2503706,11641970,dwd_scholar_research_direction,749344s5,rotation vector optimization,10
+2406508,11452030,dwd_scholar_research_direction,759x4644,flame spread mechanism,1
+2406508,11452030,dwd_scholar_research_direction,759x4644,thermoplastic combustion behavior,2
+2406508,11452030,dwd_scholar_research_direction,759x4644,ignition and pyrolysis of combustible materials,3
+2406508,11452030,dwd_scholar_research_direction,759x4644,fire risk assessment of building components,4
+2406508,11452030,dwd_scholar_research_direction,759x4644,smoke detection and fire alarm technology,5
+2406508,11452030,dwd_scholar_research_direction,759x4644,carbon dioxide pipeline leakage and storage safety,6
+2406508,11452030,dwd_scholar_research_direction,759x4644,lng storage and transportation safety,7
+2406508,11452030,dwd_scholar_research_direction,759x4644,cable fire safety,8
+2406508,11452030,dwd_scholar_research_direction,759x4644,special material fire hazard evaluation,9
+2406508,11452030,dwd_scholar_research_direction,759x4644,building fire evacuation,10
+2686856,11717330,dwd_scholar_research_direction,75a1451i,database design,1
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software systems,2
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software quality,3
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software metrics,4
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software development process,5
+2686856,11717330,dwd_scholar_research_direction,75a1451i,distributed system,6
+2686856,11717330,dwd_scholar_research_direction,75a1451i,data analysis,7
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software reliability,8
+2686856,11717330,dwd_scholar_research_direction,75a1451i,application architecture,9
+2686856,11717330,dwd_scholar_research_direction,75a1451i,web services,10
+2686856,11717330,dwd_scholar_research_direction,75a1451i,embedded systems,11
+2686856,11717330,dwd_scholar_research_direction,75a1451i,regression testing,12
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software test,13
+2686856,11717330,dwd_scholar_research_direction,75a1451i,process control,14
+2686856,11717330,dwd_scholar_research_direction,75a1451i,integration testing,15
+2686856,11717330,dwd_scholar_research_direction,75a1451i,query interface,16
+2686856,11717330,dwd_scholar_research_direction,75a1451i,machine learning,17
+2686856,11717330,dwd_scholar_research_direction,75a1451i,software engineering,18
+2686856,11717330,dwd_scholar_research_direction,75a1451i,specification language,19
+2686856,11717330,dwd_scholar_research_direction,75a1451i,reliability analysis,20
+2404102,11526630,dwd_scholar_research_direction,778f76j6,plant reproductive development,1
+2404102,11526630,dwd_scholar_research_direction,778f76j6,plant hormone signaling,2
+2404102,11526630,dwd_scholar_research_direction,778f76j6,plant molecular biology,3
+2404102,11526630,dwd_scholar_research_direction,778f76j6,pesticide toxicology,4
+2404102,11526630,dwd_scholar_research_direction,778f76j6,plant functional genomics,5
+2404102,11526630,dwd_scholar_research_direction,778f76j6,zebrafish toxicology models,6
+2404102,11526630,dwd_scholar_research_direction,778f76j6,ecotoxicology,7
+2404102,11526630,dwd_scholar_research_direction,778f76j6,plant vascular development,8
+2404102,11526630,dwd_scholar_research_direction,778f76j6,phthalate toxicology,9
+2404102,11526630,dwd_scholar_research_direction,778f76j6,lepidoptera evolutionary genomics,10
+2473018,11546390,dwd_scholar_research_direction,796f1167,tunnel engineering measurement,1
+2473018,11546390,dwd_scholar_research_direction,796f1167,mobile laser scanning application,2
+2473018,11546390,dwd_scholar_research_direction,796f1167,global navigation satellite system application,3
+2473018,11546390,dwd_scholar_research_direction,796f1167,traffic infrastructure survey,4
+2473018,11546390,dwd_scholar_research_direction,796f1167,structural health monitoring,5
+2473018,11546390,dwd_scholar_research_direction,796f1167,geodetic deformation monitoring,6
+2473018,11546390,dwd_scholar_research_direction,796f1167,engineering positioning technology,7
+2473018,11546390,dwd_scholar_research_direction,796f1167,map digitization and processing,8
+2473018,11546390,dwd_scholar_research_direction,796f1167,point cloud data processing,9
+2473018,11546390,dwd_scholar_research_direction,796f1167,surveying data processing algorithm,10
+3806592,12900450,dwd_scholar_research_direction,797r9122,varying coefficient model,1
+3806592,12900450,dwd_scholar_research_direction,797r9122,quantile regression,2
+3806592,12900450,dwd_scholar_research_direction,797r9122,longitudinal data analysis,3
+3806592,12900450,dwd_scholar_research_direction,797r9122,spatial statistics,4
+935425,10579350,dwd_scholar_research_direction,7S6258431,black carbon aerosol,1
+935425,10579350,dwd_scholar_research_direction,7S6258431,atmospheric oxidizing capacity,2
+935425,10579350,dwd_scholar_research_direction,7S6258431,particulate matter pollution,3
+935425,10579350,dwd_scholar_research_direction,7S6258431,air pollution meteorology,4
+935425,10579350,dwd_scholar_research_direction,7S6258431,tropospheric ozone,5
+935425,10579350,dwd_scholar_research_direction,7S6258431,secondary organic aerosol,6
+935425,10579350,dwd_scholar_research_direction,7S6258431,tibetan plateau glaciology,7
+935425,10579350,dwd_scholar_research_direction,7S6258431,atmospheric nitrate chemistry,8
+2336106,11353120,dwd_scholar_research_direction,8046T014,graphene,1
+2336106,11353120,dwd_scholar_research_direction,8046T014,germanium,2
+2336106,11353120,dwd_scholar_research_direction,8046T014,silicon germanium,3
+2336106,11353120,dwd_scholar_research_direction,8046T014,ion implantation,4
+2336106,11353120,dwd_scholar_research_direction,8046T014,silicon on insulator,5
+2336106,11353120,dwd_scholar_research_direction,8046T014,photodetectors,6
+2336106,11353120,dwd_scholar_research_direction,8046T014,two-dimensional materials,7
+2336106,11353120,dwd_scholar_research_direction,8046T014,annealing,8
+2336106,11353120,dwd_scholar_research_direction,8046T014,molecular beam epitaxy,9
+2336106,11353120,dwd_scholar_research_direction,8046T014,transmission electron microscopy,10
+2336106,11353120,dwd_scholar_research_direction,8046T014,thermal stability,11
+2336106,11353120,dwd_scholar_research_direction,8046T014,strain engineering,12
+2336106,11353120,dwd_scholar_research_direction,8046T014,oxidation,13
+2336106,11353120,dwd_scholar_research_direction,8046T014,flexible electronics,14
+2336106,11353120,dwd_scholar_research_direction,8046T014,superconductivity,15
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,time-delay systems stability,1
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,fault detection and diagnosis,2
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,sliding mode control,3
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,nonlinear systems control,4
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,stochastic systems control,5
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,robust control,6
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,recurrent neural networks stability,7
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,fault-tolerant control,8
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,spacecraft attitude control,9
+2400647,11502260,dwd_scholar_research_direction,80ti1h01,multi-agent systems consensus,10
+774346,10626170,dwd_scholar_research_direction,82915y7i,supramolecular chemistry,1
+774346,10626170,dwd_scholar_research_direction,82915y7i,photopolymerization,2
+774346,10626170,dwd_scholar_research_direction,82915y7i,macromolecular nanocapsules,3
+774346,10626170,dwd_scholar_research_direction,82915y7i,proton exchange membranes,4
+774346,10626170,dwd_scholar_research_direction,82915y7i,hyperbranched polymers,5
+774346,10626170,dwd_scholar_research_direction,82915y7i,photoinitiators,6
+774346,10626170,dwd_scholar_research_direction,82915y7i,water remediation,7
+774346,10626170,dwd_scholar_research_direction,82915y7i,supported metal catalysis,8
+774346,10626170,dwd_scholar_research_direction,82915y7i,radical polymerization,9
+774346,10626170,dwd_scholar_research_direction,82915y7i,two-photon polymerization,10
+2386700,11446560,dwd_scholar_research_direction,8452t989,shape memory polymers,1
+2386700,11446560,dwd_scholar_research_direction,8452t989,hydrogel materials,2
+2386700,11446560,dwd_scholar_research_direction,8452t989,4d printing technology,3
+2386700,11446560,dwd_scholar_research_direction,8452t989,3d printing technology,4
+2386700,11446560,dwd_scholar_research_direction,8452t989,polymer nanocomposites,5
+2386700,11446560,dwd_scholar_research_direction,8452t989,smart materials and structures,6
+2386700,11446560,dwd_scholar_research_direction,8452t989,flexible electronic materials,7
+2386700,11446560,dwd_scholar_research_direction,8452t989,biomimetic tissue engineering materials,8
+2386700,11446560,dwd_scholar_research_direction,8452t989,stimuli-responsive materials,9
+2362130,11442470,dwd_scholar_research_direction,857m875l,steel microstructure and mechanical properties,1
+2362130,11442470,dwd_scholar_research_direction,857m875l,heat treatment process and simulation,2
+2362130,11442470,dwd_scholar_research_direction,857m875l,phase transformation in metals,3
+2362130,11442470,dwd_scholar_research_direction,857m875l,additive manufacturing of metallic materials,4
+2362130,11442470,dwd_scholar_research_direction,857m875l,high entropy alloys,5
+2362130,11442470,dwd_scholar_research_direction,857m875l,metal mechanical metamaterials,6
+2362130,11442470,dwd_scholar_research_direction,857m875l,surface engineering of steels,7
+2362130,11442470,dwd_scholar_research_direction,857m875l,atom probe tomography,8
+2362130,11442470,dwd_scholar_research_direction,857m875l,nickel-based superalloys,9
+2342846,11478230,dwd_scholar_research_direction,8961O604,computer vision,1
+2342846,11478230,dwd_scholar_research_direction,8961O604,machine learning,2
+2342846,11478230,dwd_scholar_research_direction,8961O604,segmentation,3
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,galaxy astronomy,1
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,astronomical survey data processing,2
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,stellar astrophysics,3
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,china space station telescope (csst) preparatory research,4
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,infrared astronomy,5
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,spectroscopic astronomy,6
+3238968,12329740,dwd_scholar_research_direction,8h0422t7,extragalactic astrophysics,7
+6948724,15795680,dwd_scholar_research_direction,905373l1,alpha-synuclein pathogenesis,1
+6948724,15795680,dwd_scholar_research_direction,905373l1,yeast molecular biology,2
+6948724,15795680,dwd_scholar_research_direction,905373l1,exocyst complex structural biology,3
+6948724,15795680,dwd_scholar_research_direction,905373l1,cryo-electron microscopy,4
+2355121,11429640,dwd_scholar_research_direction,938060n4,fault diagnosis,1
+2355121,11429640,dwd_scholar_research_direction,938060n4,smart grid,2
+2355121,11429640,dwd_scholar_research_direction,938060n4,cyber-physical systems,3
+2355121,11429640,dwd_scholar_research_direction,938060n4,security,4
+2350803,11427370,dwd_scholar_research_direction,93zq5868,supercapacitors,1
+2350803,11427370,dwd_scholar_research_direction,93zq5868,ldpc codes,2
+2350803,11427370,dwd_scholar_research_direction,93zq5868,lithium ion batteries,3
+2350803,11427370,dwd_scholar_research_direction,93zq5868,soft electrochemical actuators,4
+2350803,11427370,dwd_scholar_research_direction,93zq5868,microfluidic fabrication,5
+2350803,11427370,dwd_scholar_research_direction,93zq5868,wireless communications,6
+2350803,11427370,dwd_scholar_research_direction,93zq5868,polar codes,7
+2350803,11427370,dwd_scholar_research_direction,93zq5868,perovskite solar cells,8
+2350803,11427370,dwd_scholar_research_direction,93zq5868,photocatalysis,9
+2350803,11427370,dwd_scholar_research_direction,93zq5868,wearable sensors,10
+453938,9908980,dwd_scholar_research_direction,9403Z287,galactic dynamics,1
+453938,9908980,dwd_scholar_research_direction,9403Z287,galaxy formation and evolution,2
+453938,9908980,dwd_scholar_research_direction,9403Z287,dark matter halos,3
+453938,9908980,dwd_scholar_research_direction,9403Z287,stellar kinematics,4
+453938,9908980,dwd_scholar_research_direction,9403Z287,numerical galaxy simulations,5
+453938,9908980,dwd_scholar_research_direction,9403Z287,early-type galaxies,6
+453938,9908980,dwd_scholar_research_direction,9403Z287,milky way dynamics,7
+453938,9908980,dwd_scholar_research_direction,9403Z287,galaxy cluster dynamics,8
+494765,10024530,dwd_scholar_research_direction,963160d1,attosecond science,1
+494765,10024530,dwd_scholar_research_direction,963160d1,strong-field physics,2
+2495289,11569950,dwd_scholar_research_direction,966710x9,environmental history,1
+2495289,11569950,dwd_scholar_research_direction,966710x9,environmental history theory,2
+2495289,11569950,dwd_scholar_research_direction,966710x9,chinese environmental history,3
+2495289,11569950,dwd_scholar_research_direction,966710x9,modern british social history,4
+2495289,11569950,dwd_scholar_research_direction,966710x9,disaster history,5
+2495289,11569950,dwd_scholar_research_direction,966710x9,eco-marxism,6
+2495289,11569950,dwd_scholar_research_direction,966710x9,environmental public health history,7
+2406598,11452120,dwd_scholar_research_direction,96k09048,uncertainty theory,1
+2406598,11452120,dwd_scholar_research_direction,96k09048,uncertain differential equation,2
+2406598,11452120,dwd_scholar_research_direction,96k09048,uncertain programming,3
+2490543,11555720,dwd_scholar_research_direction,9944x545,turbine aerodynamics,1
+2490543,11555720,dwd_scholar_research_direction,9944x545,turbine blade cooling technology,2
+2490543,11555720,dwd_scholar_research_direction,9944x545,compressor aerodynamics,3
+2490543,11555720,dwd_scholar_research_direction,9944x545,shock wave boundary layer interaction control,4
+2490543,11555720,dwd_scholar_research_direction,9944x545,turbomachinery flow separation control,5
+2490543,11555720,dwd_scholar_research_direction,9944x545,vortex generator heat transfer enhancement,6
+2490543,11555720,dwd_scholar_research_direction,9944x545,gas turbine aerodynamic design,7
+2490543,11555720,dwd_scholar_research_direction,9944x545,compressible wake stability analysis,8
+2490543,11555720,dwd_scholar_research_direction,9944x545,turbomachinery cascade design optimization,9
+2490543,11555720,dwd_scholar_research_direction,9944x545,steam turbine aerodynamic performance,10
+2383067,11496970,dwd_scholar_research_direction,99971ST2,natural language processing,1
+2383067,11496970,dwd_scholar_research_direction,99971ST2,bayesian learning,2
+2383067,11496970,dwd_scholar_research_direction,99971ST2,gaussian graphical models,3
+2383067,11496970,dwd_scholar_research_direction,99971ST2,anomaly detection,4
+2383067,11496970,dwd_scholar_research_direction,99971ST2,document hashing,5
+2383067,11496970,dwd_scholar_research_direction,99971ST2,knowledge graph completion,6
+2383067,11496970,dwd_scholar_research_direction,99971ST2,machine reading comprehension,7
+2383067,11496970,dwd_scholar_research_direction,99971ST2,question generation,8
+2383067,11496970,dwd_scholar_research_direction,99971ST2,generative adversarial networks,9
+2383067,11496970,dwd_scholar_research_direction,99971ST2,variational autoencoders,10
+1180026,10771190,dwd_scholar_research_direction,9o530x71,on-surface chemistry,1
+1180026,10771190,dwd_scholar_research_direction,9o530x71,on-surface synthesis,2
+1180026,10771190,dwd_scholar_research_direction,9o530x71,molecular self-assembly,3
+1180026,10771190,dwd_scholar_research_direction,9o530x71,single-molecule electroluminescence,4
+1180026,10771190,dwd_scholar_research_direction,9o530x71,scanning tunneling microscopy,5
+1180026,10771190,dwd_scholar_research_direction,9o530x71,molecular photoluminescence,6
+1180026,10771190,dwd_scholar_research_direction,9o530x71,surface plasmonics,7
+1180026,10771190,dwd_scholar_research_direction,9o530x71,organometallic chemistry,8
+1180026,10771190,dwd_scholar_research_direction,9o530x71,perovskite materials characterization,9
+1180026,10771190,dwd_scholar_research_direction,9o530x71,2d materials characterization,10
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,ai for materials,1
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,electron ptychography,2
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,scanning transmission electron microscopy,3
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,energy dispersive x-ray spectroscopy,4
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,magnetic spin texture imaging,5
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,metallic glass structure,6
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,point defect imaging,7
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,zeolite structure imaging,8
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,wide band gap semiconductors,9
+2354421,11428940,dwd_scholar_research_direction,9v6033z6,alloy microstructure analysis,10
+3636979,12610750,dwd_scholar_research_direction,AAAAV5PE,heavy metal removal from wastewater,1
+3636979,12610750,dwd_scholar_research_direction,AAAAV5PE,molybdenum disulfide composite materials,2
+3636979,12610750,dwd_scholar_research_direction,AAAAV5PE,mechanochemical pollution remediation,3
+3636979,12610750,dwd_scholar_research_direction,AAAAV5PE,energy storage material synthesis and recycling,4
+918155,10616610,dwd_scholar_research_direction,B0818180,star formation,1
+918155,10616610,dwd_scholar_research_direction,B0818180,molecular cloud physics,2
+918155,10616610,dwd_scholar_research_direction,B0818180,protostellar outflows,3
+918155,10616610,dwd_scholar_research_direction,B0818180,stellar initial mass function,4
+918155,10616610,dwd_scholar_research_direction,B0818180,multiple star systems,5
+918155,10616610,dwd_scholar_research_direction,B0818180,stellar feedback,6
+918155,10616610,dwd_scholar_research_direction,B0818180,molecular cloud simulations,7
+918155,10616610,dwd_scholar_research_direction,B0818180,ammonia spectral line observations,8
+918155,10616610,dwd_scholar_research_direction,B0818180,protoplanetary disks,9
+918155,10616610,dwd_scholar_research_direction,B0818180,machine learning for astrophysics,10
+3051149,12137910,dwd_scholar_research_direction,EH7408828,video content analysis,1
+3051149,12137910,dwd_scholar_research_direction,EH7408828,image retrieval,2
+3051149,12137910,dwd_scholar_research_direction,EH7408828,clustering algorithms,3
+3051149,12137910,dwd_scholar_research_direction,EH7408828,scene segmentation,4
+644562,10101010,dwd_scholar_research_direction,G10708837,software defined networking,1
+644562,10101010,dwd_scholar_research_direction,G10708837,wireless network,2
+644562,10101010,dwd_scholar_research_direction,G10708837,load balancing,3
+644562,10101010,dwd_scholar_research_direction,G10708837,smart grid,4
+644562,10101010,dwd_scholar_research_direction,G10708837,face recognition,5
+644562,10101010,dwd_scholar_research_direction,G10708837,image processing,6
+644562,10101010,dwd_scholar_research_direction,G10708837,cloud computing,7
+644562,10101010,dwd_scholar_research_direction,G10708837,healthcare informatics,8
+644562,10101010,dwd_scholar_research_direction,G10708837,control system design,9
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,sum frequency generation vibrational spectroscopy,1
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,polymer interfaces,2
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,biological interfaces,3
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,polymer thin films,4
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,hydrogel materials,5
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,fluorinated amphiphilic copolymers,6
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,co2 capture materials,7
+2373282,11518340,dwd_scholar_research_direction,Gf5719349,epoxy adhesion interfaces,8
+2366265,11488360,dwd_scholar_research_direction,IN6951761,mechanochemistry,1
+2366265,11488360,dwd_scholar_research_direction,IN6951761,boundary element method,2
+2366265,11488360,dwd_scholar_research_direction,IN6951761,solid dispersion technology,3
+2366265,11488360,dwd_scholar_research_direction,IN6951761,organic synthetic methodology,4
+2366265,11488360,dwd_scholar_research_direction,IN6951761,natural product extraction,5
+2366265,11488360,dwd_scholar_research_direction,IN6951761,asphalt concrete mechanics,6
+2366265,11488360,dwd_scholar_research_direction,IN6951761,composite material micromechanics,7
+2366265,11488360,dwd_scholar_research_direction,IN6951761,aircraft tire hydroplaning simulation,8
+2366265,11488360,dwd_scholar_research_direction,IN6951761,molecularly imprinted membranes,9
+2366265,11488360,dwd_scholar_research_direction,IN6951761,saffron quality evaluation,10
+2342876,11478260,dwd_scholar_research_direction,In4981609,cancer genomics,1
+2342876,11478260,dwd_scholar_research_direction,In4981609,lung cancer genetics,2
+2342876,11478260,dwd_scholar_research_direction,In4981609,genome-wide association study,3
+2342876,11478260,dwd_scholar_research_direction,In4981609,cancer susceptibility loci identification,4
+2342876,11478260,dwd_scholar_research_direction,In4981609,cancer prognostic marker discovery,5
+2342876,11478260,dwd_scholar_research_direction,In4981609,hepatocellular carcinoma genetics,6
+2342876,11478260,dwd_scholar_research_direction,In4981609,cancer pharmacogenomics,7
+2342876,11478260,dwd_scholar_research_direction,In4981609,lymphoma genetics,8
+2342876,11478260,dwd_scholar_research_direction,In4981609,colorectal cancer genetics,9
+2342876,11478260,dwd_scholar_research_direction,In4981609,single-cell genomics,10
+2338248,11476680,dwd_scholar_research_direction,J149cF25,molecular imaging,1
+2338248,11476680,dwd_scholar_research_direction,J149cF25,nanomedicine,2
+2338248,11476680,dwd_scholar_research_direction,J149cF25,"design, synthesis and biomedical applications of multifunctional nanomaterials",3
+5128236,14105820,dwd_scholar_research_direction,K36244969,lung cancer genetics,1
+5128236,14105820,dwd_scholar_research_direction,K36244969,familial cancer epidemiology,2
+5128236,14105820,dwd_scholar_research_direction,K36244969,lung cancer biomarkers,3
+5128236,14105820,dwd_scholar_research_direction,K36244969,chloride channel physiology,4
+5128236,14105820,dwd_scholar_research_direction,K36244969,cancer apoptosis regulation,5
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,epidemiology,1
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,non-communicable disease research,2
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,public health informatics,3
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,infectious disease epidemiology,4
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,spatial epidemiology,5
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,medical image analysis,6
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,digital health,7
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,maternal and child health,8
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,tuberculosis diagnosis,9
+4969484,13941820,dwd_scholar_research_direction,Mi6517500,primary health care,10
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,atmospheric heavy metal pollution,1
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,polycyclic aromatic hydrocarbons,2
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,atmospheric pm10 pollution,3
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,ambient volatile organic compounds,4
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,land use regression modeling,5
+2417027,11508400,dwd_scholar_research_direction,Ox7408118,fugitive dust characterization,6
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,circumgalactic medium,1
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,absorption line spectroscopy,2
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,galaxy evolution,3
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,cosmological constraints,4
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,baryon acoustic oscillations,5
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,galaxy cluster studies,6
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,astronomical survey data processing,7
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,interstellar medium,8
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,quasar astronomy,9
+2831114,11913860,dwd_scholar_research_direction,Sa4760717,near-infrared sky survey,10
+2401277,11502890,dwd_scholar_research_direction,TG7721870,chromatin biology,1
+2401277,11502890,dwd_scholar_research_direction,TG7721870,genome stability maintenance,2
+2401277,11502890,dwd_scholar_research_direction,TG7721870,histone chaperone function,3
+2401277,11502890,dwd_scholar_research_direction,TG7721870,dna replication mechanism,4
+2401277,11502890,dwd_scholar_research_direction,TG7721870,dna damage repair,5
+2401277,11502890,dwd_scholar_research_direction,TG7721870,cancer epigenetics,6
+2401277,11502890,dwd_scholar_research_direction,TG7721870,yeast aging heterogeneity,7
+2401277,11502890,dwd_scholar_research_direction,TG7721870,chromatin remodeling in transcription regulation,8
+72914,9859070,dwd_scholar_research_direction,Wq9395924,ultrasonic defect characterization,1
+72914,9859070,dwd_scholar_research_direction,Wq9395924,acoustic array signal processing,2
+72914,9859070,dwd_scholar_research_direction,Wq9395924,aeroacoustic measurement,3
+72914,9859070,dwd_scholar_research_direction,Wq9395924,neural networks for medical diagnosis,4
+72914,9859070,dwd_scholar_research_direction,Wq9395924,mesh denoising,5
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,cloud storage systems,1
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,erasure coding,2
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,redundant array of independent disks,3
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,solid-state drive technology,4
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,computer cache systems,5
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,edge computing,6
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,federated learning,7
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,data deduplication,8
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,graph neural networks,9
+2401007,11502620,dwd_scholar_research_direction,Z7tKG872,reinforcement learning,10
+2341675,11477060,dwd_scholar_research_direction,b120g088,autophagy regulation,1
+2341675,11477060,dwd_scholar_research_direction,b120g088,apoptosis regulation,2
+2341675,11477060,dwd_scholar_research_direction,b120g088,cancer biology,3
+2341675,11477060,dwd_scholar_research_direction,b120g088,immunology,4
+2341675,11477060,dwd_scholar_research_direction,b120g088,gene cloning and expression,5
+2341675,11477060,dwd_scholar_research_direction,b120g088,monoclonal antibody preparation,6
+2341675,11477060,dwd_scholar_research_direction,b120g088,gene expression databases,7
+2341675,11477060,dwd_scholar_research_direction,b120g088,neurobiology,8
+2341675,11477060,dwd_scholar_research_direction,b120g088,cardiovascular biology,9
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,mrm,1
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,itraq,2
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,transcriptome,3
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,missing proteins,4
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,colorectal cancer,5
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,proteomics,6
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,encode,7
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,biomarker,8
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,proteome,9
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,chromosome-centric human proteome project,10
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,missing protein,11
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,bladder cancer,12
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,drug resistance,13
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,clostridium acetobutylicum,14
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,quantitative proteomics,15
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,protein phosphorylation,16
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,gastric cancer,17
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,tissue interstitial fluid,18
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,signet ring cell carcinoma,19
+2972152,12089970,dwd_scholar_research_direction,b221s6g2,swath,20
+2450941,11562470,dwd_scholar_research_direction,b2716142,reinforced concrete walls,1
+2450941,11562470,dwd_scholar_research_direction,b2716142,low-damage seismic design,2
+2450941,11562470,dwd_scholar_research_direction,b2716142,reinforced concrete member bearing capacity calculation,3
+2450941,11562470,dwd_scholar_research_direction,b2716142,precast concrete structure seismic performance,4
+2450941,11562470,dwd_scholar_research_direction,b2716142,seismic design code comparison,5
+2450941,11562470,dwd_scholar_research_direction,b2716142,structural robustness assessment,6
+2357611,11440500,dwd_scholar_research_direction,b93r2271,multiferroic materials,1
+2357611,11440500,dwd_scholar_research_direction,b93r2271,aurivillius oxides,2
+2357611,11440500,dwd_scholar_research_direction,b93r2271,electrocatalysis,3
+2357611,11440500,dwd_scholar_research_direction,b93r2271,photocatalysis,4
+2357611,11440500,dwd_scholar_research_direction,b93r2271,magnetic materials,5
+2357611,11440500,dwd_scholar_research_direction,b93r2271,terahertz spectroscopy,6
+2357611,11440500,dwd_scholar_research_direction,b93r2271,photoluminescence,7
+2357611,11440500,dwd_scholar_research_direction,b93r2271,thin film growth,8
+2357611,11440500,dwd_scholar_research_direction,b93r2271,zinc oxide nanostructures,9
+2357611,11440500,dwd_scholar_research_direction,b93r2271,silicon carbide,10
+2387250,11447110,dwd_scholar_research_direction,b9982011,cyber-physical system security,1
+2387250,11447110,dwd_scholar_research_direction,b9982011,fault diagnosis and process monitoring,2
+2387250,11447110,dwd_scholar_research_direction,b9982011,industrial alarm system management,3
+2387250,11447110,dwd_scholar_research_direction,b9982011,networked control system,4
+2387250,11447110,dwd_scholar_research_direction,b9982011,state estimation,5
+2387250,11447110,dwd_scholar_research_direction,b9982011,data-driven process modeling,6
+2387250,11447110,dwd_scholar_research_direction,b9982011,remaining useful life prediction,7
+3157884,12250420,dwd_scholar_research_direction,bP8903946,copper matrix composites,1
+3157884,12250420,dwd_scholar_research_direction,bP8903946,polymer composites,2
+3157884,12250420,dwd_scholar_research_direction,bP8903946,graphene-based nanomaterials,3
+3157884,12250420,dwd_scholar_research_direction,bP8903946,carbon nanotube composites,4
+3157884,12250420,dwd_scholar_research_direction,bP8903946,stimuli-responsive hydrogels,5
+3157884,12250420,dwd_scholar_research_direction,bP8903946,ceramic matrix composites,6
+3157884,12250420,dwd_scholar_research_direction,bP8903946,aluminum matrix composites,7
+3157884,12250420,dwd_scholar_research_direction,bP8903946,molybdenum alloy materials,8
+2386480,11446340,dwd_scholar_research_direction,cUd19454,amphibian ecology,1
+2386480,11446340,dwd_scholar_research_direction,cUd19454,conservation biology,2
+2386480,11446340,dwd_scholar_research_direction,cUd19454,ornithology,3
+2386480,11446340,dwd_scholar_research_direction,cUd19454,biodiversity conservation,4
+2386480,11446340,dwd_scholar_research_direction,cUd19454,biogeography,5
+2386480,11446340,dwd_scholar_research_direction,cUd19454,evolutionary biology,6
+2386480,11446340,dwd_scholar_research_direction,cUd19454,biomedical materials science,7
+2386480,11446340,dwd_scholar_research_direction,cUd19454,pharmaceutical aerosol science,8
+2386480,11446340,dwd_scholar_research_direction,cUd19454,ecological niche modeling,9
+2386480,11446340,dwd_scholar_research_direction,cUd19454,climate change ecology,10
+3333619,12356710,dwd_scholar_research_direction,d0131459,vacuum technology,1
+3333619,12356710,dwd_scholar_research_direction,d0131459,solar thermal collectors,2
+3333619,12356710,dwd_scholar_research_direction,d0131459,carbon nanotube field emitters,3
+3333619,12356710,dwd_scholar_research_direction,d0131459,vacuum gauge calibration,4
+3333619,12356710,dwd_scholar_research_direction,d0131459,sputtering ion pumps,5
+3333619,12356710,dwd_scholar_research_direction,d0131459,ultra-high vacuum leak detection,6
+3333619,12356710,dwd_scholar_research_direction,d0131459,solar selective coatings,7
+3333619,12356710,dwd_scholar_research_direction,d0131459,non-evaporable getters,8
+2371241,11489240,dwd_scholar_research_direction,e02f5374,tunnel engineering,1
+2371241,11489240,dwd_scholar_research_direction,e02f5374,geotechnical engineering,2
+2371241,11489240,dwd_scholar_research_direction,e02f5374,rock mechanics,3
+2371241,11489240,dwd_scholar_research_direction,e02f5374,concrete materials science,4
+2371241,11489240,dwd_scholar_research_direction,e02f5374,seismic design of underground structures,5
+2371241,11489240,dwd_scholar_research_direction,e02f5374,underground engineering monitoring and information system,6
+2371241,11489240,dwd_scholar_research_direction,e02f5374,underground space utilization,7
+2396386,11450100,dwd_scholar_research_direction,fc347824,thermal barrier coatings,1
+2396386,11450100,dwd_scholar_research_direction,fc347824,yttria-stabilized zirconia,2
+2396386,11450100,dwd_scholar_research_direction,fc347824,high-entropy alloys,3
+2396386,11450100,dwd_scholar_research_direction,fc347824,high-temperature oxidation resistance,4
+2396386,11450100,dwd_scholar_research_direction,fc347824,high-entropy ceramics,5
+2396386,11450100,dwd_scholar_research_direction,fc347824,ceramic membranes,6
+2396386,11450100,dwd_scholar_research_direction,fc347824,ultra-high temperature ceramics,7
+2396386,11450100,dwd_scholar_research_direction,fc347824,rare earth oxy-apatite materials,8
+2396386,11450100,dwd_scholar_research_direction,fc347824,triso fuel particles,9
+2396386,11450100,dwd_scholar_research_direction,fc347824,bioactive glass materials,10
+2461196,11542760,dwd_scholar_research_direction,fu9481555,sino-us relations,1
+2461196,11542760,dwd_scholar_research_direction,fu9481555,east asian security,2
+2461196,11542760,dwd_scholar_research_direction,fu9481555,maritime security,3
+2461196,11542760,dwd_scholar_research_direction,fu9481555,sino-japanese relations,4
+2461196,11542760,dwd_scholar_research_direction,fu9481555,chinese grand strategy,5
+2461196,11542760,dwd_scholar_research_direction,fu9481555,cross-strait relations,6
+2461196,11542760,dwd_scholar_research_direction,fu9481555,sino-soviet relations,7
+2461196,11542760,dwd_scholar_research_direction,fu9481555,sino-russian relations,8
+2461196,11542760,dwd_scholar_research_direction,fu9481555,regional order in asia,9
+2486113,11566920,dwd_scholar_research_direction,i9893171,cerebrovascular disease,1
+2486113,11566920,dwd_scholar_research_direction,i9893171,vascular cognitive impairment and dementia,2
+2486113,11566920,dwd_scholar_research_direction,i9893171,neuroinflammation,3
+2486113,11566920,dwd_scholar_research_direction,i9893171,cerebral angiogenesis,4
+2486113,11566920,dwd_scholar_research_direction,i9893171,microrna regulatory mechanisms,5
+2486113,11566920,dwd_scholar_research_direction,i9893171,intracerebral hemorrhage,6
+2486113,11566920,dwd_scholar_research_direction,i9893171,traumatic brain injury,7
+2486113,11566920,dwd_scholar_research_direction,i9893171,blood-brain barrier protection,8
+2486113,11566920,dwd_scholar_research_direction,i9893171,alzheimer's disease,9
+2387603,11497410,dwd_scholar_research_direction,iH6226165,lithium-ion batteries,1
+2387603,11497410,dwd_scholar_research_direction,iH6226165,graphene materials for energy storage,2
+2387603,11497410,dwd_scholar_research_direction,iH6226165,lithium-sulfur batteries,3
+2387603,11497410,dwd_scholar_research_direction,iH6226165,silicon anode materials,4
+2387603,11497410,dwd_scholar_research_direction,iH6226165,carbon-based electrode materials,5
+2387603,11497410,dwd_scholar_research_direction,iH6226165,lithium metal anodes,6
+2387603,11497410,dwd_scholar_research_direction,iH6226165,supercapacitors,7
+2337056,11475990,dwd_scholar_research_direction,k99908yl,biomedical phototheranostics,1
+2337056,11475990,dwd_scholar_research_direction,k99908yl,nir-ii fluorescence imaging,2
+2337056,11475990,dwd_scholar_research_direction,k99908yl,conjugated polymer materials,3
+2337056,11475990,dwd_scholar_research_direction,k99908yl,biosensing technology,4
+2337056,11475990,dwd_scholar_research_direction,k99908yl,organic optoelectronic devices,5
+2337056,11475990,dwd_scholar_research_direction,k99908yl,photoacoustic imaging,6
+2337056,11475990,dwd_scholar_research_direction,k99908yl,carbon nanomaterial applications,7
+2337056,11475990,dwd_scholar_research_direction,k99908yl,nanoparticle drug delivery systems,8
+2337056,11475990,dwd_scholar_research_direction,k99908yl,photodynamic therapy,9
+2337056,11475990,dwd_scholar_research_direction,k99908yl,single-cell analysis technology,10
+2329822,11437740,dwd_scholar_research_direction,kl505921,synthetic biology,1
+2329822,11437740,dwd_scholar_research_direction,kl505921,yeast genome synthesis,2
+2329822,11437740,dwd_scholar_research_direction,kl505921,precise and controllable genome rearrangement,3
+2329822,11437740,dwd_scholar_research_direction,kl505921,dna data storage,4
+2329822,11437740,dwd_scholar_research_direction,kl505921,biopharmaceutical engineering,5
+149015,9823260,dwd_scholar_research_direction,l99826156,galaxy evolution,1
+149015,9823260,dwd_scholar_research_direction,l99826156,integral field spectroscopy,2
+149015,9823260,dwd_scholar_research_direction,l99826156,galactic star formation,3
+149015,9823260,dwd_scholar_research_direction,l99826156,galaxy chemical abundance,4
+149015,9823260,dwd_scholar_research_direction,l99826156,active galactic nuclei,5
+149015,9823260,dwd_scholar_research_direction,l99826156,galaxy merger dynamics,6
+149015,9823260,dwd_scholar_research_direction,l99826156,spectroscopic survey design,7
+149015,9823260,dwd_scholar_research_direction,l99826156,gamma-ray burst afterglow studies,8
+149015,9823260,dwd_scholar_research_direction,l99826156,quasar host galaxy properties,9
+149015,9823260,dwd_scholar_research_direction,l99826156,supernova observational studies,10
+5968290,14884880,dwd_scholar_research_direction,lM7172396,immune tolerance mechanisms,1
+5968290,14884880,dwd_scholar_research_direction,lM7172396,b lymphocyte biology,2
+5968290,14884880,dwd_scholar_research_direction,lM7172396,t lymphocyte subsets,3
+5968290,14884880,dwd_scholar_research_direction,lM7172396,total lymphoid irradiation immunomodulation,4
+5968290,14884880,dwd_scholar_research_direction,lM7172396,immunoglobulin isotype regulation,5
+5968290,14884880,dwd_scholar_research_direction,lM7172396,immunodeficiency disease research,6
+5968290,14884880,dwd_scholar_research_direction,lM7172396,lymphocyte membrane biology,7
+5968290,14884880,dwd_scholar_research_direction,lM7172396,lymphoma immunology,8
+5968290,14884880,dwd_scholar_research_direction,lM7172396,splenectomy immune effects,9
+5968290,14884880,dwd_scholar_research_direction,lM7172396,melanoma immunology,10
+2363495,11485590,dwd_scholar_research_direction,m11688m0,tuberculosis drug discovery,1
+2363495,11485590,dwd_scholar_research_direction,m11688m0,mycobacterium molecular biology,2
+2363495,11485590,dwd_scholar_research_direction,m11688m0,tuberculosis drug resistance mechanisms,3
+2363495,11485590,dwd_scholar_research_direction,m11688m0,tuberculosis animal model development,4
+2363495,11485590,dwd_scholar_research_direction,m11688m0,mycobacterium genetic engineering tools,5
+2363495,11485590,dwd_scholar_research_direction,m11688m0,marine natural product drug discovery,6
+2363495,11485590,dwd_scholar_research_direction,m11688m0,sars-cov-2 protease inhibitor discovery,7
+2363495,11485590,dwd_scholar_research_direction,m11688m0,bioluminescent pathogen screening technology,8
+2363495,11485590,dwd_scholar_research_direction,m11688m0,streptomyces secondary metabolism engineering,9
+2363495,11485590,dwd_scholar_research_direction,m11688m0,mycobacterial respiratory target drug development,10
+3216570,12237930,dwd_scholar_research_direction,nR8895116,combinatorial mathematics,1
+3216570,12237930,dwd_scholar_research_direction,nR8895116,algebraic combinatorics,2
+3216570,12237930,dwd_scholar_research_direction,nR8895116,symmetric functions,3
+3216570,12237930,dwd_scholar_research_direction,nR8895116,enumerative combinatorics,4
+3216570,12237930,dwd_scholar_research_direction,nR8895116,polynomial combinatorics,5
+3216570,12237930,dwd_scholar_research_direction,nR8895116,graph theory,6
+3216570,12237930,dwd_scholar_research_direction,nR8895116,matroid theory,7
+3216570,12237930,dwd_scholar_research_direction,nR8895116,combinatorial positivity,8
+3216570,12237930,dwd_scholar_research_direction,nR8895116,eulerian polynomials,9
+3216570,12237930,dwd_scholar_research_direction,nR8895116,kazhdan-lusztig polynomials,10
+2376269,11492220,dwd_scholar_research_direction,o1404691,corporate social responsibility,1
+2376269,11492220,dwd_scholar_research_direction,o1404691,environmental sustainability,2
+2376269,11492220,dwd_scholar_research_direction,o1404691,international business,3
+2376269,11492220,dwd_scholar_research_direction,o1404691,global strategy,4
+2376269,11492220,dwd_scholar_research_direction,o1404691,environmental regulation,5
+2376269,11492220,dwd_scholar_research_direction,o1404691,foreign direct investment,6
+2376269,11492220,dwd_scholar_research_direction,o1404691,pollution haven hypothesis,7
+2376269,11492220,dwd_scholar_research_direction,o1404691,climate change governance,8
+2376269,11492220,dwd_scholar_research_direction,o1404691,multinational enterprise management,9
+2376269,11492220,dwd_scholar_research_direction,o1404691,corporate environmental performance,10
+2387390,11447250,dwd_scholar_research_direction,oa7289476,system reliability engineering,1
+2387390,11447250,dwd_scholar_research_direction,oa7289476,preventive maintenance optimization,2
+2387390,11447250,dwd_scholar_research_direction,oa7289476,importance measure methodology,3
+2387390,11447250,dwd_scholar_research_direction,oa7289476,multi-component system degradation management,4
+2387390,11447250,dwd_scholar_research_direction,oa7289476,stochastic programming for system design,5
+2387390,11447250,dwd_scholar_research_direction,oa7289476,component reallocation strategy,6
+2387390,11447250,dwd_scholar_research_direction,oa7289476,product warranty and sales optimization,7
+2387390,11447250,dwd_scholar_research_direction,oa7289476,remaining useful life estimation,8
+2387390,11447250,dwd_scholar_research_direction,oa7289476,graph learning for reliability analysis,9
+2387390,11447250,dwd_scholar_research_direction,oa7289476,hand gesture recognition,10
+2367404,11433230,dwd_scholar_research_direction,p0764w88,spill fire experiment,1
+2367404,11433230,dwd_scholar_research_direction,p0764w88,urban disaster risk assessment,2
+2367404,11433230,dwd_scholar_research_direction,p0764w88,urban ventilation and air quality,3
+2367404,11433230,dwd_scholar_research_direction,p0764w88,urban flood and waterlogging simulation,4
+2367404,11433230,dwd_scholar_research_direction,p0764w88,disaster information dissemination,5
+2367404,11433230,dwd_scholar_research_direction,p0764w88,ozone pollution modeling,6
+2367404,11433230,dwd_scholar_research_direction,p0764w88,radionuclide dispersion simulation,7
+2367404,11433230,dwd_scholar_research_direction,p0764w88,indoor humidity optimization,8
+2367404,11433230,dwd_scholar_research_direction,p0764w88,infectious disease transmission modeling,9
+2367404,11433230,dwd_scholar_research_direction,p0764w88,urban traffic flow analysis,10
+2367404,11433230,dwd_scholar_research_direction,p0764w88,source term estimation,11
+2367404,11433230,dwd_scholar_research_direction,p0764w88,urban thermal environment,12
+2367404,11433230,dwd_scholar_research_direction,p0764w88,nuclear energy storage system,13
+2367404,11433230,dwd_scholar_research_direction,p0764w88,fire safety engineering,14
+2383750,11443610,dwd_scholar_research_direction,q12199507,heterogeneous catalysis,1
+2383750,11443610,dwd_scholar_research_direction,q12199507,single-atom catalysis,2
+2383750,11443610,dwd_scholar_research_direction,q12199507,intermetallic nanocrystal catalysts,3
+2383750,11443610,dwd_scholar_research_direction,q12199507,electrocatalysis,4
+2383750,11443610,dwd_scholar_research_direction,q12199507,selective hydrogenation catalysis,5
+2383750,11443610,dwd_scholar_research_direction,q12199507,oxygen reduction reaction,6
+2383750,11443610,dwd_scholar_research_direction,q12199507,biomass catalytic conversion,7
+2383750,11443610,dwd_scholar_research_direction,q12199507,carbon-based catalyst supports,8
+2383750,11443610,dwd_scholar_research_direction,q12199507,precious metal nanocrystal synthesis,9
+5122,9796820,dwd_scholar_research_direction,q27447598,ai for life science,1
+5122,9796820,dwd_scholar_research_direction,q27447598,clinical natural language processing,2
+5122,9796820,dwd_scholar_research_direction,q27447598,biomedical named entity recognition,3
+5122,9796820,dwd_scholar_research_direction,q27447598,medical knowledge graph,4
+5122,9796820,dwd_scholar_research_direction,q27447598,clinical semantic textual similarity,5
+5122,9796820,dwd_scholar_research_direction,q27447598,prescription prediction,6
+5122,9796820,dwd_scholar_research_direction,q27447598,clinical trial cohort selection,7
+5122,9796820,dwd_scholar_research_direction,q27447598,medication stocking optimization,8
+5122,9796820,dwd_scholar_research_direction,q27447598,chinese biomedical language understanding,9
+5122,9796820,dwd_scholar_research_direction,q27447598,discharge summary automatic generation,10
+140754,9912820,dwd_scholar_research_direction,q79pS244,two-dimensional hybrid perovskite optoelectronics,1
+140754,9912820,dwd_scholar_research_direction,q79pS244,organic photovoltaics,2
+140754,9912820,dwd_scholar_research_direction,q79pS244,organic spintronics,3
+140754,9912820,dwd_scholar_research_direction,q79pS244,conjugated polymer design,4
+140754,9912820,dwd_scholar_research_direction,q79pS244,chiral perovskite optoelectronics,5
+140754,9912820,dwd_scholar_research_direction,q79pS244,perovskite carrier dynamics,6
+140754,9912820,dwd_scholar_research_direction,q79pS244,spin seebeck effect,7
+140754,9912820,dwd_scholar_research_direction,q79pS244,hybrid solar cell interfacial engineering,8
+140754,9912820,dwd_scholar_research_direction,q79pS244,ternary organic solar cells,9
+2382137,11496040,dwd_scholar_research_direction,qi5788688,mechanochromic luminescent materials,1
+2382137,11496040,dwd_scholar_research_direction,qi5788688,photochromic materials,2
+2382137,11496040,dwd_scholar_research_direction,qi5788688,aggregation-induced emission materials,3
+2382137,11496040,dwd_scholar_research_direction,qi5788688,room-temperature organic phosphorescence materials,4
+2382137,11496040,dwd_scholar_research_direction,qi5788688,organic fluorescent switches,5
+2382137,11496040,dwd_scholar_research_direction,qi5788688,pressure-responsive luminescent materials,6
+2382137,11496040,dwd_scholar_research_direction,qi5788688,thermally activated delayed fluorescence materials,7
+2382137,11496040,dwd_scholar_research_direction,qi5788688,organic luminescent probes,8
+2382137,11496040,dwd_scholar_research_direction,qi5788688,palladium-catalyzed organic synthesis,9
+2382137,11496040,dwd_scholar_research_direction,qi5788688,food contaminant detection,10
+2353332,11484120,dwd_scholar_research_direction,r9414842,nanotribology,1
+2353332,11484120,dwd_scholar_research_direction,r9414842,thin film lubrication,2
+2353332,11484120,dwd_scholar_research_direction,r9414842,chemical mechanical polishing,3
+2353332,11484120,dwd_scholar_research_direction,r9414842,two-dimensional materials tribology,4
+2353332,11484120,dwd_scholar_research_direction,r9414842,atomic force microscopy characterization,5
+2353332,11484120,dwd_scholar_research_direction,r9414842,bearing lubrication and dynamics,6
+2353332,11484120,dwd_scholar_research_direction,r9414842,molecular dynamics simulation of interfacial phenomena,7
+2353332,11484120,dwd_scholar_research_direction,r9414842,rotor system dynamics and fault diagnosis,8
+2353332,11484120,dwd_scholar_research_direction,r9414842,self-lubricating nanocomposites,9
+2353332,11484120,dwd_scholar_research_direction,r9414842,microfluidics and droplet dynamics,10
+6137194,15102520,dwd_scholar_research_direction,rD8935574,ai for materials,1
+6137194,15102520,dwd_scholar_research_direction,rD8935574,lithium-oxygen batteries,2
+6137194,15102520,dwd_scholar_research_direction,rD8935574,battery electrolyte materials,3
+6137194,15102520,dwd_scholar_research_direction,rD8935574,sodium-oxygen batteries,4
+6137194,15102520,dwd_scholar_research_direction,rD8935574,electrochemical co2 reduction,5
+6137194,15102520,dwd_scholar_research_direction,rD8935574,electrochemical nitrogen reduction,6
+6137194,15102520,dwd_scholar_research_direction,rD8935574,molecular dynamics simulation of battery materials,7
+6137194,15102520,dwd_scholar_research_direction,rD8935574,electrochemical ammonia quantification,8
+6137194,15102520,dwd_scholar_research_direction,rD8935574,redox mediators for energy storage,9
+6137194,15102520,dwd_scholar_research_direction,rD8935574,electrochemistry education,10
+2382367,11496270,dwd_scholar_research_direction,sS8007685,micro direct methanol fuel cells,1
+2382367,11496270,dwd_scholar_research_direction,sS8007685,electrocatalysis,2
+2382367,11496270,dwd_scholar_research_direction,sS8007685,mems sensors and interface circuits,3
+2382367,11496270,dwd_scholar_research_direction,sS8007685,fuel cell membranes,4
+2382367,11496270,dwd_scholar_research_direction,sS8007685,two-dimensional material electrochemistry,5
+2382367,11496270,dwd_scholar_research_direction,sS8007685,anion exchange membrane fuel cells,6
+2382367,11496270,dwd_scholar_research_direction,sS8007685,plasma electrolytic oxidation,7
+2382367,11496270,dwd_scholar_research_direction,sS8007685,vibrational energy harvesting,8
+1562882,10981140,dwd_scholar_research_direction,u11211618,fluid mechanics,1
+2829328,11937670,dwd_scholar_research_direction,vR5022899,hydrogel materials,1
+2829328,11937670,dwd_scholar_research_direction,vR5022899,soft polymer mechanics,2
+2829328,11937670,dwd_scholar_research_direction,vR5022899,3d printing of functional materials,3
+2829328,11937670,dwd_scholar_research_direction,vR5022899,stretchable electronic materials,4
+2829328,11937670,dwd_scholar_research_direction,vR5022899,soft robotics and actuators,5
+2829328,11937670,dwd_scholar_research_direction,vR5022899,living responsive materials,6
+2829328,11937670,dwd_scholar_research_direction,vR5022899,biomimetic materials design,7
+2829328,11937670,dwd_scholar_research_direction,vR5022899,neuroprosthetic devices,8
+2829328,11937670,dwd_scholar_research_direction,vR5022899,photomolecular effect for water evaporation,9
+2829328,11937670,dwd_scholar_research_direction,vR5022899,tunable acoustic metamaterials,10
+3989489,13066890,dwd_scholar_research_direction,w31a3336,star cluster astrophysics,1
+3989489,13066890,dwd_scholar_research_direction,w31a3336,star formation physics,2
+3989489,13066890,dwd_scholar_research_direction,w31a3336,interstellar medium astrophysics,3
+3989489,13066890,dwd_scholar_research_direction,w31a3336,galactic dynamics and evolution,4
+3989489,13066890,dwd_scholar_research_direction,w31a3336,protoplanetary disc and planetary system evolution,5
+3989489,13066890,dwd_scholar_research_direction,w31a3336,galactic center astrophysics,6
+3989489,13066890,dwd_scholar_research_direction,w31a3336,galaxy formation and assembly simulation,7
+2335569,11422330,dwd_scholar_research_direction,w814247b,auction mechanism design,1
+2335569,11422330,dwd_scholar_research_direction,w814247b,mobile crowdsensing,2
+2335569,11422330,dwd_scholar_research_direction,w814247b,authentication and key agreement,3
+2335569,11422330,dwd_scholar_research_direction,w814247b,federated learning,4
+2335569,11422330,dwd_scholar_research_direction,w814247b,edge computing,5
+2335569,11422330,dwd_scholar_research_direction,w814247b,wireless sensor networks,6
+2335569,11422330,dwd_scholar_research_direction,w814247b,gnss reflectometry,7
+2335569,11422330,dwd_scholar_research_direction,w814247b,wireless network channel allocation,8
+2335569,11422330,dwd_scholar_research_direction,w814247b,pregnancy biology,9
+2335569,11422330,dwd_scholar_research_direction,w814247b,cybersecurity education,10
+2335569,11422330,dwd_scholar_research_direction,w814247b,online advertising,11
+2335569,11422330,dwd_scholar_research_direction,w814247b,sensor deployment and coverage,12
+2335569,11422330,dwd_scholar_research_direction,w814247b,cyber security,13
+2335569,11422330,dwd_scholar_research_direction,w814247b,machine learning,14
+2335569,11422330,dwd_scholar_research_direction,w814247b,recommender systems,15
+2335569,11422330,dwd_scholar_research_direction,w814247b,structural health monitoring,16
+2393058,11448820,dwd_scholar_research_direction,y66020968,nuclear magnetic resonance spectroscopy,1
+2393058,11448820,dwd_scholar_research_direction,y66020968,rna structure and dynamics,2
+2393058,11448820,dwd_scholar_research_direction,y66020968,protein dynamics and folding,3
+2393058,11448820,dwd_scholar_research_direction,y66020968,molecular dynamics simulations,4
+2393058,11448820,dwd_scholar_research_direction,y66020968,dna structure and dynamics,5
+2393058,11448820,dwd_scholar_research_direction,y66020968,protein crystallography,6
+2393058,11448820,dwd_scholar_research_direction,y66020968,self-assembled monolayers,7
+2393058,11448820,dwd_scholar_research_direction,y66020968,coordination chemistry,8
+2393058,11448820,dwd_scholar_research_direction,y66020968,intrinsically disordered proteins,9
+2393058,11448820,dwd_scholar_research_direction,y66020968,nanomaterial synthesis and characterization,10
+1779,9796060,dwd_scholar_research_direction,yc15819D,grid computing,1
+1779,9796060,dwd_scholar_research_direction,yc15819D,cloud computing,2
+1779,9796060,dwd_scholar_research_direction,yc15819D,wireless sensor networks,3
+1779,9796060,dwd_scholar_research_direction,yc15819D,vehicular ad hoc networks,4
+1779,9796060,dwd_scholar_research_direction,yc15819D,workflow management,5
+1779,9796060,dwd_scholar_research_direction,yc15819D,web services,6
+1779,9796060,dwd_scholar_research_direction,yc15819D,peer-to-peer networks,7
+1779,9796060,dwd_scholar_research_direction,yc15819D,publish/subscribe systems,8
+1779,9796060,dwd_scholar_research_direction,yc15819D,federated learning,9
+1779,9796060,dwd_scholar_research_direction,yc15819D,network security,10
