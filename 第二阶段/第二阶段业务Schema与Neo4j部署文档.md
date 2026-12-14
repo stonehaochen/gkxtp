@@ -176,7 +176,7 @@ docker compose down && rm -rf data logs && docker compose up -d
 
 ## 四、现场演示常用 Cypher 查询（12月13日里程碑）
 
-打开 `http://localhost:7473` 登录后，可直接复制以下 Cypher 执行：
+打开 `http://211.81.248.211:7475/` 登录后，可直接复制以下 Cypher 执行：
 
 ### 1. 查看图谱规模（节点与关系数量）
 ```cypher
@@ -189,13 +189,13 @@ RETURN scholar_cnt AS 专家数, org_cnt AS 机构数, count(r) AS 任职关系�
 ### 2. 查询两类实体之间的关系（Scholar -[:WORKED_AT]-> Organization）
 ```cypher
 MATCH (s:Scholar)-[r:WORKED_AT]->(o:Organization)
-RETURN s.scholar_id AS 学者ID,
+RETURN s.scholar_id,
        coalesce(nullIf(s.name_zh, ''), s.name_en) AS 专家姓名,
        r.position_zh AS 职位,
-       r.start_time AS 开始时间,
+       r.start_time,
        CASE WHEN r.is_current = 1 THEN '至今' ELSE r.end_time END AS 结束时间,
        o.name_zh AS 机构名称,
-       r.record_id AS MySQL源记录ID
+       r.record_id
 LIMIT 20;
 ```
 
@@ -219,7 +219,7 @@ RETURN s1.name_en AS 核心专家,
        s2.name_en AS 间接关联专家,
        r1.start_time + '~' + CASE WHEN r1.is_current=1 THEN '至今' ELSE r1.end_time END AS 核心专家时段,
        r2.start_time + '~' + CASE WHEN r2.is_current=1 THEN '至今' ELSE r2.end_time END AS 关联专家时段
-LIMIT 20;
+LIMIT 10;
 ```
 
 ### 5. 业务核心：单节点多跳间接关系（通过跨机构专家桥接的 4 跳间接人脉）
