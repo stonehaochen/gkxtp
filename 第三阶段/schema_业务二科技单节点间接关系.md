@@ -129,33 +129,73 @@ ORDER BY strength DESC LIMIT 20
 | seeds.txt | 种子专家缓存（不导入图） | — |
 | authored_rel.csv / papers.csv | 可选，论文模块（ENABLE_PAPERS=False 时不出） | AUTHORED / :Paper |
 
-## 6. 附：Neo4j 导入 Cypher（LOAD CSV 骨架）
+## 6. 附：Neo4j 导入 Cypher（映射规则规格说明）
+
+> **规格与实现的说明**：实际导入通过 `etl/import_graph.py`（Python Bolt 驱动，
+> 逐 CSV 批量 UNWIND 执行，含 `--reset` 清库重导与 `--verify-only` 全量校验）完成，
+> 转换规则与本节 LOAD CSV 骨架一一对应（同源同目标、同类型转换、同索引定义）。
+> 本节骨架保留作为映射规则的**可执行规格说明**：节点属性来自 CSV 哪一列、
+> 类型如何转换（如 `toInteger`）、边如何按两端键定位挂接，均以此节为准。
+> **本节语句不应向线上库执行**——数据已由 import_graph.py 导入，骨架使用
+> 无条件 CREATE，重复执行将产生重复节点/边。
 
 ```cypher
-// 节点
+// ========== 一、节点导入 ==========
+// 通用模式：LOAD CSV 逐行读入 CSV（每行绑定变量 r）→ CREATE 建节点 →
+// 属性从 r.列名 取值；CSV 中均为文本，故数值/布尔列需显式转换。
+
+// 【1】Scholar 学者节点（来源 scholars.csv）
+// 类型转换规则：
+//   citation_nums / paper_nums / h_index  文本 -> 整数（toInteger）
+//   is_academician                        '1'   -> 布尔 true（种子标记）
+//   research_fields                       分号分隔串 -> 列表（split）
 LOAD CSV WITH HEADERS FROM 'file:///scholars.csv' AS r
 CREATE (:Scholar {scholar_id:r.scholar_id, name_zh:r.name_zh, name_en:r.name_en,
   org_name_zh:r.org_name_zh, citation_nums:toInteger(r.citation_nums), h_index:toInteger(r.h_index),
   is_academician:r.is_academician='1', research_fields:split(r.research_fields,';')});
+// 索引：scholar_id 是业务主键，所有后续边挂接、演示查询都按它定位，必须建索引
 CREATE INDEX FOR (s:Scholar) ON (s.scholar_id);
+
+// 【2】Org 机构节点（来源 orgs.csv）
+// 主键是机构名称 name（因源库 scholar_org_id 大面积缺失，见第 1 节的治理说明）；
+// province/city/org_type 由 dwd_org_base_info 按名称匹配补全，允许为空
 LOAD CSV WITH HEADERS FROM 'file:///orgs.csv' AS r
 CREATE (:Org {name:r.name, province:r.province, city:r.city, org_type:r.org_type});
 CREATE INDEX FOR (o:Org) ON (o.name);
-// 关系
+
+// ========== 二、关系导入 ==========
+// 通用模式：CSV 只存两端的键（scholar_id+co_scholar_id / scholar_id+org_name），
+// 因此每行先 MATCH 定位两端已有节点，再 CREATE 连边并挂属性；
+// 边属性（合作论文数、起止时间、职位、学位等）承载"关联强度"与解释信息。
+
+// 【3】COAUTHOR 合作者边（来源 coauthor_rel.csv）
+// co_paper_count = 合作论文数，即直接关系的"关联强度"权重
 LOAD CSV WITH HEADERS FROM 'file:///coauthor_rel.csv' AS r
 MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (b:Scholar {scholar_id:r.co_scholar_id})
 CREATE (a)-[:COAUTHOR {co_paper_count:toInteger(r.co_paper_count)}]->(b);
+
+// 【4】WORKED_AT 任职边（来源 work_exp.csv）
+// 起止时间、是否现任、职位、院系 -> 支撑"同事链"类间接关系
 LOAD CSV WITH HEADERS FROM 'file:///work_exp.csv' AS r
 MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (o:Org {name:r.org_name})
 CREATE (a)-[:WORKED_AT {start_time:r.start_time, end_time:r.end_time,
   is_current:r.is_current='1', position_zh:r.position_zh, department_zh:r.department_zh}]->(o);
+
+// 【5】EDUCATED_AT 教育经历边（来源 education.csv）
+// 学位、专业、院系 -> 支撑"校友链"类间接关系
 LOAD CSV WITH HEADERS FROM 'file:///education.csv' AS r
 MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (o:Org {name:r.org_name})
 CREATE (a)-[:EDUCATED_AT {start_time:r.start_time, end_time:r.end_time,
   degree_zh:r.degree_zh, major_zh:r.major_zh, department_zh:r.department_zh}]->(o);
+
+// 【6】Field 研究方向节点（来源 fields.csv）
+// 由 dwd_scholar_research_direction.fields 按分号拆分去重而来（粒度较细）
 LOAD CSV WITH HEADERS FROM 'file:///fields.csv' AS r
 CREATE (:Field {name:r.name});
 CREATE INDEX FOR (x:Field) ON (x.name);
+
+// 【7】HAS_FIELD 研究方向边（来源 scholar_field_rel.csv）
+// 一位学者的分号串拆出多条边 -> 支撑"同领域潜在关联"类间接关系
 LOAD CSV WITH HEADERS FROM 'file:///scholar_field_rel.csv' AS r
 MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (x:Field {name:r.field})
 CREATE (a)-[:HAS_FIELD]->(x);
