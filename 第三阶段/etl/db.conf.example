@@ -1,5 +1,5 @@
 [client]
-host=填写MySQL主机
+host=183.240.141.251
 port=3318
-user=只读账号
+user=gkx_reader_zp 
 password=填写密码
