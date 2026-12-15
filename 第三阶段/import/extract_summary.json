@@ -1,25 +1,30 @@
 {
-  "extracted_at": "2026-12-14 02:17:37",
-  "elapsed_seconds": 188.58,
+  "plan": "方案 B（中规模扩容档）",
+  "extracted_at": "2026-12-15 20:35:09",
+  "elapsed_seconds": 279.44,
   "mysql_database": "gkx",
+  "seed_orgs_count": 45,
   "nodes": {
-    "Scholar": 1612,
-    "Organization": 604,
-    "Paper": 896,
-    "ResearchField": 1360,
-    "total": 4472
+    "Scholar": 5000,
+    "Organization": 1516,
+    "Paper": 3117,
+    "ResearchField": 3419,
+    "total": 13052
   },
   "relationships": {
-    "COAUTHOR_WITH": 355,
-    "WORKED_AT": 1936,
-    "STUDIED_AT": 662,
-    "PUBLISHED": 900,
-    "RESEARCHES_IN": 1433,
-    "total": 5286
+    "COAUTHOR_WITH": 1478,
+    "WORKED_AT": 5891,
+    "STUDIED_AT": 2337,
+    "PUBLISHED": 3124,
+    "RESEARCHES_IN": 3751,
+    "total": 16581
   },
   "highlights": {
+    "core_seed_scholars": 3000,
+    "expanded_coauthor_scholars": 2000,
     "academicians": 2,
-    "enriched_orgs": 49,
-    "supplemented_current_worked_at": 932
+    "enriched_orgs": 99,
+    "supplemented_current_worked_at": 3444,
+    "co_published_papers_in_graph": 7
   }
 }

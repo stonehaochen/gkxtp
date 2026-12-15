@@ -1,21 +1,23 @@
 """
-第三阶段：科技单节点间接关系 — MySQL 真实业务图谱抽取脚本 (ETL)
+第三阶段（第一阶段任务）：科技单节点间接关系 — MySQL 真实业务图谱抽取脚本（方案 B · 中规模扩容版）
 
-从课程 MySQL `gkx` 库抽取 4 类实体与 5 类关系的完整闭合业务图谱，导出标准 CSV 至 ../import/：
-  实体（4类）：
+从课程 MySQL `gkx` 库（11 张表）抽取 4 类实体与 5 类关系的高连通闭合业务图谱，导出至 ../import/：
+  实体（4 类）：
     1. Scholar       <- dwd_scholar (+ dwd_scholar_talent_flag 院士标识补全)
     2. Organization  <- dwd_scholar_work_experience / dwd_scholar_education_background / dwd_scholar
-                        (+ dwd_org_heis_info / dwd_research_institute_base_info / dwd_forg_university_org_info 属性补全)
+                        (+ dwd_org_heis_info / dwd_research_institute_base_info / dwd_forg_university_org_info 补全)
     3. Paper         <- dwd_scholar_papers (经 dwd_scholar_paper_relation 内连接)
     4. ResearchField <- dwd_scholar_research_direction (按分号拆分为标准化研究方向实体)
-  关系（5类）：
+  关系（5 类）：
     1. COAUTHOR_WITH <- dwd_scholar_coauthor (Scholar -> Scholar，双端闭合去重，保留真实 MySQL t_id/id)
-    2. WORKED_AT     <- dwd_scholar_work_experience (+ dwd_scholar 现任机构补齐，明确标注 source_table)
+    2. WORKED_AT     <- dwd_scholar_work_experience (+ dwd_scholar 当前机构补齐，明确标注 source_table)
     3. STUDIED_AT    <- dwd_scholar_education_background
     4. PUBLISHED     <- dwd_scholar_paper_relation (内连接 dwd_scholar_papers)
     5. RESEARCHES_IN <- dwd_scholar_research_direction
 
-每条实体与关系均保留 MySQL 源表主键 (source_t_id / record_id) 与 source_table，确保 100% 可回查核验。
+工程优化：
+  - 针对 gkx 千万级大表采用小批次 IN (40) + FORCE INDEX 索引范围扫描，并启用 4 线程只读连接池并发抽取；
+  - 每条实体与关系均保留 source_table、source_t_id、record_id，支持 100% 毫秒级回查 MySQL 核验。
 """
 
 import csv
@@ -25,6 +27,7 @@ import os
 import re
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 
 import pymysql
@@ -36,7 +39,6 @@ os.makedirs(IMPORT_DIR, exist_ok=True)
 
 
 def load_dotenv(path: str) -> None:
-    """轻量读取 .env 文件（不覆盖已有环境变量）。"""
     if not os.path.exists(path):
         return
     with open(path, "r", encoding="utf-8") as f:
@@ -57,45 +59,38 @@ MYSQL_CONFIG = {
     "password": os.environ.get("GKX_MYSQL_PASSWORD", ""),
     "database": os.environ.get("GKX_MYSQL_DB", "gkx"),
     "charset": "utf8mb4",
-    "connect_timeout": 15,
-    "read_timeout": 120,
+    "connect_timeout": 20,
+    "read_timeout": 180,
 }
 
-# 代表性国内头部高校作为核心种子机构，兼顾多机构流动与跨校合作网络密度
+# 方案 B 目标规模参数（目标：~5,000 学者 / ~14,000 节点 / ~22,000 关系）
+TARGET_CORE_SEEDS = 3000
+TARGET_TOTAL_SCHOLARS = 5000
+TARGET_MAX_PAPERS = 4500
+MAX_FIELDS_PER_SCHOLAR = 15
+BIG_TABLE_BATCH = 40
+SMALL_TABLE_BATCH = 200
+MAX_WORKERS = 4
+
+# 45 所国内及港澳代表性高校与科研院所作为核心种子机构
 SEED_ORGS = [
-    "清华大学",
-    "北京大学",
-    "浙江大学",
-    "上海交通大学",
-    "复旦大学",
-    "中国科学技术大学",
-    "南京大学",
-    "哈尔滨工业大学",
-    "中山大学",
-    "华中科技大学",
-    "武汉大学",
-    "西安交通大学",
-    "北京航空航天大学",
-    "同济大学",
-    "中国科学院大学",
-    "中国人民大学",
-    "北京师范大学",
-    "东南大学",
-    "南开大学",
-    "天津大学",
+    "清华大学", "北京大学", "浙江大学", "上海交通大学", "复旦大学",
+    "中国科学技术大学", "南京大学", "哈尔滨工业大学", "中山大学", "华中科技大学",
+    "武汉大学", "西安交通大学", "北京航空航天大学", "同济大学", "中国科学院大学",
+    "中国科学院", "中国人民大学", "北京师范大学", "东南大学", "南开大学",
+    "天津大学", "吉林大学", "山东大学", "四川大学", "深圳大学",
+    "厦门大学", "中南大学", "大连理工大学", "华南理工大学", "北京理工大学",
+    "东北大学", "电子科技大学", "重庆大学", "兰州大学", "西北工业大学",
+    "西安电子科技大学", "北京邮电大学", "北京科技大学", "南京航空航天大学", "南京理工大学",
+    "香港大学", "香港中文大学", "香港科技大学", "香港理工大学", "香港城市大学",
 ]
 
-# 机构名称标准化规则（合并明显别称/括号后缀噪声，保留原始名称可追溯）
+# 机构名称标准化词典（中英文简称/全称统一）
 ORG_ALIAS_MAP = {
-    "清华": "清华大学",
-    "北大": "北京大学",
-    "浙大": "浙江大学",
-    "上交大": "上海交通大学",
-    "中科大": "中国科学技术大学",
-    "国科大": "中国科学院大学",
-    "哈工大": "哈尔滨工业大学",
-    "北航": "北京航空航天大学",
-    "华科": "华中科技大学",
+    "清华": "清华大学", "北大": "北京大学", "浙大": "浙江大学", "上交大": "上海交通大学",
+    "中科大": "中国科学技术大学", "国科大": "中国科学院大学", "中科院": "中国科学院",
+    "哈工大": "哈尔滨工业大学", "北航": "北京航空航天大学", "华科": "华中科技大学",
+    "北理": "北京理工大学", "华工": "华南理工大学", "大工": "大连理工大学",
     "Tsinghua University": "清华大学",
     "Peking University": "北京大学",
     "Zhejiang University": "浙江大学",
@@ -111,18 +106,66 @@ ORG_ALIAS_MAP = {
     "Beihang University": "北京航空航天大学",
     "Tongji University": "同济大学",
     "University of Chinese Academy of Sciences": "中国科学院大学",
+    "Chinese Academy of Sciences": "中国科学院",
     "Renmin University of China": "中国人民大学",
     "Beijing Normal University": "北京师范大学",
     "Southeast University": "东南大学",
     "Nankai University": "南开大学",
     "Tianjin University": "天津大学",
+    "Jilin University": "吉林大学",
+    "Shandong University": "山东大学",
+    "Sichuan University": "四川大学",
+    "Shenzhen University": "深圳大学",
+    "Xiamen University": "厦门大学",
+    "Central South University": "中南大学",
+    "Dalian University of Technology": "大连理工大学",
+    "South China University of Technology": "华南理工大学",
+    "Beijing Institute of Technology": "北京理工大学",
+    "Northeastern University": "东北大学",
+    "University of Electronic Science and Technology of China": "电子科技大学",
+    "Chongqing University": "重庆大学",
+    "Lanzhou University": "兰州大学",
+    "Northwestern Polytechnical University": "西北工业大学",
+    "Xidian University": "西安电子科技大学",
+    "Beijing University of Posts and Telecommunications": "北京邮电大学",
+    "University of Science and Technology Beijing": "北京科技大学",
+    "Nanjing University of Aeronautics and Astronautics": "南京航空航天大学",
+    "Nanjing University of Science and Technology": "南京理工大学",
+    "The University of Hong Kong": "香港大学",
+    "The Chinese University of Hong Kong": "香港中文大学",
+    "The Hong Kong University of Science and Technology": "香港科技大学",
+    "The Hong Kong Polytechnic University": "香港理工大学",
+    "City University of Hong Kong": "香港城市大学",
 }
 
 
-def clean_str(val) -> str:
+def log(msg: str) -> None:
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def clean_str(val, max_len: int | None = None) -> str:
     if val is None:
         return ""
-    return " ".join(str(val).replace("\r", " ").replace("\n", " ").split()).strip()
+    s = " ".join(str(val).replace("\r", " ").replace("\n", " ").split()).strip()
+    if max_len and len(s) > max_len:
+        return s[:max_len]
+    return s
+
+
+def to_int(val, default: int = 0) -> int:
+    if val is None or val == "":
+        return default
+    try:
+        return int(float(val))
+    except (ValueError, TypeError):
+        return default
+
+
+def fmt_date(val) -> str:
+    if val is None:
+        return ""
+    s = clean_str(val)
+    return s[:10] if len(s) >= 10 else s
 
 
 def normalize_org_key(name_zh: str, name_en: str) -> str:
@@ -164,13 +207,103 @@ def write_csv(filename: str, fieldnames: list[str], rows: list[dict]) -> str:
     return path
 
 
+def connect_with_retry(retries: int = 4, delay: float = 2.0):
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            return pymysql.connect(**MYSQL_CONFIG)
+        except Exception as e:
+            last_err = e
+            log(f"  [WARN] MySQL 连接重试 ({attempt}/{retries}): {e}")
+            time.sleep(delay * attempt)
+    raise last_err
+
+
+def parallel_in_query(
+    items: list[str],
+    batch_size: int,
+    sql_template: str,
+    label: str,
+    workers: int = MAX_WORKERS,
+) -> list[dict]:
+    """使用只读连接池并发执行分批 IN (...) 索引扫描查询（含断线重试）。"""
+    batches = list(chunked(items, batch_size))
+    if not batches:
+        return []
+    groups = [batches[i::workers] for i in range(workers)]
+    groups = [g for g in groups if g]
+
+    def worker_fn(group_batches: list[list[str]]) -> list[dict]:
+        out: list[dict] = []
+        conn = connect_with_retry()
+        try:
+            for batch in group_batches:
+                ph = ", ".join(["%s"] * len(batch))
+                sql = sql_template.format(ph=ph)
+                for attempt in range(1, 4):
+                    try:
+                        with conn.cursor(pymysql.cursors.DictCursor) as cur:
+                            cur.execute(sql, batch)
+                            out.extend(cur.fetchall())
+                        break
+                    except Exception as e:
+                        if attempt == 3:
+                            raise
+                        log(f"  [WARN] [{label}] 批次查询重试 ({attempt}/3): {e}")
+                        try:
+                            conn.close()
+                        except Exception:
+                            pass
+                        time.sleep(2.0 * attempt)
+                        conn = connect_with_retry()
+        finally:
+            try:
+                conn.close()
+            except Exception:
+                pass
+        return out
+
+    t0 = time.time()
+    results: list[dict] = []
+    with ThreadPoolExecutor(max_workers=len(groups)) as ex:
+        futs = [ex.submit(worker_fn, g) for g in groups]
+        for fut in as_completed(futs):
+            results.extend(fut.result())
+    log(f"  [{label}] {len(items)} 键 / {len(batches)} 批 -> 返回 {len(results)} 行（{round(time.time() - t0, 1)}s）")
+    return results
+
+
+def fetch_scholar_rows(scholar_ids: list[str], label: str = "dwd_scholar") -> dict[str, dict]:
+    rows = parallel_in_query(
+        scholar_ids,
+        SMALL_TABLE_BATCH,
+        """
+        SELECT t_id, id, scholar_id, name_en, name_zh, region,
+               scholar_org_name_zh, scholar_org_name_en,
+               scholar_department_name_zh, scholar_department_name_en,
+               orc_id, bio_zh, paper_nums, citation_nums, reference_nums, h_index
+        FROM dwd_scholar FORCE INDEX (idx_scholar_id)
+        WHERE is_deleted = 0 AND scholar_id IN ({ph})
+        """,
+        label,
+    )
+    result: dict[str, dict] = {}
+    for row in rows:
+        sid = clean_str(row["scholar_id"])
+        if not sid:
+            continue
+        h_new = to_int(row["h_index"])
+        if sid not in result or h_new > to_int(result[sid]["h_index"]):
+            result[sid] = row
+    return result
+
+
 def main():
     if not MYSQL_CONFIG["password"]:
-        raise RuntimeError(
-            "未检测到 MySQL 密码。请配置第三阶段/.env 中的 GKX_MYSQL_PASSWORD，或通过环境变量传入。"
-        )
+        raise RuntimeError("未配置 GKX_MYSQL_PASSWORD，请检查 第三阶段/.env")
 
     t_start = time.time()
+    log(f"开始执行方案 B（中规模扩容档）抽数任务，并发度={MAX_WORKERS}...")
     conn = pymysql.connect(**MYSQL_CONFIG)
 
     try:
@@ -178,248 +311,217 @@ def main():
             ph_seeds = ", ".join(["%s"] * len(SEED_ORGS))
 
             # ================================================================
-            # Step 1: 筛选核心种子学者（工作经历 + 教育经历双路覆盖，高完整度）
+            # Step 1: 45 所头部高校/科研院所双路种子学者筛选（目标 3,000 核心种子）
             # ================================================================
-            print("[1/7] 筛选核心种子学者（兼顾工作经历、教育经历与研究方向覆盖）...")
+            log("Step 1/7: 从 45 所头部高校与科研院所抽取工作与教育双路种子学者...")
             cur.execute(
                 f"""
-                SELECT DISTINCT s.scholar_id
-                FROM dwd_scholar_work_experience w
-                INNER JOIN dwd_scholar s ON w.scholar_id = s.scholar_id
-                WHERE w.is_deleted = 0 AND w.status = 1
-                  AND s.is_deleted = 0 AND s.status = 1
-                  AND w.org_name_zh IN ({ph_seeds})
-                  AND s.name_en IS NOT NULL AND s.name_en != ''
-                  AND s.h_index >= 8
-                LIMIT 1000
+                SELECT DISTINCT scholar_id
+                FROM dwd_scholar_work_experience
+                WHERE is_deleted = 0 AND status = 1 AND org_name_zh IN ({ph_seeds})
+                LIMIT 30000
                 """,
                 SEED_ORGS,
             )
-            work_seed_sids = [r["scholar_id"] for r in cur.fetchall()]
+            work_cands = [clean_str(r["scholar_id"]) for r in cur.fetchall() if clean_str(r["scholar_id"])]
+            work_verified = fetch_scholar_rows(work_cands, "校验工作种子")
+            work_sorted = sorted(
+                work_verified.keys(),
+                key=lambda s: (to_int(work_verified[s]["h_index"]), to_int(work_verified[s]["paper_nums"])),
+                reverse=True,
+            )
+            selected_work = work_sorted[:2000]
+            core_seed_map = {sid: work_verified[sid] for sid in selected_work}
 
             cur.execute(
                 f"""
-                SELECT DISTINCT s.scholar_id
-                FROM dwd_scholar_education_background e
-                INNER JOIN dwd_scholar s ON e.scholar_id = s.scholar_id
-                WHERE e.is_deleted = 0 AND e.status = 1
-                  AND s.is_deleted = 0 AND s.status = 1
-                  AND e.org_name_zh IN ({ph_seeds})
-                  AND s.name_en IS NOT NULL AND s.name_en != ''
-                  AND s.h_index >= 12
-                LIMIT 500
+                SELECT DISTINCT scholar_id
+                FROM dwd_scholar_education_background
+                WHERE is_deleted = 0 AND status = 1 AND org_name_zh IN ({ph_seeds})
+                LIMIT 25000
                 """,
                 SEED_ORGS,
             )
-            edu_seed_sids = [r["scholar_id"] for r in cur.fetchall()]
-
-            core_sids = sorted(set(work_seed_sids) | set(edu_seed_sids))
-            print(
-                f"      工作经历种子: {len(work_seed_sids)}，教育经历种子: {len(edu_seed_sids)}，"
-                f"合并核心种子学者: {len(core_sids)}"
-            )
-
-            # ================================================================
-            # Step 2: 1 跳合作者滚雪球闭合扩展（构建稠密合作关系网）
-            # 使用 batch_size=40，避免 MySQL 在 2975万行大表上退化为全表扫描
-            # ================================================================
-            print("[2/7] 按 40 批次查询合作者并执行 1 跳滚雪球闭合扩展...")
-            t2 = time.time()
-            raw_coauthors_step1 = []
-            for batch in chunked(core_sids, 40):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count
-                    FROM dwd_scholar_coauthor
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                      AND co_paper_count >= 2
-                    """,
-                    batch,
-                )
-                raw_coauthors_step1.extend(cur.fetchall())
-
-            core_set = set(core_sids)
-            ext_score = defaultdict(lambda: [0, 0])  # [deg_in_core, total_co_papers]
-            for r in raw_coauthors_step1:
-                co_id = clean_str(r["co_scholar_id"])
-                if co_id and co_id not in core_set:
-                    ext_score[co_id][0] += 1
-                    ext_score[co_id][1] += int(r["co_paper_count"] or 1)
-
-            # 按与核心集合的连接度与合作论文数排序，取候选并在 dwd_scholar 中验证存在性
-            ranked_ext = [
-                cid
-                for cid, _ in sorted(
-                    ext_score.items(), key=lambda kv: (kv[1][0], kv[1][1]), reverse=True
-                )[:8000]
+            edu_cands = [
+                clean_str(r["scholar_id"])
+                for r in cur.fetchall()
+                if clean_str(r["scholar_id"]) and clean_str(r["scholar_id"]) not in core_seed_map
             ]
-
-            verified_ext_sids = []
-            for batch in chunked(ranked_ext, 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT scholar_id
-                    FROM dwd_scholar
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                    """,
-                    batch,
-                )
-                verified_ext_sids.extend(r["scholar_id"] for r in cur.fetchall())
-                if len(verified_ext_sids) >= 1200:
-                    break
-
-            verified_ext_sids = sorted(set(verified_ext_sids))[:1200]
-            all_sids = sorted(core_set | set(verified_ext_sids))
-            all_sid_set = set(all_sids)
-            print(
-                f"      1 跳合作记录: {len(raw_coauthors_step1)}，核验有效外部合作学者: {len(verified_ext_sids)}，"
-                f"闭合学者全集: {len(all_sids)} ({time.time()-t2:.1f}s)"
+            edu_verified = fetch_scholar_rows(edu_cands, "校验教育种子")
+            edu_sorted = sorted(
+                edu_verified.keys(),
+                key=lambda s: (to_int(edu_verified[s]["h_index"]), to_int(edu_verified[s]["paper_nums"])),
+                reverse=True,
             )
+            need_edu = max(0, TARGET_CORE_SEEDS - len(core_seed_map))
+            for sid in edu_sorted[:need_edu]:
+                core_seed_map[sid] = edu_verified[sid]
+            core_seed_ids = list(core_seed_map.keys())
+            log(f"  核心种子学者合计: {len(core_seed_ids)} 人（工作 {len(selected_work)} + 教育补充 {len(core_seed_ids) - len(selected_work)}）")
 
             # ================================================================
-            # Step 3: 抽取 Scholar 实体（dwd_scholar + dwd_scholar_talent_flag）
+            # Step 2: 沿 dwd_scholar_coauthor 向外扩展 1 跳合作者，凑齐 ~5,000 闭合学者
             # ================================================================
-            print("[3/7] 抽取 Scholar 实体属性与院士标识...")
-            scholar_rows_raw = []
-            for batch in chunked(all_sids, 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT
-                        t_id, id, scholar_id, name_en, name_zh, region,
-                        scholar_org_name_zh, scholar_org_name_en,
-                        scholar_department_name_zh, scholar_department_name_en,
-                        orc_id, bio_zh, paper_nums, citation_nums, reference_nums, h_index
-                    FROM dwd_scholar
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                    """,
-                    batch,
-                )
-                scholar_rows_raw.extend(cur.fetchall())
-
-            # 去重（若同一 scholar_id 有多条记录保留 h_index/paper_nums 最大的一条）
-            scholar_by_id = {}
-            for s in scholar_rows_raw:
-                sid = clean_str(s["scholar_id"])
-                if sid not in scholar_by_id or (s["h_index"] or 0) > (scholar_by_id[sid]["h_index"] or 0):
-                    scholar_by_id[sid] = s
-
-            # 院士标识补全
-            academician_map = {}
-            for batch in chunked(list(scholar_by_id.keys()), 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT scholar_id, MAX(academician) AS is_academician
-                    FROM dwd_scholar_talent_flag
-                    WHERE is_deleted = 0 AND scholar_id IN ({bph})
-                    GROUP BY scholar_id
-                    """,
-                    batch,
-                )
-                for r in cur.fetchall():
-                    academician_map[clean_str(r["scholar_id"])] = int(r["is_academician"] or 0)
-
-            all_sids = sorted(scholar_by_id.keys())
-            all_sid_set = set(all_sids)
-            print(
-                f"      Scholar 实体去重后: {len(all_sids)}，"
-                f"其中院士标识命中: {sum(1 for v in academician_map.values() if v == 1)} 位"
+            log("Step 2/7: 沿 dwd_scholar_coauthor 并发扫描合作者，优先吸收多种子桥接合作者...")
+            raw_coauthor_rows = parallel_in_query(
+                core_seed_ids,
+                BIG_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count
+                FROM dwd_scholar_coauthor FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND status = 1 AND scholar_id IN ({ph})
+                """,
+                "核心种子合作边",
             )
+            seed_set = set(core_seed_ids)
+            co_seed_links: dict[str, set[str]] = defaultdict(set)
+            co_paper_sum: dict[str, int] = defaultdict(int)
+            co_high_freq: dict[str, int] = defaultdict(int)
+            for r in raw_coauthor_rows:
+                s1 = clean_str(r["scholar_id"])
+                s2 = clean_str(r["co_scholar_id"])
+                cnt = to_int(r["co_paper_count"], 1)
+                if not s1 or not s2 or s1 == s2 or s2 in seed_set:
+                    continue
+                co_seed_links[s2].add(s1)
+                co_paper_sum[s2] += cnt
+                if cnt >= 2:
+                    co_high_freq[s2] += 1
+
+            # 排序：连接多位种子学者 > 高频合作(>=2篇) > 累计合作篇数
+            need_expand = max(0, TARGET_TOTAL_SCHOLARS - len(core_seed_ids))
+            ranked_expand_cands = sorted(
+                co_seed_links.keys(),
+                key=lambda s: (len(co_seed_links[s]), co_high_freq[s], co_paper_sum[s]),
+                reverse=True,
+            )[: need_expand * 14]
+            log(f"  候选 1 跳合作者 {len(co_seed_links)} 人，取 Top {len(ranked_expand_cands)} 回查 dwd_scholar...")
+            expand_verified = fetch_scholar_rows(ranked_expand_cands, "校验1跳合作者")
+
+            scholar_map = dict(core_seed_map)
+            expanded_ids: list[str] = []
+            for sid in ranked_expand_cands:
+                if sid in expand_verified and sid not in scholar_map:
+                    scholar_map[sid] = expand_verified[sid]
+                    expanded_ids.append(sid)
+                    if len(scholar_map) >= TARGET_TOTAL_SCHOLARS:
+                        break
+
+            # 若仍略低于 TARGET_TOTAL_SCHOLARS，从已校验的剩余工作/教育种子中补足
+            if len(scholar_map) < TARGET_TOTAL_SCHOLARS:
+                for sid in work_sorted + edu_sorted:
+                    if sid not in scholar_map:
+                        scholar_map[sid] = work_verified.get(sid) or edu_verified[sid]
+                        expanded_ids.append(sid)
+                        if len(scholar_map) >= TARGET_TOTAL_SCHOLARS:
+                            break
+
+            all_scholar_ids = list(scholar_map.keys())
+            scholar_set = set(all_scholar_ids)
+            log(f"  最终闭合学者集合: {len(all_scholar_ids)} 人（核心种子 {len(core_seed_ids)} + 扩展 {len(expanded_ids)}）")
+
+            # 补查扩展学者的合作边，闭合 5,000 人内部 COAUTHOR_WITH 网络
+            exp_co_rows = parallel_in_query(
+                expanded_ids,
+                BIG_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count
+                FROM dwd_scholar_coauthor FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND status = 1 AND scholar_id IN ({ph})
+                """,
+                "扩展学者合作边",
+            )
+            raw_coauthor_rows.extend(exp_co_rows)
 
             # ================================================================
-            # Step 4: 抽取 WORKED_AT / STUDIED_AT 及 Organization 实体并补全属性
+            # Step 3: 院士标识补全 (dwd_scholar_talent_flag)
             # ================================================================
-            print("[4/7] 抽取 WORKED_AT、STUDIED_AT 与 Organization 实体并做机构画像补全...")
-            work_rows = []
-            edu_rows = []
-            for batch in chunked(all_sids, 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT
-                        t_id, id AS record_id, scholar_id, seq_no,
-                        start_time, end_time, is_current,
-                        org_name_zh, org_name_en,
-                        department_name_zh, department_name_en,
-                        position_zh, position_en
-                    FROM dwd_scholar_work_experience
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                    """,
-                    batch,
+            log("Step 3/7: 关联 dwd_scholar_talent_flag 补全院士标识...")
+            acad_rows = parallel_in_query(
+                all_scholar_ids,
+                SMALL_TABLE_BATCH,
+                """
+                SELECT scholar_id, MAX(academician) AS is_acad
+                FROM dwd_scholar_talent_flag FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND scholar_id IN ({ph})
+                GROUP BY scholar_id
+                """,
+                "院士标识",
+            )
+            acad_map = {clean_str(r["scholar_id"]): to_int(r["is_acad"]) for r in acad_rows if clean_str(r["scholar_id"])}
+
+            scholar_rows_out: list[dict] = []
+            for sid in all_scholar_ids:
+                r = scholar_map[sid]
+                name_zh = clean_str(r["name_zh"])
+                name_en = clean_str(r["name_en"])
+                scholar_rows_out.append(
+                    {
+                        "scholar_id": sid,
+                        "source_t_id": clean_str(r["t_id"]),
+                        "source_id": clean_str(r["id"]),
+                        "name_en": name_en,
+                        "name_zh": name_zh,
+                        "display_name": name_zh or name_en or sid,
+                        "region": clean_str(r["region"]),
+                        "current_org_zh": clean_str(r["scholar_org_name_zh"]),
+                        "current_org_en": clean_str(r["scholar_org_name_en"]),
+                        "department_zh": clean_str(r["scholar_department_name_zh"]),
+                        "department_en": clean_str(r["scholar_department_name_en"]),
+                        "orc_id": clean_str(r["orc_id"]),
+                        "bio_zh": clean_str(r["bio_zh"], max_len=300),
+                        "paper_nums": to_int(r["paper_nums"]),
+                        "citation_nums": to_int(r["citation_nums"]),
+                        "reference_nums": to_int(r["reference_nums"]),
+                        "h_index": to_int(r["h_index"]),
+                        "is_academician": acad_map.get(sid, 0),
+                        "source_table": "dwd_scholar",
+                    }
                 )
-                work_rows.extend(cur.fetchall())
+            acad_count = sum(1 for x in scholar_rows_out if x["is_academician"] == 1)
+            log(f"  构建 Scholar 节点: {len(scholar_rows_out)} 个（含院士 {acad_count} 位）")
 
-                cur.execute(
-                    f"""
-                    SELECT
-                        t_id, id AS record_id, scholar_id, seq_no,
-                        start_time, end_time, is_current,
-                        org_name_zh, org_name_en,
-                        department_name_zh, department_name_en,
-                        degree_zh, degree_en, major_zh, major_en
-                    FROM dwd_scholar_education_background
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                    """,
-                    batch,
-                )
-                edu_rows.extend(cur.fetchall())
+            # ================================================================
+            # Step 4: 闭合 COAUTHOR_WITH 关系去重
+            # ================================================================
+            log("Step 4/7: 构建闭合 COAUTHOR_WITH 关系...")
+            co_dedup: dict[tuple[str, str], dict] = {}
+            for r in raw_coauthor_rows:
+                s1 = clean_str(r["scholar_id"])
+                s2 = clean_str(r["co_scholar_id"])
+                if s1 not in scholar_set or s2 not in scholar_set or s1 == s2:
+                    continue
+                pair = (s1, s2) if s1 < s2 else (s2, s1)
+                cnt = max(1, to_int(r["co_paper_count"], 1))
+                if pair not in co_dedup or cnt > co_dedup[pair]["co_paper_count"]:
+                    co_dedup[pair] = {
+                        "scholar_id": s1,
+                        "co_scholar_id": s2,
+                        "record_id": clean_str(r["id"]),
+                        "source_t_id": clean_str(r["t_id"]),
+                        "source_table": "dwd_scholar_coauthor",
+                        "co_paper_count": cnt,
+                        "relation_weight": round(1.0 - math.exp(-cnt / 3.0), 4),
+                    }
+            coauthor_rows_out = list(co_dedup.values())
+            log(f"  构建 COAUTHOR_WITH 关系: {len(coauthor_rows_out)} 条")
 
-            # 加载 3 张小型机构维度表用于属性补全
-            cur.execute("""
-                SELECT org_id, name_cn, name_en, province, city, school_nature, est_year
-                FROM dwd_org_heis_info
-                WHERE is_deleted = 0
-            """)
-            heis_by_zh = {}
-            for r in cur.fetchall():
-                k = clean_str(r["name_cn"])
-                if k:
-                    heis_by_zh[k] = r
+            # ================================================================
+            # Step 5: 抽取 WORKED_AT、STUDIED_AT 与 Organization（3 表补全）
+            # ================================================================
+            log("Step 5/7: 抽取工作经历 (WORKED_AT)、教育经历 (STUDIED_AT) 与机构 (Organization)...")
+            org_pool: dict[str, dict] = {}
 
-            cur.execute("""
-                SELECT org_id, name_cn, name_en, province, city, org_type, incorporation_date
-                FROM dwd_research_institute_base_info
-                WHERE is_deleted = 0
-            """)
-            inst_by_zh = {}
-            for r in cur.fetchall():
-                k = clean_str(r["name_cn"])
-                if k:
-                    inst_by_zh[k] = r
-
-            cur.execute("""
-                SELECT org_id, name_std, country, city, founded_year
-                FROM dwd_forg_university_org_info
-                WHERE is_deleted = 0
-            """)
-            forg_by_en = {}
-            for r in cur.fetchall():
-                k = clean_str(r["name_std"]).lower()
-                if k:
-                    forg_by_en[k] = r
-
-            orgs_map = {}
-
-            def register_org(name_zh: str, name_en: str, is_edu: bool = False) -> str:
-                okey = normalize_org_key(name_zh, name_en)
-                if not okey:
+            def register_org(zh: str, en: str, is_edu: bool = False) -> str:
+                key = normalize_org_key(zh, en)
+                if not key:
                     return ""
-                zh = clean_str(name_zh) or (okey if re.search(r"[\u4e00-\u9fff]", okey) else "")
-                en = clean_str(name_en)
-                if okey not in orgs_map:
-                    orgs_map[okey] = {
-                        "org_key": okey,
-                        "name_zh": zh or okey,
+                if key not in org_pool:
+                    org_pool[key] = {
+                        "org_key": key,
+                        "name_zh": zh if zh else key,
                         "name_en": en,
-                        "org_type": infer_org_type(zh or okey, en, is_edu=is_edu),
+                        "org_type": infer_org_type(zh, en, is_edu=is_edu),
                         "country_or_province": "",
                         "city": "",
                         "school_nature": "",
@@ -428,373 +530,384 @@ def main():
                         "enriched_from": "",
                     }
                 else:
-                    if not orgs_map[okey]["name_en"] and en:
-                        orgs_map[okey]["name_en"] = en
-                    if is_edu and orgs_map[okey]["org_type"] == "企业及其他":
-                        orgs_map[okey]["org_type"] = "高校"
-                return okey
+                    if not org_pool[key]["name_en"] and en:
+                        org_pool[key]["name_en"] = en
+                    if zh and org_pool[key]["name_zh"] == org_pool[key]["name_en"]:
+                        org_pool[key]["name_zh"] = zh
+                return key
 
-            cleaned_works = []
-            scholar_org_pairs = set()
-            for w in work_rows:
-                sid = clean_str(w["scholar_id"])
-                okey = register_org(w["org_name_zh"], w["org_name_en"], is_edu=False)
-                if not okey or sid not in all_sid_set:
+            work_rows_raw = parallel_in_query(
+                all_scholar_ids,
+                SMALL_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, seq_no, start_time, end_time, is_current,
+                       org_name_zh, org_name_en, department_name_zh, department_name_en,
+                       position_zh, position_en
+                FROM dwd_scholar_work_experience FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND status = 1 AND scholar_id IN ({ph})
+                """,
+                "工作经历",
+            )
+            worked_rows_out: list[dict] = []
+            scholar_worked_orgs: dict[str, set[str]] = defaultdict(set)
+            for r in work_rows_raw:
+                sid = clean_str(r["scholar_id"])
+                zh = clean_str(r["org_name_zh"])
+                en = clean_str(r["org_name_en"])
+                org_key = register_org(zh, en, is_edu=False)
+                if not sid or not org_key:
                     continue
-                scholar_org_pairs.add((sid, okey))
-                cleaned_works.append({
-                    "record_id": str(w["record_id"]),
-                    "source_t_id": str(w["t_id"]),
-                    "source_table": "dwd_scholar_work_experience",
-                    "scholar_id": sid,
-                    "org_key": okey,
-                    "seq_no": int(w["seq_no"] or 0),
-                    "start_time": clean_str(w["start_time"]),
-                    "end_time": clean_str(w["end_time"]),
-                    "is_current": int(w["is_current"] or 0),
-                    "department_zh": clean_str(w["department_name_zh"]),
-                    "department_en": clean_str(w["department_name_en"]),
-                    "position_zh": clean_str(w["position_zh"]),
-                    "position_en": clean_str(w["position_en"]),
-                })
-
-            # 补齐学者当前机构（源自 dwd_scholar，明确标注 source_table='dwd_scholar' 便于溯源）
-            supplemented_works = 0
-            for sid, s in scholar_by_id.items():
-                cur_zh = clean_str(s["scholar_org_name_zh"])
-                cur_en = clean_str(s["scholar_org_name_en"])
-                okey = register_org(cur_zh, cur_en, is_edu=False)
-                if okey and (sid, okey) not in scholar_org_pairs:
-                    scholar_org_pairs.add((sid, okey))
-                    cleaned_works.append({
-                        "record_id": f"scholar:{sid}",
-                        "source_t_id": str(s["t_id"]),
-                        "source_table": "dwd_scholar",
+                scholar_worked_orgs[sid].add(org_key)
+                worked_rows_out.append(
+                    {
                         "scholar_id": sid,
-                        "org_key": okey,
-                        "seq_no": 99,
-                        "start_time": "",
-                        "end_time": "",
-                        "is_current": 1,
-                        "department_zh": clean_str(s["scholar_department_name_zh"]),
-                        "department_en": clean_str(s["scholar_department_name_en"]),
-                        "position_zh": "现任学者",
-                        "position_en": "Current Affiliation",
-                    })
-                    supplemented_works += 1
+                        "org_key": org_key,
+                        "record_id": clean_str(r["id"]),
+                        "source_t_id": clean_str(r["t_id"]),
+                        "source_table": "dwd_scholar_work_experience",
+                        "seq_no": to_int(r["seq_no"]),
+                        "start_time": clean_str(r["start_time"]),
+                        "end_time": clean_str(r["end_time"]),
+                        "is_current": to_int(r["is_current"]),
+                        "department_zh": clean_str(r["department_name_zh"]),
+                        "department_en": clean_str(r["department_name_en"]),
+                        "position_zh": clean_str(r["position_zh"]),
+                        "position_en": clean_str(r["position_en"]),
+                    }
+                )
 
-            cleaned_edus = []
-            for e in edu_rows:
-                sid = clean_str(e["scholar_id"])
-                okey = register_org(e["org_name_zh"], e["org_name_en"], is_edu=True)
-                if not okey or sid not in all_sid_set:
+            supplemented_worked = 0
+            for s in scholar_rows_out:
+                sid = s["scholar_id"]
+                zh = s["current_org_zh"]
+                en = s["current_org_en"]
+                if not zh and not en:
                     continue
-                cleaned_edus.append({
-                    "record_id": str(e["record_id"]),
-                    "source_t_id": str(e["t_id"]),
-                    "source_table": "dwd_scholar_education_background",
-                    "scholar_id": sid,
-                    "org_key": okey,
-                    "seq_no": int(e["seq_no"] or 0),
-                    "start_time": clean_str(e["start_time"]),
-                    "end_time": clean_str(e["end_time"]),
-                    "is_current": int(e["is_current"] or 0),
-                    "department_zh": clean_str(e["department_name_zh"]),
-                    "department_en": clean_str(e["department_name_en"]),
-                    "degree_zh": clean_str(e["degree_zh"]),
-                    "degree_en": clean_str(e["degree_en"]),
-                    "major_zh": clean_str(e["major_zh"]),
-                    "major_en": clean_str(e["major_en"]),
-                })
+                org_key = register_org(zh, en, is_edu=False)
+                if org_key and org_key not in scholar_worked_orgs[sid]:
+                    scholar_worked_orgs[sid].add(org_key)
+                    supplemented_worked += 1
+                    worked_rows_out.append(
+                        {
+                            "scholar_id": sid,
+                            "org_key": org_key,
+                            "record_id": f"scholar:{sid}",
+                            "source_t_id": s["source_t_id"],
+                            "source_table": "dwd_scholar",
+                            "seq_no": 99,
+                            "start_time": "",
+                            "end_time": "",
+                            "is_current": 1,
+                            "department_zh": s["department_zh"],
+                            "department_en": s["department_en"],
+                            "position_zh": "",
+                            "position_en": "",
+                        }
+                    )
 
-            # 用机构维度表补全 Organization 属性
-            enriched_org_cnt = 0
-            for okey, o in orgs_map.items():
-                if okey in heis_by_zh:
-                    h = heis_by_zh[okey]
+            edu_rows_raw = parallel_in_query(
+                all_scholar_ids,
+                SMALL_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, seq_no, start_time, end_time, is_current,
+                       org_name_zh, org_name_en, department_name_zh, department_name_en,
+                       degree_zh, degree_en, major_zh, major_en
+                FROM dwd_scholar_education_background FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND status = 1 AND scholar_id IN ({ph})
+                """,
+                "教育经历",
+            )
+            studied_rows_out: list[dict] = []
+            for r in edu_rows_raw:
+                sid = clean_str(r["scholar_id"])
+                zh = clean_str(r["org_name_zh"])
+                en = clean_str(r["org_name_en"])
+                org_key = register_org(zh, en, is_edu=True)
+                if not sid or not org_key:
+                    continue
+                studied_rows_out.append(
+                    {
+                        "scholar_id": sid,
+                        "org_key": org_key,
+                        "record_id": clean_str(r["id"]),
+                        "source_t_id": clean_str(r["t_id"]),
+                        "source_table": "dwd_scholar_education_background",
+                        "seq_no": to_int(r["seq_no"]),
+                        "start_time": clean_str(r["start_time"]),
+                        "end_time": clean_str(r["end_time"]),
+                        "is_current": to_int(r["is_current"]),
+                        "department_zh": clean_str(r["department_name_zh"]),
+                        "department_en": clean_str(r["department_name_en"]),
+                        "degree_zh": clean_str(r["degree_zh"]),
+                        "degree_en": clean_str(r["degree_en"]),
+                        "major_zh": clean_str(r["major_zh"]),
+                        "major_en": clean_str(r["major_en"]),
+                    }
+                )
+
+            # 三张机构维度表补全
+            org_keys_list = list(org_pool.keys())
+            enriched_count = 0
+
+            cur.execute(
+                "SELECT org_id, name_cn, name_en, province, city, school_nature, est_year FROM dwd_org_heis_info WHERE is_deleted = 0"
+            )
+            heis_by_cn, heis_by_en = {}, {}
+            for r in cur.fetchall():
+                cn, en = clean_str(r["name_cn"]), clean_str(r["name_en"])
+                if cn:
+                    heis_by_cn[cn] = r
+                if en:
+                    heis_by_en[en.lower()] = r
+            for k in org_keys_list:
+                o = org_pool[k]
+                hit = heis_by_cn.get(o["name_zh"]) or heis_by_cn.get(k) or (heis_by_en.get(o["name_en"].lower()) if o["name_en"] else None)
+                if hit:
                     o["org_type"] = "高校"
-                    o["name_en"] = o["name_en"] or clean_str(h["name_en"])
-                    o["country_or_province"] = clean_str(h["province"])
-                    o["city"] = clean_str(h["city"])
-                    o["school_nature"] = clean_str(h["school_nature"])
-                    o["est_year"] = clean_str(h["est_year"])
-                    o["source_org_id"] = clean_str(h["org_id"])
+                    o["name_en"] = o["name_en"] or clean_str(hit["name_en"])
+                    o["country_or_province"] = clean_str(hit["province"])
+                    o["city"] = clean_str(hit["city"])
+                    o["school_nature"] = clean_str(hit["school_nature"])
+                    o["est_year"] = clean_str(hit["est_year"])[:4]
+                    o["source_org_id"] = clean_str(hit["org_id"])
                     o["enriched_from"] = "dwd_org_heis_info"
-                    enriched_org_cnt += 1
-                elif okey in inst_by_zh:
-                    ins = inst_by_zh[okey]
-                    o["org_type"] = "科研机构"
-                    o["name_en"] = o["name_en"] or clean_str(ins["name_en"])
-                    o["country_or_province"] = clean_str(ins["province"])
-                    o["city"] = clean_str(ins["city"])
-                    o["est_year"] = clean_str(ins["incorporation_date"])[:4]
-                    o["source_org_id"] = clean_str(ins["org_id"])
-                    o["enriched_from"] = "dwd_research_institute_base_info"
-                    enriched_org_cnt += 1
-                elif o["name_en"].lower() in forg_by_en:
-                    fu = forg_by_en[o["name_en"].lower()]
-                    country = clean_str(fu["country"])
-                    o["org_type"] = "高校" if country.lower() in ("china", "cn", "中国") else "海外高校"
-                    o["country_or_province"] = country
-                    o["city"] = clean_str(fu["city"])
-                    o["est_year"] = clean_str(fu["founded_year"])
-                    o["source_org_id"] = clean_str(fu["org_id"])
-                    o["enriched_from"] = "dwd_forg_university_org_info"
-                    enriched_org_cnt += 1
+                    enriched_count += 1
 
-            print(
-                f"      Organization: {len(orgs_map)} (维度表补全 {enriched_org_cnt}), "
-                f"WORKED_AT: {len(cleaned_works)} (含当前机构补齐 {supplemented_works}), "
-                f"STUDIED_AT: {len(cleaned_edus)}"
+            cur.execute(
+                "SELECT org_id, name_cn, name_en, province, city, incorporation_date FROM dwd_research_institute_base_info WHERE is_deleted = 0"
+            )
+            inst_by_cn, inst_by_en = {}, {}
+            for r in cur.fetchall():
+                cn, en = clean_str(r["name_cn"]), clean_str(r["name_en"])
+                if cn:
+                    inst_by_cn[cn] = r
+                if en:
+                    inst_by_en[en.lower()] = r
+            for k in org_keys_list:
+                o = org_pool[k]
+                if o["enriched_from"]:
+                    continue
+                hit = inst_by_cn.get(o["name_zh"]) or inst_by_cn.get(k) or (inst_by_en.get(o["name_en"].lower()) if o["name_en"] else None)
+                if hit:
+                    o["org_type"] = "科研机构"
+                    o["name_en"] = o["name_en"] or clean_str(hit["name_en"])
+                    o["country_or_province"] = clean_str(hit["province"])
+                    o["city"] = clean_str(hit["city"])
+                    o["est_year"] = clean_str(hit["incorporation_date"])[:4]
+                    o["source_org_id"] = clean_str(hit["org_id"])
+                    o["enriched_from"] = "dwd_research_institute_base_info"
+                    enriched_count += 1
+
+            cur.execute(
+                "SELECT org_id, name_std, country, city, founded_year FROM dwd_forg_university_org_info WHERE is_deleted = 0"
+            )
+            forg_by_std = {clean_str(r["name_std"]).lower(): r for r in cur.fetchall() if clean_str(r["name_std"])}
+            for k in org_keys_list:
+                o = org_pool[k]
+                if o["enriched_from"]:
+                    continue
+                hit = forg_by_std.get(k.lower()) or (forg_by_std.get(o["name_en"].lower()) if o["name_en"] else None)
+                if hit:
+                    country = clean_str(hit["country"])
+                    o["org_type"] = "高校" if country.lower() in ("china", "中国") else "海外高校"
+                    o["name_en"] = o["name_en"] or clean_str(hit["name_std"])
+                    o["country_or_province"] = country
+                    o["city"] = clean_str(hit["city"])
+                    o["est_year"] = clean_str(hit["founded_year"])[:4]
+                    o["source_org_id"] = clean_str(hit["org_id"])
+                    o["enriched_from"] = "dwd_forg_university_org_info"
+                    enriched_count += 1
+
+            org_rows_out = list(org_pool.values())
+            log(
+                f"  Organization: {len(org_rows_out)} 个（维度表补全 {enriched_count} 所）| "
+                f"WORKED_AT: {len(worked_rows_out)}（含补齐 {supplemented_worked}）| STUDIED_AT: {len(studied_rows_out)}"
             )
 
             # ================================================================
-            # Step 5: 抽取闭合 COAUTHOR_WITH 关系（含扩展学者之间的完整闭合合作边）
+            # Step 6: 抽取 PUBLISHED 与 Paper（全量优先保留图内合著论文）
             # ================================================================
-            print("[5/7] 抽取闭合 COAUTHOR_WITH 合作关系...")
-            t5 = time.time()
-            # 对扩展学者也拉一次合作边，确保闭合子图内合作关系完整
-            raw_coauthors_all = list(raw_coauthors_step1)
-            for batch in chunked(verified_ext_sids, 40):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count
-                    FROM dwd_scholar_coauthor
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                      AND co_paper_count >= 1
-                    """,
-                    batch,
-                )
-                raw_coauthors_all.extend(cur.fetchall())
-
-            # 也补充 core_sids 的 co_paper_count == 1 但在闭合集合内的边？已有 >=2 很干净，再按无向对去重保留最强边与真实主键
-            coauthor_best = {}
-            for r in raw_coauthors_all:
-                s1 = clean_str(r["scholar_id"])
-                s2 = clean_str(r["co_scholar_id"])
-                if not s1 or not s2 or s1 == s2:
-                    continue
-                if s1 not in all_sid_set or s2 not in all_sid_set:
-                    continue
-                cnt = int(r["co_paper_count"] or 1)
-                pair_key = (s1, s2) if s1 < s2 else (s2, s1)
-                prev = coauthor_best.get(pair_key)
-                if prev is None or cnt > prev["co_paper_count"]:
-                    weight = round(1.0 - math.exp(-cnt / 3.0), 4)
-                    coauthor_best[pair_key] = {
-                        "record_id": str(r["id"]),
-                        "source_t_id": str(r["t_id"]),
-                        "source_table": "dwd_scholar_coauthor",
-                        "scholar_id": s1,
-                        "co_scholar_id": s2,
-                        "co_paper_count": cnt,
-                        "relation_weight": weight,
-                    }
-
-            cleaned_coauthors = list(coauthor_best.values())
-            print(f"      闭合 COAUTHOR_WITH 关系: {len(cleaned_coauthors)} ({time.time()-t5:.1f}s)")
-
-            # ================================================================
-            # Step 6: 抽取 RESEARCHES_IN 关系与 ResearchField 实体
-            # ================================================================
-            print("[6/7] 抽取 RESEARCHES_IN 关系与 ResearchField 实体...")
-            dir_rows = []
-            for batch in chunked(all_sids, 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT t_id, id AS record_id, scholar_id, fields
-                    FROM dwd_scholar_research_direction
-                    WHERE is_deleted = 0 AND scholar_id IN ({bph})
-                      AND fields IS NOT NULL AND fields != ''
-                    """,
-                    batch,
-                )
-                dir_rows.extend(cur.fetchall())
-
-            fields_map = {}
-            cleaned_researches = []
-            seen_sf = set()
-            for r in dir_rows:
+            log("Step 6/7: 抽取论文关系 (PUBLISHED) 与论文实体 (Paper)...")
+            pr_raw = parallel_in_query(
+                all_scholar_ids,
+                BIG_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, paper_id, year, citations, publish_time, publication_id
+                FROM dwd_scholar_paper_relation FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND status = 1 AND scholar_id IN ({ph})
+                """,
+                "论文关系",
+            )
+            paper_to_rels: dict[str, list[dict]] = defaultdict(list)
+            scholar_top_rels: dict[str, list[dict]] = defaultdict(list)
+            for r in pr_raw:
                 sid = clean_str(r["scholar_id"])
-                if sid not in all_sid_set:
+                pid = clean_str(r["paper_id"])
+                if not sid or not pid:
                     continue
-                raw_fields = clean_str(r["fields"]).replace("；", ";")
-                parts = [clean_str(p) for p in raw_fields.split(";")]
-                for idx, fname in enumerate(parts, start=1):
-                    if not fname or len(fname) > 80:
+                rec = {
+                    "scholar_id": sid,
+                    "paper_id": pid,
+                    "record_id": clean_str(r["id"]),
+                    "source_t_id": clean_str(r["t_id"]),
+                    "source_table": "dwd_scholar_paper_relation",
+                    "year": to_int(r["year"]),
+                    "citations": to_int(r["citations"]),
+                    "publish_time": fmt_date(r["publish_time"]),
+                    "publication_id": clean_str(r["publication_id"]),
+                }
+                paper_to_rels[pid].append(rec)
+                scholar_top_rels[sid].append(rec)
+
+            shared_pids = []
+            for pid, rels in paper_to_rels.items():
+                uniq_scholars = {x["scholar_id"] for x in rels}
+                if len(uniq_scholars) >= 2:
+                    shared_pids.append((pid, len(uniq_scholars), max(x["citations"] for x in rels)))
+            shared_pids.sort(key=lambda x: (x[1], x[2]), reverse=True)
+            log(f"  发现图内学者共同发表候选论文: {len(shared_pids)} 篇，总候选论文 {len(paper_to_rels)} 篇")
+
+            candidate_pids_ordered = [x[0] for x in shared_pids]
+            candidate_pid_set = set(candidate_pids_ordered)
+
+            single_cands: list[tuple[str, int, int]] = []
+            for sid, rels in scholar_top_rels.items():
+                rels.sort(key=lambda x: (x["citations"], x["year"]), reverse=True)
+                for rec in rels:
+                    pid = rec["paper_id"]
+                    if pid not in candidate_pid_set:
+                        candidate_pid_set.add(pid)
+                        single_cands.append((pid, rec["citations"], rec["year"]))
+            single_cands.sort(key=lambda x: (x[1], x[2]), reverse=True)
+            # 考虑 dwd_scholar_papers 约 10% 抽样命中率，回查最多 45,000 篇候选以命中 ~3,500-4,500 篇
+            lookup_pids = (candidate_pids_ordered + [x[0] for x in single_cands])[:45000]
+            paper_raw_rows = parallel_in_query(
+                lookup_pids,
+                SMALL_TABLE_BATCH,
+                """
+                SELECT t_id, id, zh_name, en_name, authors, doi,
+                       publication_en_name, cover_date_start, paper_url, zh_abstract
+                FROM dwd_scholar_papers FORCE INDEX (idx_id)
+                WHERE is_deleted = 0 AND id IN ({ph})
+                """,
+                "论文主表内连接",
+            )
+            verified_papers: dict[str, dict] = {}
+            for r in paper_raw_rows:
+                pid = clean_str(r["id"])
+                if pid and pid not in verified_papers:
+                    verified_papers[pid] = r
+
+            final_pids: list[str] = []
+            shared_verified_count = 0
+            for pid in lookup_pids:
+                if pid in verified_papers:
+                    final_pids.append(pid)
+                    if len({x["scholar_id"] for x in paper_to_rels[pid]}) >= 2:
+                        shared_verified_count += 1
+                    if len(final_pids) >= TARGET_MAX_PAPERS:
+                        break
+
+            paper_rows_out: list[dict] = []
+            published_dedup: dict[tuple[str, str], dict] = {}
+            for pid in final_pids:
+                r = verified_papers[pid]
+                zh_name = clean_str(r["zh_name"])
+                en_name = clean_str(r["en_name"])
+                paper_rows_out.append(
+                    {
+                        "paper_id": pid,
+                        "source_t_id": clean_str(r["t_id"]),
+                        "zh_name": zh_name,
+                        "en_name": en_name,
+                        "title": zh_name or en_name or f"Paper#{pid}",
+                        "authors": clean_str(r["authors"], max_len=300),
+                        "doi": clean_str(r["doi"]),
+                        "publication_en_name": clean_str(r["publication_en_name"]),
+                        "cover_date_start": fmt_date(r["cover_date_start"]),
+                        "paper_url": clean_str(r["paper_url"]),
+                        "abstract_zh": clean_str(r["zh_abstract"], max_len=300),
+                        "source_table": "dwd_scholar_papers",
+                    }
+                )
+                for rel in paper_to_rels[pid]:
+                    key = (rel["scholar_id"], pid)
+                    if key not in published_dedup or rel["citations"] > published_dedup[key]["citations"]:
+                        published_dedup[key] = rel
+
+            published_rows_out = list(published_dedup.values())
+            log(
+                f"  构建 Paper 节点: {len(paper_rows_out)} 篇（含图内合著论文 {shared_verified_count} 篇）| "
+                f"PUBLISHED 关系: {len(published_rows_out)} 条"
+            )
+
+            # ================================================================
+            # Step 7: 抽取 RESEARCHES_IN 与 ResearchField
+            # ================================================================
+            log("Step 7/7: 抽取研究方向 (ResearchField & RESEARCHES_IN)...")
+            rf_raw = parallel_in_query(
+                all_scholar_ids,
+                SMALL_TABLE_BATCH,
+                """
+                SELECT t_id, id, scholar_id, fields
+                FROM dwd_scholar_research_direction FORCE INDEX (idx_scholar_id)
+                WHERE is_deleted = 0 AND scholar_id IN ({ph})
+                """,
+                "研究方向",
+            )
+            field_pool: dict[str, dict] = {}
+            research_dedup: dict[tuple[str, str], dict] = {}
+            for r in rf_raw:
+                sid = clean_str(r["scholar_id"])
+                raw_fields = clean_str(r["fields"])
+                if not sid or not raw_fields:
+                    continue
+                parts = [clean_str(p) for p in re.split(r"[;；]", raw_fields)]
+                valid_idx = 0
+                for part in parts:
+                    if not part or len(part) > 80:
                         continue
-                    fkey = fname.lower()
-                    if fkey not in fields_map:
-                        fields_map[fkey] = {
+                    valid_idx += 1
+                    if valid_idx > MAX_FIELDS_PER_SCHOLAR:
+                        break
+                    fkey = part.lower()
+                    if fkey not in field_pool:
+                        field_pool[fkey] = {
                             "field_key": fkey,
-                            "field_name": fname,
+                            "field_name": part,
                             "source_table": "dwd_scholar_research_direction",
                         }
-                    if (sid, fkey) not in seen_sf:
-                        seen_sf.add((sid, fkey))
-                        cleaned_researches.append({
-                            "record_id": str(r["record_id"] if r["record_id"] is not None else r["t_id"]),
-                            "source_t_id": str(r["t_id"]),
-                            "source_table": "dwd_scholar_research_direction",
+                    edge_key = (sid, fkey)
+                    if edge_key not in research_dedup:
+                        research_dedup[edge_key] = {
                             "scholar_id": sid,
                             "field_key": fkey,
-                            "field_index": idx,
-                        })
-
-            print(
-                f"      ResearchField 实体: {len(fields_map)}, "
-                f"RESEARCHES_IN 关系: {len(cleaned_researches)}"
-            )
-
-            # ================================================================
-            # Step 7: 抽取 PUBLISHED 关系与 Paper 实体（优先保留高引与多学者合著论文）
-            # ================================================================
-            print("[7/7] 抽取 PUBLISHED 关系与 Paper 实体（内连接 dwd_scholar_papers）...")
-            t7 = time.time()
-            # 先按 batch=40 拉取学者的论文关系（每位学者最多保留高引前 15 篇候选以控规模）
-            paper_rel_by_scholar = defaultdict(list)
-            paper_to_scholars = defaultdict(set)
-            for batch in chunked(all_sids, 40):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT t_id, id AS record_id, scholar_id, paper_id, year, citations, publish_time, publication_id
-                    FROM dwd_scholar_paper_relation
-                    WHERE is_deleted = 0 AND status = 1
-                      AND scholar_id IN ({bph})
-                    """,
-                    batch,
-                )
-                for r in cur.fetchall():
-                    sid = clean_str(r["scholar_id"])
-                    pid = int(r["paper_id"])
-                    paper_rel_by_scholar[sid].append(r)
-                    paper_to_scholars[pid].add(sid)
-
-            # 优先保留“多学者合著论文” + 每位学者按被引数排序 Top 12 篇，保证合著网络与成果丰富度
-            shared_pids = {pid for pid, ss in paper_to_scholars.items() if len(ss) >= 2}
-            candidate_rels = []
-            for sid, rels in paper_rel_by_scholar.items():
-                rels_sorted = sorted(
-                    rels,
-                    key=lambda x: (1 if int(x["paper_id"]) in shared_pids else 0, int(x["citations"] or 0), int(x["year"] or 0)),
-                    reverse=True,
-                )
-                candidate_rels.extend(rels_sorted[:12])
-
-            candidate_pids = sorted({int(r["paper_id"]) for r in candidate_rels})
-            print(
-                f"      候选论文关系: {len(candidate_rels)}，候选论文 ID: {len(candidate_pids)} "
-                f"(其中多学者合著候选 {len(shared_pids)})，开始回查 dwd_scholar_papers..."
-            )
-
-            papers_by_id = {}
-            for batch in chunked(candidate_pids, 200):
-                bph = ", ".join(["%s"] * len(batch))
-                cur.execute(
-                    f"""
-                    SELECT
-                        t_id, id AS paper_id, zh_name, en_name, authors,
-                        doi, publication_en_name, cover_date_start, paper_url, zh_abstract
-                    FROM dwd_scholar_papers
-                    WHERE is_deleted = 0 AND id IN ({bph})
-                    """,
-                    batch,
-                )
-                for p in cur.fetchall():
-                    pid = int(p["paper_id"])
-                    if pid not in papers_by_id:
-                        zh_t = clean_str(p["zh_name"])
-                        en_t = clean_str(p["en_name"])
-                        papers_by_id[pid] = {
-                            "paper_id": str(pid),
-                            "source_t_id": str(p["t_id"]),
-                            "zh_name": zh_t,
-                            "en_name": en_t,
-                            "title": zh_t or en_t or f"Paper#{pid}",
-                            "authors": clean_str(p["authors"])[:300],
-                            "doi": clean_str(p["doi"]),
-                            "publication_en_name": clean_str(p["publication_en_name"]),
-                            "cover_date_start": str(p["cover_date_start"])[:10] if p["cover_date_start"] else "",
-                            "paper_url": clean_str(p["paper_url"]),
-                            "abstract_zh": clean_str(p["zh_abstract"])[:300],
-                            "source_table": "dwd_scholar_papers",
+                            "record_id": clean_str(r["id"]),
+                            "source_t_id": clean_str(r["t_id"]),
+                            "source_table": "dwd_scholar_research_direction",
+                            "field_index": valid_idx,
                         }
 
-            cleaned_published = []
-            seen_sp = set()
-            used_pids = set()
-            for r in candidate_rels:
-                sid = clean_str(r["scholar_id"])
-                pid = int(r["paper_id"])
-                if pid not in papers_by_id or sid not in all_sid_set:
-                    continue
-                if (sid, pid) in seen_sp:
-                    continue
-                seen_sp.add((sid, pid))
-                used_pids.add(pid)
-                cleaned_published.append({
-                    "record_id": str(r["record_id"]),
-                    "source_t_id": str(r["t_id"]),
-                    "source_table": "dwd_scholar_paper_relation",
-                    "scholar_id": sid,
-                    "paper_id": str(pid),
-                    "year": int(r["year"] or 0),
-                    "citations": int(r["citations"] or 0),
-                    "publish_time": str(r["publish_time"])[:10] if r["publish_time"] else "",
-                    "publication_id": str(r["publication_id"] or ""),
-                })
+            field_rows_out = list(field_pool.values())
+            research_rows_out = list(research_dedup.values())
+            log(f"  构建 ResearchField 节点: {len(field_rows_out)} 个 | RESEARCHES_IN 关系: {len(research_rows_out)} 条")
 
-            cleaned_papers = [papers_by_id[pid] for pid in sorted(used_pids)]
-            print(
-                f"      Paper 实体: {len(cleaned_papers)}, "
-                f"PUBLISHED 关系: {len(cleaned_published)} ({time.time()-t7:.1f}s)"
-            )
     finally:
         conn.close()
 
-    # ================================================================
-    # 整理 Scholar 输出行并写出全部 9 个 CSV 文件
-    # ================================================================
-    cleaned_scholars = []
-    for sid in all_sids:
-        s = scholar_by_id[sid]
-        n_zh = clean_str(s["name_zh"])
-        n_en = clean_str(s["name_en"])
-        cleaned_scholars.append({
-            "scholar_id": sid,
-            "source_t_id": str(s["t_id"]),
-            "source_id": str(s["id"]),
-            "name_en": n_en,
-            "name_zh": n_zh,
-            "display_name": n_zh or n_en or sid,
-            "region": clean_str(s["region"]),
-            "current_org_zh": clean_str(s["scholar_org_name_zh"]),
-            "current_org_en": clean_str(s["scholar_org_name_en"]),
-            "department_zh": clean_str(s["scholar_department_name_zh"]),
-            "department_en": clean_str(s["scholar_department_name_en"]),
-            "orc_id": clean_str(s["orc_id"]),
-            "bio_zh": clean_str(s["bio_zh"])[:300],
-            "paper_nums": int(s["paper_nums"] or 0),
-            "citation_nums": int(s["citation_nums"] or 0),
-            "reference_nums": int(s["reference_nums"] or 0),
-            "h_index": int(s["h_index"] or 0),
-            "is_academician": academician_map.get(sid, 0),
-            "source_table": "dwd_scholar",
-        })
-
+    # ====================================================================
+    # 导出 9 个标准 CSV 文件 + extract_summary.json
+    # ====================================================================
+    log("写出 9 个标准 UTF-8 CSV 文件至 第三阶段/import/ ...")
     write_csv(
         "scholars.csv",
         [
             "scholar_id", "source_t_id", "source_id", "name_en", "name_zh", "display_name",
             "region", "current_org_zh", "current_org_en", "department_zh", "department_en",
-            "orc_id", "bio_zh", "paper_nums", "citation_nums", "reference_nums",
-            "h_index", "is_academician", "source_table",
+            "orc_id", "bio_zh", "paper_nums", "citation_nums", "reference_nums", "h_index",
+            "is_academician", "source_table",
         ],
-        cleaned_scholars,
+        scholar_rows_out,
     )
     write_csv(
         "organizations.csv",
@@ -802,102 +915,98 @@ def main():
             "org_key", "name_zh", "name_en", "org_type", "country_or_province",
             "city", "school_nature", "est_year", "source_org_id", "enriched_from",
         ],
-        list(orgs_map.values()),
+        org_rows_out,
     )
     write_csv(
         "papers.csv",
         [
             "paper_id", "source_t_id", "zh_name", "en_name", "title", "authors",
-            "doi", "publication_en_name", "cover_date_start", "paper_url",
-            "abstract_zh", "source_table",
+            "doi", "publication_en_name", "cover_date_start", "paper_url", "abstract_zh", "source_table",
         ],
-        cleaned_papers,
+        paper_rows_out,
     )
     write_csv(
         "research_fields.csv",
         ["field_key", "field_name", "source_table"],
-        list(fields_map.values()),
+        field_rows_out,
     )
     write_csv(
         "coauthor_with.csv",
-        [
-            "record_id", "source_t_id", "source_table",
-            "scholar_id", "co_scholar_id", "co_paper_count", "relation_weight",
-        ],
-        cleaned_coauthors,
+        ["scholar_id", "co_scholar_id", "record_id", "source_t_id", "source_table", "co_paper_count", "relation_weight"],
+        coauthor_rows_out,
     )
     write_csv(
         "worked_at.csv",
         [
-            "record_id", "source_t_id", "source_table", "scholar_id", "org_key",
+            "scholar_id", "org_key", "record_id", "source_t_id", "source_table",
             "seq_no", "start_time", "end_time", "is_current",
             "department_zh", "department_en", "position_zh", "position_en",
         ],
-        cleaned_works,
+        worked_rows_out,
     )
     write_csv(
         "studied_at.csv",
         [
-            "record_id", "source_t_id", "source_table", "scholar_id", "org_key",
+            "scholar_id", "org_key", "record_id", "source_t_id", "source_table",
             "seq_no", "start_time", "end_time", "is_current",
-            "department_zh", "department_en", "degree_zh", "degree_en",
-            "major_zh", "major_en",
+            "department_zh", "department_en", "degree_zh", "degree_en", "major_zh", "major_en",
         ],
-        cleaned_edus,
+        studied_rows_out,
     )
     write_csv(
         "published.csv",
-        [
-            "record_id", "source_t_id", "source_table", "scholar_id", "paper_id",
-            "year", "citations", "publish_time", "publication_id",
-        ],
-        cleaned_published,
+        ["scholar_id", "paper_id", "record_id", "source_t_id", "source_table", "year", "citations", "publish_time", "publication_id"],
+        published_rows_out,
     )
     write_csv(
         "researches_in.csv",
-        [
-            "record_id", "source_t_id", "source_table",
-            "scholar_id", "field_key", "field_index",
-        ],
-        cleaned_researches,
+        ["scholar_id", "field_key", "record_id", "source_t_id", "source_table", "field_index"],
+        research_rows_out,
     )
 
+    elapsed = round(time.time() - t_start, 2)
     summary = {
+        "plan": "方案 B（中规模扩容档）",
         "extracted_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "elapsed_seconds": round(time.time() - t_start, 2),
+        "elapsed_seconds": elapsed,
         "mysql_database": MYSQL_CONFIG["database"],
+        "seed_orgs_count": len(SEED_ORGS),
         "nodes": {
-            "Scholar": len(cleaned_scholars),
-            "Organization": len(orgs_map),
-            "Paper": len(cleaned_papers),
-            "ResearchField": len(fields_map),
-            "total": len(cleaned_scholars) + len(orgs_map) + len(cleaned_papers) + len(fields_map),
+            "Scholar": len(scholar_rows_out),
+            "Organization": len(org_rows_out),
+            "Paper": len(paper_rows_out),
+            "ResearchField": len(field_rows_out),
+            "total": len(scholar_rows_out) + len(org_rows_out) + len(paper_rows_out) + len(field_rows_out),
         },
         "relationships": {
-            "COAUTHOR_WITH": len(cleaned_coauthors),
-            "WORKED_AT": len(cleaned_works),
-            "STUDIED_AT": len(cleaned_edus),
-            "PUBLISHED": len(cleaned_published),
-            "RESEARCHES_IN": len(cleaned_researches),
+            "COAUTHOR_WITH": len(coauthor_rows_out),
+            "WORKED_AT": len(worked_rows_out),
+            "STUDIED_AT": len(studied_rows_out),
+            "PUBLISHED": len(published_rows_out),
+            "RESEARCHES_IN": len(research_rows_out),
             "total": (
-                len(cleaned_coauthors)
-                + len(cleaned_works)
-                + len(cleaned_edus)
-                + len(cleaned_published)
-                + len(cleaned_researches)
+                len(coauthor_rows_out)
+                + len(worked_rows_out)
+                + len(studied_rows_out)
+                + len(published_rows_out)
+                + len(research_rows_out)
             ),
         },
         "highlights": {
-            "academicians": sum(1 for s in cleaned_scholars if s["is_academician"] == 1),
-            "enriched_orgs": enriched_org_cnt,
-            "supplemented_current_worked_at": supplemented_works,
+            "core_seed_scholars": len(core_seed_ids),
+            "expanded_coauthor_scholars": len(expanded_ids),
+            "academicians": acad_count,
+            "enriched_orgs": enriched_count,
+            "supplemented_current_worked_at": supplemented_worked,
+            "co_published_papers_in_graph": shared_verified_count,
         },
     }
-    with open(os.path.join(IMPORT_DIR, "extract_summary.json"), "w", encoding="utf-8") as f:
+    summary_path = os.path.join(IMPORT_DIR, "extract_summary.json")
+    with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=2)
 
-    print("\n================ 第三阶段业务图谱抽取完成 ================")
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    log(f"全部抽数完成！总耗时 {elapsed}s")
+    print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
 
 
 if __name__ == "__main__":

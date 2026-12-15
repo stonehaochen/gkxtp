@@ -1,454 +1,1962 @@
 {
-  "verified_at": "2026-12-14 02:20:37",
-  "neo4j_uri": "bolt://211.81.248.211:47687",
-  "mysql_host": "183.240.141.251:3318/gkx",
-  "graph_counts": {
-    "nodes": {
-      "Scholar": 1612,
-      "ResearchField": 1360,
-      "Paper": 896,
-      "Organization": 604
-    },
-    "relationships": {
-      "WORKED_AT": 1936,
-      "RESEARCHES_IN": 1433,
-      "PUBLISHED": 900,
-      "STUDIED_AT": 662,
-      "COAUTHOR_WITH": 355
-    }
+  "verified_at": "2026-12-15 20:36:33",
+  "neo4j_uri": "bolt://localhost:49687",
+  "mysql_source": "183.240.141.251:3318/gkx",
+  "graph_overview": {
+    "nodes": [
+      {
+        "label": "Scholar",
+        "count": 5000
+      },
+      {
+        "label": "ResearchField",
+        "count": 3419
+      },
+      {
+        "label": "Paper",
+        "count": 3117
+      },
+      {
+        "label": "Organization",
+        "count": 1516
+      }
+    ],
+    "total_nodes": 13052,
+    "relationships": [
+      {
+        "type": "WORKED_AT",
+        "count": 5891,
+        "source_tables": [
+          "dwd_scholar_work_experience",
+          "dwd_scholar"
+        ]
+      },
+      {
+        "type": "RESEARCHES_IN",
+        "count": 3751,
+        "source_tables": [
+          "dwd_scholar_research_direction"
+        ]
+      },
+      {
+        "type": "PUBLISHED",
+        "count": 3124,
+        "source_tables": [
+          "dwd_scholar_paper_relation"
+        ]
+      },
+      {
+        "type": "STUDIED_AT",
+        "count": 2337,
+        "source_tables": [
+          "dwd_scholar_education_background"
+        ]
+      },
+      {
+        "type": "COAUTHOR_WITH",
+        "count": 1478,
+        "source_tables": [
+          "dwd_scholar_coauthor"
+        ]
+      }
+    ],
+    "total_relationships": 16581,
+    "worked_at_breakdown": [
+      {
+        "source_table": "dwd_scholar",
+        "count": 3444
+      },
+      {
+        "source_table": "dwd_scholar_work_experience",
+        "count": 2447
+      }
+    ]
   },
-  "demo_center_scholar": {
-    "scholar_id": "0s46o832",
-    "display_name": "张远航",
-    "name_zh": "张远航",
-    "name_en": "Yuanhang Zhang",
-    "current_org_zh": "北京大学",
-    "h_index": 91,
-    "co_cnt": 2,
-    "work_cnt": 1,
-    "edu_cnt": 1,
-    "paper_cnt": 2,
-    "field_cnt": 10
+  "demo_queries": {
+    "top_scholars": [
+      {
+        "scholar_id": "348e5669",
+        "display_name": "陈军",
+        "current_org_zh": "南开大学",
+        "h_index": 286,
+        "paper_nums": 2099,
+        "citation_nums": 328858,
+        "is_academician": 0,
+        "source_t_id": "73280"
+      },
+      {
+        "scholar_id": "Go9205287",
+        "display_name": "Peter R Hobson",
+        "current_org_zh": "伦敦玛丽女王大学",
+        "h_index": 232,
+        "paper_nums": 147,
+        "citation_nums": 245535,
+        "is_academician": 0,
+        "source_t_id": "8578220"
+      },
+      {
+        "scholar_id": "t22h749w",
+        "display_name": "黄维",
+        "current_org_zh": "中山大学",
+        "h_index": 200,
+        "paper_nums": 2513,
+        "citation_nums": 204177,
+        "is_academician": 0,
+        "source_t_id": "2560000"
+      },
+      {
+        "scholar_id": "g16X217u",
+        "display_name": "Chuan He",
+        "current_org_zh": "芝加哥大学",
+        "h_index": 186,
+        "paper_nums": 305,
+        "citation_nums": 164761,
+        "is_academician": 0,
+        "source_t_id": "3087070"
+      },
+      {
+        "scholar_id": "522710h9",
+        "display_name": "Javier Jiménez Peña",
+        "current_org_zh": "马克斯·普朗克物理研究所",
+        "h_index": 180,
+        "paper_nums": 42,
+        "citation_nums": 115161,
+        "is_academician": 0,
+        "source_t_id": "8577880"
+      },
+      {
+        "scholar_id": "6L4826280",
+        "display_name": "Galen Stucky",
+        "current_org_zh": "加州大学圣巴巴拉分校",
+        "h_index": 171,
+        "paper_nums": 616,
+        "citation_nums": 150334,
+        "is_academician": 0,
+        "source_t_id": "8823230"
+      },
+      {
+        "scholar_id": "XYz3419E",
+        "display_name": "Paul K Chu",
+        "current_org_zh": "香港城市大学",
+        "h_index": 166,
+        "paper_nums": 1817,
+        "citation_nums": 150296,
+        "is_academician": 0,
+        "source_t_id": "4066290"
+      },
+      {
+        "scholar_id": "8e4826571",
+        "display_name": "沈伯松",
+        "current_org_zh": "香港大学",
+        "h_index": 160,
+        "paper_nums": 685,
+        "citation_nums": 173380,
+        "is_academician": 0,
+        "source_t_id": "7491570"
+      },
+      {
+        "scholar_id": "8Oi8X1G5",
+        "display_name": "李伟",
+        "current_org_zh": "中国科学院动物研究所",
+        "h_index": 157,
+        "paper_nums": 571,
+        "citation_nums": 105009,
+        "is_academician": 0,
+        "source_t_id": "118020"
+      },
+      {
+        "scholar_id": "t4992855",
+        "display_name": "Jiujun Zhang",
+        "current_org_zh": "福州大学",
+        "h_index": 155,
+        "paper_nums": 318,
+        "citation_nums": 121803,
+        "is_academician": 0,
+        "source_t_id": "3336140"
+      }
+    ],
+    "top_organizations": [
+      {
+        "name_zh": "清华大学",
+        "name_en": "Tsinghua University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 320
+      },
+      {
+        "name_zh": "北京大学",
+        "name_en": "Peking University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 218
+      },
+      {
+        "name_zh": "浙江大学",
+        "name_en": "Zhejiang University",
+        "org_type": "高校",
+        "region": "China",
+        "enriched_from": "dwd_forg_university_org_info",
+        "scholar_count": 200
+      },
+      {
+        "name_zh": "哈尔滨工业大学",
+        "name_en": "Harbin Institute of Technology",
+        "org_type": "高校",
+        "region": "黑龙江省",
+        "enriched_from": "dwd_org_heis_info",
+        "scholar_count": 170
+      },
+      {
+        "name_zh": "上海交通大学",
+        "name_en": "Shanghai Jiao Tong University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 162
+      },
+      {
+        "name_zh": "吉林大学",
+        "name_en": "Jilin University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 152
+      },
+      {
+        "name_zh": "武汉大学",
+        "name_en": "Wuhan University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 152
+      },
+      {
+        "name_zh": "西安交通大学",
+        "name_en": "Xi'an Jiaotong University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 148
+      },
+      {
+        "name_zh": "四川大学",
+        "name_en": "Sichuan University",
+        "org_type": "高校",
+        "region": "",
+        "enriched_from": "",
+        "scholar_count": 147
+      },
+      {
+        "name_zh": "复旦大学",
+        "name_en": "Fudan University",
+        "org_type": "高校",
+        "region": "上海市",
+        "enriched_from": "dwd_org_heis_info",
+        "scholar_count": 144
+      }
+    ],
+    "top_papers": [
+      {
+        "scholar": "Peiying Li",
+        "paper_id": "25831203",
+        "title": "小胶质细胞/巨噬细胞极化动力学揭示局灶性脑缺血后损伤扩展的新机制",
+        "venue": "Stroke 43 (11), 3063-3070, 2012",
+        "doi": "10.1161/strokeaha.112.659656",
+        "year": 2012,
+        "citations": 1563,
+        "source_t_id": "14337750"
+      },
+      {
+        "scholar": "封东来",
+        "paper_id": "10121026",
+        "title": "高温超导体中普遍存在强电子声子耦合的证据",
+        "venue": "Nature",
+        "doi": "10.1038/35087518",
+        "year": 2001,
+        "citations": 1113,
+        "source_t_id": "23495940"
+      },
+      {
+        "scholar": "余刚",
+        "paper_id": "15261935",
+        "title": "生物质快速热解制备生物炭的改性及其在去除水溶液中四环素的应用",
+        "venue": "Bioresource technology 121, 235-240, 2012",
+        "doi": "10.1016/j.biortech.2012.06.085",
+        "year": 2012,
+        "citations": 680,
+        "source_t_id": "191620"
+      },
+      {
+        "scholar": "黄佳琦",
+        "paper_id": "29146406",
+        "title": "用于无枝晶锂金属负极的人工软硬保护层",
+        "venue": "Advanced Functional Materials 28 (8), 1705838, 2018",
+        "doi": "10.1002/adfm.201705838",
+        "year": 2018,
+        "citations": 677,
+        "source_t_id": "15902500"
+      },
+      {
+        "scholar": "陈军",
+        "paper_id": "15303474",
+        "title": "用于从人体运动中收集生物机械能的集成多层摩擦纳米发电机",
+        "venue": "ACS nano 7 (4), 3713-3719, 2013",
+        "doi": "10.1021/nn4007708",
+        "year": 2013,
+        "citations": 653,
+        "source_t_id": "110700"
+      },
+      {
+        "scholar": "任斌",
+        "paper_id": "21605733",
+        "title": "当信号并非来自待检测的原始分子时：表面增强拉曼光谱（SERS）测量过程中对氨基硫酚在银表面的化学转化",
+        "venue": "Journal of the American Chemical Society 132 (27), 9244-9246, 2010",
+        "doi": "10.1021/ja101107z",
+        "year": 2010,
+        "citations": 593,
+        "source_t_id": "22386390"
+      },
+      {
+        "scholar": "Lothar Ratschbacher",
+        "paper_id": "30640581",
+        "title": "印度-亚洲碰撞期间及之后西藏南部和西部的分布式变形",
+        "venue": "Journal of Geophysical Research: Solid Earth 99 (B10), 19917-19945, 1994",
+        "doi": "10.1029/94jb00932",
+        "year": 1994,
+        "citations": 591,
+        "source_t_id": "1957060"
+      },
+      {
+        "scholar": "支志明",
+        "paper_id": "34867856",
+        "title": "化学资讯摘要：金属卟啉催化剂对饱和碳氢键的选择性官能团化",
+        "venue": "Chemical Society reviews",
+        "doi": "10.1002/chin.201135256",
+        "year": 2011,
+        "citations": 570,
+        "source_t_id": "25389460"
+      },
+      {
+        "scholar": "Jieshuang Wang",
+        "paper_id": "139353687",
+        "title": "来自12个银河系γ射线源的高达1.4拍电子伏特的超高能光子",
+        "venue": "Nature 594 (7861), 33-36, 2021",
+        "doi": "10.1038/s41586-021-03498-z",
+        "year": 2021,
+        "citations": 552,
+        "source_t_id": "21623840"
+      },
+      {
+        "scholar": "Jón Atli Benediktsson",
+        "paper_id": "26615115",
+        "title": "遥感中的多源和多时相数据融合：技术现状综合综述",
+        "venue": "IEEE Geoscience and Remote Sensing Magazine 7 (1), 6-39, 2019",
+        "doi": "10.1109/mgrs.2018.2890023",
+        "year": 2019,
+        "citations": 482,
+        "source_t_id": "733000"
+      }
+    ],
+    "top_fields": [
+      {
+        "field_name": "AI for Life Science",
+        "scholar_count": 16
+      },
+      {
+        "field_name": "Electrocatalysis",
+        "scholar_count": 9
+      },
+      {
+        "field_name": "Computer Vision",
+        "scholar_count": 8
+      },
+      {
+        "field_name": "Photocatalysis",
+        "scholar_count": 8
+      },
+      {
+        "field_name": "Heterogeneous Catalysis",
+        "scholar_count": 7
+      },
+      {
+        "field_name": "Supercapacitors",
+        "scholar_count": 6
+      },
+      {
+        "field_name": "Wastewater Treatment",
+        "scholar_count": 6
+      },
+      {
+        "field_name": "Photocatalytic Materials",
+        "scholar_count": 6
+      },
+      {
+        "field_name": "Object Detection",
+        "scholar_count": 6
+      },
+      {
+        "field_name": "Medical Image Analysis",
+        "scholar_count": 5
+      }
+    ],
+    "spotlight_candidates": [
+      {
+        "scholar_id": "4384i7ov",
+        "display_name": "王栋",
+        "current_org_zh": "大连理工大学",
+        "h_index": 70,
+        "is_academician": 0,
+        "types_hit": 5,
+        "ind_co": 1,
+        "ind_pb": 1,
+        "ind_wk": 63,
+        "ind_ed": 52,
+        "ind_cross": 52,
+        "ind_rf": 0
+      },
+      {
+        "scholar_id": "r3103060",
+        "display_name": "翁维正",
+        "current_org_zh": "厦门大学",
+        "h_index": 34,
+        "is_academician": 0,
+        "types_hit": 5,
+        "ind_co": 2,
+        "ind_pb": 0,
+        "ind_wk": 46,
+        "ind_ed": 30,
+        "ind_cross": 30,
+        "ind_rf": 10
+      },
+      {
+        "scholar_id": "00365wg9",
+        "display_name": "冯婕",
+        "current_org_zh": "西安电子科技大学",
+        "h_index": 32,
+        "is_academician": 0,
+        "types_hit": 5,
+        "ind_co": 1,
+        "ind_pb": 0,
+        "ind_wk": 37,
+        "ind_ed": 24,
+        "ind_cross": 24,
+        "ind_rf": 10
+      },
+      {
+        "scholar_id": "82915y7i",
+        "display_name": "万德成",
+        "current_org_zh": "同济大学",
+        "h_index": 30,
+        "is_academician": 0,
+        "types_hit": 5,
+        "ind_co": 1,
+        "ind_pb": 0,
+        "ind_wk": 106,
+        "ind_ed": 50,
+        "ind_cross": 41,
+        "ind_rf": 1
+      },
+      {
+        "scholar_id": "8ng52262",
+        "display_name": "牛挺",
+        "current_org_zh": "四川大学",
+        "h_index": 27,
+        "is_academician": 0,
+        "types_hit": 5,
+        "ind_co": 1,
+        "ind_pb": 0,
+        "ind_wk": 101,
+        "ind_ed": 74,
+        "ind_cross": 74,
+        "ind_rf": 1
+      }
+    ],
+    "spotlight_hero": {
+      "scholar_id": "4384i7ov",
+      "display_name": "王栋",
+      "current_org_zh": "大连理工大学",
+      "h_index": 70,
+      "is_academician": 0,
+      "types_hit": 5,
+      "ind_co": 1,
+      "ind_pb": 1,
+      "ind_wk": 63,
+      "ind_ed": 52,
+      "ind_cross": 52,
+      "ind_rf": 0
+    },
+    "spotlight_indirect": {
+      "total_indirect_scholars": 104,
+      "type_distribution": {
+        "间接合作者": 1,
+        "同机构同事": 63,
+        "同论文合著": 1,
+        "同校校友": 52,
+        "职教交叉关联": 52
+      },
+      "top_15": [
+        {
+          "scholar_id": "8965485l",
+          "display_name": "康飞",
+          "current_org_zh": "大连理工大学",
+          "h_index": 45,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "0032107t",
+          "display_name": "包永明",
+          "current_org_zh": "大连理工大学",
+          "h_index": 37,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "257u2320",
+          "display_name": "刘顺华",
+          "current_org_zh": "大连理工大学",
+          "h_index": 28,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "8j7v097q",
+          "display_name": "任志磊",
+          "current_org_zh": "大连理工大学",
+          "h_index": 25,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "04249n64",
+          "display_name": "Rao Fu",
+          "current_org_zh": "大连理工大学",
+          "h_index": 24,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "1u220254",
+          "display_name": "海然",
+          "current_org_zh": "大连理工大学",
+          "h_index": 21,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "94e66192",
+          "display_name": "李丽双",
+          "current_org_zh": "大连理工大学",
+          "h_index": 18,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "A12529515",
+          "display_name": "李伟东",
+          "current_org_zh": "大连理工大学",
+          "h_index": 17,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "q38466217",
+          "display_name": "Chao Wang",
+          "current_org_zh": "大连理工大学",
+          "h_index": 10,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "93c16192",
+          "display_name": "Jujiao Zhao",
+          "current_org_zh": "大连理工大学",
+          "h_index": 9,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "7381p691",
+          "display_name": "赵哲焕",
+          "current_org_zh": "大连理工大学",
+          "h_index": 8,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "05b10337",
+          "display_name": "张环月",
+          "current_org_zh": "大连理工大学",
+          "h_index": 5,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "3m13q331",
+          "display_name": "杨凤林",
+          "current_org_zh": "大连理工大学",
+          "h_index": 74,
+          "strength_score": 79.3,
+          "path_count": 2,
+          "indirect_types": [
+            "同机构同事",
+            "同论文合著"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同论文合著",
+              "via_type": "Paper",
+              "via_name": "上流式非织造生物膜反应器中影响厌氧产酸预处理的多种因素",
+              "weight": 0.85,
+              "detail": "共同发表《上流式非织造生物膜反应器中影响厌氧产酸预处理的多种因素》"
+            },
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.65,
+              "detail": "共同任职于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "394t79fy",
+          "display_name": "吴棱",
+          "current_org_zh": "福州大学",
+          "h_index": 76,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "33510n7r",
+          "display_name": "杨绍贵",
+          "current_org_zh": "南京师范大学",
+          "h_index": 56,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.55,
+              "detail": "共同求学于【大连理工大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "大连理工大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【大连理工大学】"
+            }
+          ]
+        }
+      ]
+    },
+    "spotlight_hero_2": {
+      "scholar_id": "r3103060",
+      "display_name": "翁维正",
+      "current_org_zh": "厦门大学",
+      "h_index": 34,
+      "is_academician": 0,
+      "types_hit": 5,
+      "ind_co": 2,
+      "ind_pb": 0,
+      "ind_wk": 46,
+      "ind_ed": 30,
+      "ind_cross": 30,
+      "ind_rf": 10
+    },
+    "spotlight_indirect_2": {
+      "total_indirect_scholars": 79,
+      "type_distribution": {
+        "间接合作者": 2,
+        "同机构同事": 46,
+        "同校校友": 30,
+        "职教交叉关联": 30,
+        "同方向同行": 10
+      },
+      "top_15": [
+        {
+          "scholar_id": "m21v05Ve",
+          "display_name": "任斌",
+          "current_org_zh": "厦门大学",
+          "h_index": 103,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "Tj9968x1",
+          "display_name": "陈军",
+          "current_org_zh": "厦门大学",
+          "h_index": 31,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "81u6v985",
+          "display_name": "何国梅",
+          "current_org_zh": "厦门大学",
+          "h_index": 18,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "4451183u",
+          "display_name": "徐秀琴",
+          "current_org_zh": "厦门大学",
+          "h_index": 18,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "8i618532",
+          "display_name": "李琦",
+          "current_org_zh": "厦门大学",
+          "h_index": 14,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "660682m9",
+          "display_name": "郑文教",
+          "current_org_zh": "厦门大学",
+          "h_index": 14,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "4E7956456",
+          "display_name": "Fan Hu",
+          "current_org_zh": "厦门大学",
+          "h_index": 11,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "C9933231",
+          "display_name": "Dr. Theophile Murwanashyaka, PhD",
+          "current_org_zh": "厦门大学",
+          "h_index": 8,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "o4825920",
+          "display_name": "宋春晓",
+          "current_org_zh": "厦门大学",
+          "h_index": 6,
+          "strength_score": 83.2,
+          "path_count": 3,
+          "indirect_types": [
+            "同机构同事",
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同机构同事",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.65,
+              "detail": "共同任职于【厦门大学】"
+            },
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "x4198373",
+          "display_name": "蔡林涛",
+          "current_org_zh": "中国科学院大学",
+          "h_index": 66,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "0v006499",
+          "display_name": "Peng Chen",
+          "current_org_zh": "东北大学",
+          "h_index": 24,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "77U45J47",
+          "display_name": "赵保兵",
+          "current_org_zh": "山东大学",
+          "h_index": 22,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "20143m45",
+          "display_name": "刘光兴",
+          "current_org_zh": "中国海洋大学",
+          "h_index": 22,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "1258911Y",
+          "display_name": "Jianbo Pan",
+          "current_org_zh": "重庆医科大学",
+          "h_index": 21,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        },
+        {
+          "scholar_id": "711669466",
+          "display_name": "陈剑勇",
+          "current_org_zh": "深圳大学",
+          "h_index": 20,
+          "strength_score": 66.8,
+          "path_count": 2,
+          "indirect_types": [
+            "同校校友",
+            "职教交叉关联"
+          ],
+          "paths": [
+            {
+              "indirect_type": "同校校友",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.55,
+              "detail": "共同求学于【厦门大学】"
+            },
+            {
+              "indirect_type": "职教交叉关联",
+              "via_type": "Organization",
+              "via_name": "厦门大学",
+              "weight": 0.5,
+              "detail": "职教交叉于【厦门大学】"
+            }
+          ]
+        }
+      ]
+    },
+    "indirect_coauthors_top10": [
+      {
+        "s1_id": "90y35844",
+        "scholar1": "乔晓光",
+        "org1": "哈尔滨工业大学",
+        "bridge_scholar": "郑明毅",
+        "papers_1": 79,
+        "papers_2": 5,
+        "s2_id": "eA5617826",
+        "scholar2": "蒋百灵",
+        "org2": "西安理工大学"
+      },
+      {
+        "s1_id": "384w1759",
+        "scholar1": "刘震宇",
+        "org1": "中国科学院大学",
+        "bridge_scholar": "谭建荣",
+        "papers_1": 25,
+        "papers_2": 45,
+        "s2_id": "h475u702",
+        "scholar2": "冯毅雄",
+        "org2": "浙江大学"
+      },
+      {
+        "s1_id": "15v74785",
+        "scholar1": "张彩霞",
+        "org1": "北京工业大学",
+        "bridge_scholar": "刘志峰",
+        "papers_1": 10,
+        "papers_2": 57,
+        "s2_id": "520419r9",
+        "scholar2": "程强",
+        "org2": "北京工业大学"
+      },
+      {
+        "s1_id": "1108626f",
+        "scholar1": "青勇权",
+        "org1": "东北大学",
+        "bridge_scholar": "刘常升",
+        "papers_1": 42,
+        "papers_2": 8,
+        "s2_id": "7771b5d5",
+        "scholar2": "韩恩厚",
+        "org2": "北京科技大学"
+      },
+      {
+        "s1_id": "368vi7ai",
+        "scholar1": "陈耀强",
+        "org1": "四川大学",
+        "bridge_scholar": "胡常伟",
+        "papers_1": 4,
+        "papers_2": 43,
+        "s2_id": "7444139r",
+        "scholar2": "李建梅",
+        "org2": "四川大学"
+      },
+      {
+        "s1_id": "05H01266",
+        "scholar1": "焦梦改",
+        "org1": "郑州大学",
+        "bridge_scholar": "王颖",
+        "papers_1": 5,
+        "papers_2": 39,
+        "s2_id": "731pm6p6",
+        "scholar2": "曹学强",
+        "org2": "武汉理工大学"
+      },
+      {
+        "s1_id": "1108626f",
+        "scholar1": "青勇权",
+        "org1": "东北大学",
+        "bridge_scholar": "刘常升",
+        "papers_1": 42,
+        "papers_2": 1,
+        "s2_id": "5k65528i",
+        "scholar2": "张毅",
+        "org2": "南开大学"
+      },
+      {
+        "s1_id": "1108626f",
+        "scholar1": "青勇权",
+        "org1": "东北大学",
+        "bridge_scholar": "刘常升",
+        "papers_1": 42,
+        "papers_2": 1,
+        "s2_id": "M06366900",
+        "scholar2": "汪正",
+        "org2": "中国科学院上海硅酸盐研究所"
+      },
+      {
+        "s1_id": "4fsu8233",
+        "scholar1": "叶振强",
+        "org1": "深圳大学",
+        "bridge_scholar": "王颖",
+        "papers_1": 1,
+        "papers_2": 39,
+        "s2_id": "731pm6p6",
+        "scholar2": "曹学强",
+        "org2": "武汉理工大学"
+      },
+      {
+        "s1_id": "5668p1pc",
+        "scholar1": "刘捷丰",
+        "org1": "广西大学",
+        "bridge_scholar": "郑含博",
+        "papers_1": 28,
+        "papers_2": 2,
+        "s2_id": "9yk7g114",
+        "scholar2": "孙才新",
+        "org2": "重庆大学"
+      }
+    ],
+    "co_published_top10": [
+      {
+        "scholar1": "Jón Atli Benediktsson",
+        "scholar2": "Mingmin Chi",
+        "paper_id": "26615115",
+        "title": "遥感中的多源和多时相数据融合：技术现状综合综述",
+        "year": 2019,
+        "citations": 482
+      },
+      {
+        "scholar1": "周强",
+        "scholar2": "Qian Hongwu",
+        "paper_id": "9638338",
+        "title": "尼曼-皮克病C1型（NPC1）介导的胆固醇转运与埃博拉病毒感染的结构解析",
+        "year": 2016,
+        "citations": 209
+      },
+      {
+        "scholar1": "Shahid Zaman",
+        "scholar2": "黄磊",
+        "paper_id": "39469511",
+        "title": "用于氧还原电催化的一维铂基纳米结构的合理设计与合成",
+        "year": 2022,
+        "citations": 111
+      },
+      {
+        "scholar1": "Xuyun GUO",
+        "scholar2": "Ye Zhu",
+        "paper_id": "19751895",
+        "title": "基于二茂铁的超支化聚合物：一种形状控制的合成策略及其作为电活性材料和前驱体衍生磁性陶瓷的应用",
+        "year": 2020,
+        "citations": 15
+      },
+      {
+        "scholar1": "罗毅",
+        "scholar2": "林岳",
+        "paper_id": "39030196",
+        "title": "用于曲面上多维制造的光刻胶模板光刻技术的应用",
+        "year": 2018,
+        "citations": 8
+      },
+      {
+        "scholar1": "杨凤林",
+        "scholar2": "王栋",
+        "paper_id": "12965710",
+        "title": "上流式非织造生物膜反应器中影响厌氧产酸预处理的多种因素",
+        "year": 2013,
+        "citations": 4
+      },
+      {
+        "scholar1": "熊联友",
+        "scholar2": "侯予",
+        "paper_id": "35685158",
+        "title": "一种新型氦气轴承涡轮膨胀机",
+        "year": 2002,
+        "citations": 3
+      }
+    ]
   },
-  "indirect_relation_samples": [
-    {
-      "target_id": "zn5008907",
-      "target_name": "张金超",
-      "target_org": "河北大学",
-      "target_h": 50,
-      "rel_tag": "同机构同事",
-      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 张金超",
-      "score": 0.65
-    },
-    {
-      "target_id": "UR5414492",
-      "target_name": "陈大春",
-      "target_org": "北京回龙观医院",
-      "target_h": 35,
-      "rel_tag": "同机构同事",
-      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 陈大春",
-      "score": 0.65
-    },
-    {
-      "target_id": "3216791a",
-      "target_name": "李法新",
-      "target_org": "北京大学",
-      "target_h": 31,
-      "rel_tag": "同机构同事",
-      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- 李法新",
-      "score": 0.65
-    },
-    {
-      "target_id": "Y11693125",
-      "target_name": "Sibai Li",
-      "target_org": "北京大学",
-      "target_h": 12,
-      "rel_tag": "同机构同事",
-      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- Sibai Li",
-      "score": 0.65
-    },
-    {
-      "target_id": "v8844309",
-      "target_name": "xiaoting zhang",
-      "target_org": "北京大学",
-      "target_h": 8,
-      "rel_tag": "同机构同事",
-      "path_desc": "张远航 -[:WORKED_AT]-> 北京大学 <-[:WORKED_AT]- xiaoting zhang",
-      "score": 0.65
-    },
-    {
-      "target_id": "813o815W",
-      "target_name": "刘天博",
-      "target_org": "山东大学前沿交叉科学青岛研究院",
-      "target_h": 125,
-      "rel_tag": "同校校友",
-      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 刘天博",
-      "score": 0.55
-    },
-    {
-      "target_id": "392a1o67",
-      "target_name": "姚亚刚",
-      "target_org": "中国科学院大学",
-      "target_h": 63,
-      "rel_tag": "同校校友",
-      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 姚亚刚",
-      "score": 0.55
-    },
-    {
-      "target_id": "811A44J5",
-      "target_name": "熊旭深",
-      "target_org": "浙江大学",
-      "target_h": 19,
-      "rel_tag": "同校校友",
-      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 熊旭深",
-      "score": 0.55
-    },
-    {
-      "target_id": "471O1774",
-      "target_name": "Zhibin Zhang",
-      "target_org": "北京大学",
-      "target_h": 19,
-      "rel_tag": "同校校友",
-      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- Zhibin Zhang",
-      "score": 0.55
-    },
-    {
-      "target_id": "33Gv4841",
-      "target_name": "张小威",
-      "target_org": "中国科学院大学",
-      "target_h": 18,
-      "rel_tag": "同校校友",
-      "path_desc": "张远航 -[:STUDIED_AT]-> 北京大学 <-[:STUDIED_AT]- 张小威",
-      "score": 0.55
-    }
-  ],
-  "relation_verifications": [
+  "mysql_verification": [
     {
       "rel_type": "COAUTHOR_WITH",
       "source_table": "dwd_scholar_coauthor",
-      "passed": true,
+      "source_t_id": "138668560",
       "neo4j": {
-        "scholar_id": "31q2b465",
+        "s1_id": "31q2b465",
         "s1_name": "孙军",
-        "co_scholar_id": "2b59r165",
+        "s2_id": "2b59r165",
         "s2_name": "刘刚",
-        "source_t_id": "138668560",
         "record_id": "92333524",
+        "source_t_id": "138668560",
+        "source_table": "dwd_scholar_coauthor",
         "co_paper_count": 185
       },
       "mysql": {
-        "t_id": 138668560,
-        "id": 92333524,
+        "t_id": "138668560",
+        "id": "92333524",
         "scholar_id": "31q2b465",
         "co_scholar_id": "2b59r165",
-        "co_paper_count": 185
+        "co_paper_count": "185"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "co_scholar_id": true,
-        "co_paper_count": true
-      },
-      "mysql_verification_sql": "SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count FROM dwd_scholar_coauthor WHERE t_id = 138668560;"
+      "matched": true
     },
     {
       "rel_type": "COAUTHOR_WITH",
       "source_table": "dwd_scholar_coauthor",
-      "passed": true,
+      "source_t_id": "157292220",
       "neo4j": {
-        "scholar_id": "73w6l136",
+        "s1_id": "73w6l136",
         "s1_name": "刘雨溪",
-        "co_scholar_id": "65616a49",
+        "s2_id": "65616a49",
         "s2_name": "邓积光",
-        "source_t_id": "157292220",
         "record_id": "92820881",
+        "source_t_id": "157292220",
+        "source_table": "dwd_scholar_coauthor",
         "co_paper_count": 182
       },
       "mysql": {
-        "t_id": 157292220,
-        "id": 92820881,
+        "t_id": "157292220",
+        "id": "92820881",
         "scholar_id": "73w6l136",
         "co_scholar_id": "65616a49",
-        "co_paper_count": 182
+        "co_paper_count": "182"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "co_scholar_id": true,
-        "co_paper_count": true
-      },
-      "mysql_verification_sql": "SELECT t_id, id, scholar_id, co_scholar_id, co_paper_count FROM dwd_scholar_coauthor WHERE t_id = 157292220;"
+      "matched": true
     },
     {
       "rel_type": "WORKED_AT",
       "source_table": "dwd_scholar_work_experience",
-      "passed": true,
+      "source_t_id": "14127730",
       "neo4j": {
         "scholar_id": "348e5669",
         "scholar_name": "陈军",
-        "org_zh": "南开大学",
-        "source_t_id": "14127730",
+        "org_key": "南开大学",
+        "org_name": "南开大学",
         "record_id": "1383",
+        "source_t_id": "14127730",
+        "source_table": "dwd_scholar_work_experience",
         "position_zh": "院长",
         "start_time": "2016.01",
-        "end_time": "2019.07",
-        "is_current": 0
+        "end_time": "2019.07"
       },
       "mysql": {
-        "t_id": 14127730,
-        "id": 1383,
+        "t_id": "14127730",
+        "id": "1383",
         "scholar_id": "348e5669",
-        "name_en": "Jun Chen",
-        "name_zh": "陈军",
         "org_name_zh": "南开大学",
         "position_zh": "院长",
         "start_time": "2016.01",
-        "end_time": "2019.07",
-        "is_current": 0
+        "end_time": "2019.07"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "org_name_zh": true,
-        "position_zh": true,
-        "start_time": true,
-        "is_current": true
-      },
-      "mysql_verification_sql": "SELECT w.t_id, w.id, w.scholar_id, s.name_en, s.name_zh, w.org_name_zh, w.position_zh, w.start_time, w.end_time, w.is_current FROM dwd_scholar_work_experience w JOIN dwd_scholar s ON w.scholar_id = s.scholar_id WHERE w.t_id = 14127730;"
+      "matched": true
     },
     {
       "rel_type": "WORKED_AT",
       "source_table": "dwd_scholar_work_experience",
-      "passed": true,
+      "source_t_id": "16082890",
       "neo4j": {
         "scholar_id": "t22h749w",
         "scholar_name": "黄维",
-        "org_zh": "教育部柔性电子前沿科学中心",
-        "source_t_id": "16082890",
+        "org_key": "教育部柔性电子前沿科学中心",
+        "org_name": "教育部柔性电子前沿科学中心",
         "record_id": "3398148",
+        "source_t_id": "16082890",
+        "source_table": "dwd_scholar_work_experience",
         "position_zh": "首席科学家",
         "start_time": "2020.04",
-        "end_time": "",
-        "is_current": 1
+        "end_time": ""
       },
       "mysql": {
-        "t_id": 16082890,
-        "id": 3398148,
+        "t_id": "16082890",
+        "id": "3398148",
         "scholar_id": "t22h749w",
-        "name_en": "Wei Huang",
-        "name_zh": "黄维",
         "org_name_zh": "教育部柔性电子前沿科学中心",
         "position_zh": "首席科学家",
         "start_time": "2020.04",
-        "end_time": "",
-        "is_current": 1
+        "end_time": ""
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "org_name_zh": true,
-        "position_zh": true,
-        "start_time": true,
-        "is_current": true
-      },
-      "mysql_verification_sql": "SELECT w.t_id, w.id, w.scholar_id, s.name_en, s.name_zh, w.org_name_zh, w.position_zh, w.start_time, w.end_time, w.is_current FROM dwd_scholar_work_experience w JOIN dwd_scholar s ON w.scholar_id = s.scholar_id WHERE w.t_id = 16082890;"
+      "matched": true
     },
     {
       "rel_type": "STUDIED_AT",
       "source_table": "dwd_scholar_education_background",
-      "passed": true,
+      "source_t_id": "4351320",
       "neo4j": {
         "scholar_id": "8Oi8X1G5",
         "scholar_name": "李伟",
-        "org_zh": "中国科学技术大学",
-        "source_t_id": "4351320",
+        "org_key": "中国科学技术大学",
+        "org_name": "中国科学技术大学",
         "record_id": "2326",
+        "source_t_id": "4351320",
+        "source_table": "dwd_scholar_education_background",
         "degree_zh": "凝聚态物理学士",
         "major_zh": "",
-        "start_time": "2003",
-        "end_time": "2007"
+        "start_time": "2003"
       },
       "mysql": {
-        "t_id": 4351320,
-        "id": 2326,
+        "t_id": "4351320",
+        "id": "2326",
         "scholar_id": "8Oi8X1G5",
-        "name_en": "Wei Li",
-        "name_zh": "李伟",
         "org_name_zh": "中国科学技术大学",
         "degree_zh": "凝聚态物理学士",
         "major_zh": "",
-        "start_time": "2003",
-        "end_time": "2007"
+        "start_time": "2003"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "org_name_zh": true,
-        "degree_zh": true,
-        "start_time": true
-      },
-      "mysql_verification_sql": "SELECT e.t_id, e.id, e.scholar_id, s.name_en, s.name_zh, e.org_name_zh, e.degree_zh, e.major_zh, e.start_time, e.end_time FROM dwd_scholar_education_background e JOIN dwd_scholar s ON e.scholar_id = s.scholar_id WHERE e.t_id = 4351320;"
+      "matched": true
     },
     {
       "rel_type": "STUDIED_AT",
       "source_table": "dwd_scholar_education_background",
-      "passed": true,
+      "source_t_id": "5797740",
       "neo4j": {
-        "scholar_id": "t4992855",
-        "scholar_name": "Jiujun Zhang",
-        "org_zh": "北京大学",
-        "source_t_id": "5797020",
-        "record_id": "2564864",
-        "degree_zh": "学士",
-        "major_zh": "物理化学",
-        "start_time": "1978",
-        "end_time": "1982"
+        "scholar_id": "813o815W",
+        "scholar_name": "刘天博",
+        "org_key": "北京大学",
+        "org_name": "北京大学",
+        "record_id": "2565584",
+        "source_t_id": "5797740",
+        "source_table": "dwd_scholar_education_background",
+        "degree_zh": "理学博士",
+        "major_zh": "理论物理",
+        "start_time": "2010.09"
       },
       "mysql": {
-        "t_id": 5797020,
-        "id": 2564864,
-        "scholar_id": "t4992855",
-        "name_en": "Jiujun Zhang",
-        "name_zh": "",
+        "t_id": "5797740",
+        "id": "2565584",
+        "scholar_id": "813o815W",
         "org_name_zh": "北京大学",
-        "degree_zh": "学士",
-        "major_zh": "物理化学",
-        "start_time": "1978",
-        "end_time": "1982"
+        "degree_zh": "理学博士",
+        "major_zh": "理论物理",
+        "start_time": "2010.09"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "org_name_zh": true,
-        "degree_zh": true,
-        "start_time": true
-      },
-      "mysql_verification_sql": "SELECT e.t_id, e.id, e.scholar_id, s.name_en, s.name_zh, e.org_name_zh, e.degree_zh, e.major_zh, e.start_time, e.end_time FROM dwd_scholar_education_background e JOIN dwd_scholar s ON e.scholar_id = s.scholar_id WHERE e.t_id = 5797020;"
+      "matched": true
     },
     {
       "rel_type": "PUBLISHED",
       "source_table": "dwd_scholar_paper_relation",
-      "passed": true,
-      "neo4j": {
-        "scholar_id": "s4484924",
-        "scholar_name": "Peiying Li",
-        "paper_id": "25831203",
-        "paper_title": "小胶质细胞/巨噬细胞极化动力学揭示局灶性脑缺血后损伤扩展的新机制",
-        "doi": "10.1161/strokeaha.112.659656",
-        "source_t_id": "14337750",
-        "record_id": "37549062",
-        "year": 2012,
-        "citations": 1563
-      },
-      "mysql": {
-        "t_id": 14337750,
-        "id": 37549062,
-        "scholar_id": "s4484924",
-        "paper_id": 25831203,
-        "year": 2012,
-        "citations": 1563,
-        "zh_name": "小胶质细胞/巨噬细胞极化动力学揭示局灶性脑缺血后损伤扩展的新机制",
-        "en_name": "Microglia/macrophage polarization dynamics reveal novel mechanism of injury expansion after focal cerebral ischemia",
-        "doi": "10.1161/strokeaha.112.659656"
-      },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "paper_id": true,
-        "year": true,
-        "citations": true,
-        "doi": true
-      },
-      "mysql_verification_sql": "SELECT pr.t_id, pr.id, pr.scholar_id, pr.paper_id, pr.year, pr.citations, p.zh_name, p.en_name, p.doi FROM dwd_scholar_paper_relation pr JOIN dwd_scholar_papers p ON pr.paper_id = p.id WHERE pr.t_id = 14337750 AND p.is_deleted = 0;"
-    },
-    {
-      "rel_type": "PUBLISHED",
-      "source_table": "dwd_scholar_paper_relation",
-      "passed": true,
+      "source_t_id": "23495940",
       "neo4j": {
         "scholar_id": "sw77z280",
         "scholar_name": "封东来",
         "paper_id": "10121026",
         "paper_title": "高温超导体中普遍存在强电子声子耦合的证据",
-        "doi": "10.1038/35087518",
-        "source_t_id": "23495940",
         "record_id": "59400705",
+        "source_t_id": "23495940",
+        "source_table": "dwd_scholar_paper_relation",
         "year": 2001,
         "citations": 1113
       },
       "mysql": {
-        "t_id": 23495940,
-        "id": 59400705,
+        "t_id": "23495940",
+        "id": "59400705",
         "scholar_id": "sw77z280",
-        "paper_id": 10121026,
-        "year": 2001,
-        "citations": 1113,
-        "zh_name": "高温超导体中普遍存在强电子声子耦合的证据",
-        "en_name": "Evidence for Ubiquitous Strong Electron–phonon Coupling in High-Temperature Superconductors",
-        "doi": "10.1038/35087518"
+        "paper_id": "10121026",
+        "year": "2001",
+        "citations": "1113"
       },
-      "field_checks": {
-        "record_id": true,
-        "scholar_id": true,
-        "paper_id": true,
-        "year": true,
-        "citations": true,
-        "doi": true
+      "matched": true
+    },
+    {
+      "rel_type": "PUBLISHED",
+      "source_table": "dwd_scholar_paper_relation",
+      "source_t_id": "191620",
+      "neo4j": {
+        "scholar_id": "535g9545",
+        "scholar_name": "余刚",
+        "paper_id": "15261935",
+        "paper_title": "生物质快速热解制备生物炭的改性及其在去除水溶液中四环素的应用",
+        "record_id": "1115965",
+        "source_t_id": "191620",
+        "source_table": "dwd_scholar_paper_relation",
+        "year": 2012,
+        "citations": 680
       },
-      "mysql_verification_sql": "SELECT pr.t_id, pr.id, pr.scholar_id, pr.paper_id, pr.year, pr.citations, p.zh_name, p.en_name, p.doi FROM dwd_scholar_paper_relation pr JOIN dwd_scholar_papers p ON pr.paper_id = p.id WHERE pr.t_id = 23495940 AND p.is_deleted = 0;"
+      "mysql": {
+        "t_id": "191620",
+        "id": "1115965",
+        "scholar_id": "535g9545",
+        "paper_id": "15261935",
+        "year": "2012",
+        "citations": "680"
+      },
+      "matched": true
     },
     {
       "rel_type": "RESEARCHES_IN",
       "source_table": "dwd_scholar_research_direction",
-      "passed": true,
+      "source_t_id": "9797080",
       "neo4j": {
         "scholar_id": "348e5669",
         "scholar_name": "陈军",
-        "field_name": "Field Emission Technology",
-        "source_t_id": "9797080",
+        "field_key": "rechargeable battery materials",
+        "field_name": "Rechargeable Battery Materials",
         "record_id": "5529",
-        "field_index": 4
+        "source_t_id": "9797080",
+        "source_table": "dwd_scholar_research_direction",
+        "field_index": 1
       },
       "mysql": {
-        "t_id": 9797080,
-        "id": 5529,
+        "t_id": "9797080",
+        "id": "5529",
         "scholar_id": "348e5669",
         "fields": "Rechargeable Battery Materials;Electrocatalysis;Carbon Nanotubes;Field Emission Technology;Triboelectric Nanogenerators;Stroke Neuroscience;Incremental Sheet Forming;Geospatial Information Science;Ion Channel Biophysics;Titanium Alloy Processing"
       },
-      "field_checks": {
-        "scholar_id": true,
-        "field_in_mysql_fields": true
-      },
-      "mysql_verification_sql": "SELECT t_id, id, scholar_id, fields FROM dwd_scholar_research_direction WHERE t_id = 9797080;"
+      "matched": true
     },
     {
       "rel_type": "RESEARCHES_IN",
       "source_table": "dwd_scholar_research_direction",
-      "passed": true,
+      "source_t_id": "9797080",
       "neo4j": {
         "scholar_id": "348e5669",
         "scholar_name": "陈军",
-        "field_name": "Stroke Neuroscience",
-        "source_t_id": "9797080",
+        "field_key": "incremental sheet forming",
+        "field_name": "Incremental Sheet Forming",
         "record_id": "5529",
-        "field_index": 6
+        "source_t_id": "9797080",
+        "source_table": "dwd_scholar_research_direction",
+        "field_index": 7
       },
       "mysql": {
-        "t_id": 9797080,
-        "id": 5529,
+        "t_id": "9797080",
+        "id": "5529",
         "scholar_id": "348e5669",
         "fields": "Rechargeable Battery Materials;Electrocatalysis;Carbon Nanotubes;Field Emission Technology;Triboelectric Nanogenerators;Stroke Neuroscience;Incremental Sheet Forming;Geospatial Information Science;Ion Channel Biophysics;Titanium Alloy Processing"
       },
-      "field_checks": {
-        "scholar_id": true,
-        "field_in_mysql_fields": true
-      },
-      "mysql_verification_sql": "SELECT t_id, id, scholar_id, fields FROM dwd_scholar_research_direction WHERE t_id = 9797080;"
+      "matched": true
     }
   ],
-  "summary": {
+  "verification_summary": {
     "total_checked": 10,
     "passed": 10,
-    "failed": 0
+    "pass_rate": "10/10"
   }
 }
