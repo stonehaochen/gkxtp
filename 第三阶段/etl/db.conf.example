@@ -1,0 +1,5 @@
+[client]
+host=填写MySQL主机
+port=3318
+user=只读账号
+password=填写密码

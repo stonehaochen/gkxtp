@@ -28,7 +28,29 @@
 │       │   ├── requirements.txt
 │       │   └── static/                       # index.html / css / js / 本地 echarts
 │       └── import/                           # 已抽取好的 CSV（265 专家 / 71 机构 / 335 关系）
-└── 第三阶段/                                  # 预留（真实业务全量图谱构建）
+└── 第三阶段/                                  # 真实业务全量图谱构建（ETL -> Neo4j）
+    ├── 第三阶段介绍.md                       # 阶段目标、种子策略、运行方式与当前状态
+    ├── schema_业务二科技单节点间接关系.md      # 业务 Schema 定稿（4 类节点 / 6 类关系边）
+    ├── 模块进展汇报_图谱数据与运维.md          # 团队进度与未解决问题汇总
+    └── etl/
+        ├── extract_csv.py                    # MySQL -> CSV 主抽取脚本
+        ├── extract_fields.py                 # 研究方向补抽脚本
+        ├── db.conf.example                   # 数据库连接配置模板（真实 db.conf 不入库）
+        └── export/                           # 已导出子集 CSV（7 表 + 种子缓存）
+```
+
+---
+
+## 快速启动（第三阶段 ETL）
+
+完整说明见：[第三阶段/第三阶段介绍.md](第三阶段/第三阶段介绍.md)
+
+```bash
+cd 第三阶段/etl
+cp db.conf.example db.conf   # 填入真实 MySQL 连接信息（db.conf 已被 .gitignore 忽略）
+pip install pymysql
+python extract_csv.py        # 主抽取：产出 export/ 下 7 个 CSV
+python extract_fields.py     # 补抽研究方向
 ```
 
 ---

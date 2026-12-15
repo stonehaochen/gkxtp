@@ -14,3 +14,6 @@ __pycache__/
 # Neo4j 运行时数据与日志（不提交到仓库）
 第二阶段/neo4j-demo/data/
 第二阶段/neo4j-demo/logs/
+
+# 数据库连接配置（含真实密码，仅保留本地）
+db.conf
