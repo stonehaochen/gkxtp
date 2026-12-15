@@ -15,7 +15,6 @@ DB_CONF = "db.conf"
 OUT_DIR = "export"
 BATCH = 500          # IN 查询每批 id 数
 SEED_LIMIT = 500     # 种子专家上限(院士13 + 高被引)
-NEIGHBOR_TOP = 50    # 一跳: 每个种子最多取多少合作者(按合作论文数)
 H2_TOP = 5           # 二跳: 每个合作者最多取多少合作者
 ENABLE_PAPERS = False  # 论文模块开关(relation->papers 关联率待核验)
 
@@ -86,8 +85,8 @@ def main():
             f.write("\n".join(seeds))
     print(f"seeds: {len(seeds)} (academicians {n_aca}, top-cited {SEED_LIMIT}) ({time.time()-t0:.0f}s)")
 
-    # 2+3. 一跳 + 二跳合作边(同一 writer, 写完再关)
-    w_co = Writer("coauthor_rel.csv", ["scholar_id", "co_scholar_id", "co_paper_count"])
+    # 2+3. 一跳 + 二跳合作边(先攒内存, 等学者主表校验后再过滤写出)
+    co_rows = []
     neighbor_ids = set()
     for ch in chunks(seeds):
         cur.execute(
@@ -97,7 +96,7 @@ def main():
         for r in cur.fetchall():
             if r[1] == r[0] or not r[1]:
                 continue
-            w_co.row(r)
+            co_rows.append(tuple(r))
             neighbor_ids.add(r[1])
     print(f"1-hop neighbors: {len(neighbor_ids)} ({time.time()-t0:.0f}s)")
 
@@ -113,22 +112,39 @@ def main():
         for r in cur.fetchall():
             if r[1] == r[0] or not r[1]:
                 continue
-            w_co.row(r)
+            co_rows.append(tuple(r))
             h2_ids.add(r[1])
-    w_co.close()
     all_ids = sorted(set(seeds) | neighbor_ids | h2_ids)
-    print(f"2-hop adds {len(h2_ids)}; all scholar ids: {len(all_ids)} ({time.time()-t0:.0f}s)")
+    print(f"2-hop adds {len(h2_ids)}; coauthor rows {len(co_rows)}; "
+          f"all scholar ids: {len(all_ids)} ({time.time()-t0:.0f}s)")
 
-    # 4. 学者节点
-    talent = set()
+    # 4. 学者节点: 先查主表, 用真实存在的 id 集合过滤所有引用(合作边表引用了
+    #    大量主表不存在的学者, 必须在导出前丢弃, 保证各 CSV 间 id 自洽)
+    scholar_rows = []
     for ch in chunks(all_ids):
+        cur.execute(
+            f"SELECT scholar_id, name_zh, name_en, scholar_org_name_zh, citation_nums, h_index "
+            f"FROM dwd_scholar WHERE is_deleted=0 AND scholar_id IN ({in_ph(len(ch))})", ch)
+        scholar_rows.extend(cur.fetchall())
+    valid_ids = set(r[0] for r in scholar_rows)
+    print(f"scholars in main table: {len(valid_ids)}/{len(all_ids)} "
+          f"(dangling refs dropped: {len(all_ids)-len(valid_ids)}) ({time.time()-t0:.0f}s)")
+
+    w_co = Writer("coauthor_rel.csv", ["scholar_id", "co_scholar_id", "co_paper_count"])
+    for sid, csid, cnt in co_rows:
+        if sid in valid_ids and csid in valid_ids:
+            w_co.row([sid, csid, cnt])
+    w_co.close()
+
+    talent = set()
+    for ch in chunks(sorted(valid_ids)):
         cur.execute(f"SELECT scholar_id FROM dwd_scholar_talent_flag "
                     f"WHERE academician=1 AND is_deleted=0 AND scholar_id IN ({in_ph(len(ch))})", ch)
         talent.update(r[0] for r in cur.fetchall())
     research = {}
     w_fr = Writer("scholar_field_rel.csv", ["scholar_id", "field"])
     field_set = set()
-    for ch in chunks(all_ids):
+    for ch in chunks(sorted(valid_ids)):
         cur.execute(f"SELECT scholar_id, fields FROM dwd_scholar_research_direction "
                     f"WHERE is_deleted=0 AND fields IS NOT NULL AND fields<>'' "
                     f"AND scholar_id IN ({in_ph(len(ch))})", ch)
@@ -147,20 +163,17 @@ def main():
 
     w_s = Writer("scholars.csv", ["scholar_id", "name_zh", "name_en", "org_name_zh",
                                   "citation_nums", "h_index", "is_academician", "research_fields"])
-    for ch in chunks(all_ids):
-        cur.execute(
-            f"SELECT scholar_id, name_zh, name_en, scholar_org_name_zh, citation_nums, h_index "
-            f"FROM dwd_scholar WHERE is_deleted=0 AND scholar_id IN ({in_ph(len(ch))})", ch)
-        for r in cur.fetchall():
-            w_s.row(list(r) + ["1" if r[0] in talent else "0", ";".join(research.get(r[0], []))])
+    for r in scholar_rows:
+        w_s.row(list(r) + ["1" if r[0] in talent else "0", ";".join(research.get(r[0], []))])
     w_s.close()
     print(f"scholars done ({time.time()-t0:.0f}s)")
 
     # 5. 任职/教育边 + 机构名收集
     org_names = {}
+    valid_list = sorted(valid_ids)
     w_we = Writer("work_exp.csv", ["scholar_id", "org_name", "org_name_en", "start_time",
                                    "end_time", "is_current", "position_zh", "department_zh"])
-    for ch in chunks(all_ids):
+    for ch in chunks(valid_list):
         cur.execute(
             f"SELECT scholar_id, org_name_zh, org_name_en, start_time, end_time, is_current, "
             f"position_zh, department_name_zh FROM dwd_scholar_work_experience "
@@ -174,7 +187,7 @@ def main():
 
     w_ed = Writer("education.csv", ["scholar_id", "org_name", "org_name_en", "start_time",
                                     "end_time", "degree_zh", "major_zh", "department_zh"])
-    for ch in chunks(all_ids):
+    for ch in chunks(valid_list):
         cur.execute(
             f"SELECT scholar_id, org_name_zh, org_name_en, start_time, end_time, degree_zh, "
             f"major_zh, department_name_zh FROM dwd_scholar_education_background "
@@ -185,7 +198,7 @@ def main():
             org_names.setdefault(r[1], r[2] or "")
     w_ed.close()
     # 学者当前机构也作为 Org 节点(承载 CURRENT_ORG 边)
-    for ch in chunks(all_ids):
+    for ch in chunks(valid_list):
         cur.execute(f"SELECT scholar_id, scholar_org_name_zh, scholar_org_name_en "
                     f"FROM dwd_scholar WHERE is_deleted=0 AND scholar_org_name_zh<>'' "
                     f"AND scholar_id IN ({in_ph(len(ch))})", ch)
