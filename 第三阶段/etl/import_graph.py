@@ -8,7 +8,7 @@
     python import_graph.py --verify-only            # 只做数量/闭合性校验
 
 连接参数读环境变量(默认连本机容器):
-    NEO4J_URI      默认 bolt://localhost:7687
+    NEO4J_URI      默认 bolt://localhost:7688
     NEO4J_USER     默认 neo4j
     NEO4J_PASSWORD 默认 Gkxtp@2026
 
@@ -67,7 +67,7 @@ def main():
     args = ap.parse_args()
 
     driver = GraphDatabase.driver(
-        env("NEO4J_URI", "bolt://localhost:7687"),
+        env("NEO4J_URI", "bolt://localhost:7688"),
         auth=(env("NEO4J_USER", "neo4j"), env("NEO4J_PASSWORD", "Gkxtp@2026")))
     driver.verify_connectivity()
 
