@@ -119,16 +119,15 @@ ORDER BY strength DESC LIMIT 20
 
 | 文件 | 内容 | Neo4j 目标 |
 |---|---|---|
-| scholars.csv | 全部学者节点 | CREATE (:Scholar) |
-| coauthor_rel.csv | COAUTHOR 边（含一跳+二跳） | COAUTHOR |
+| scholars.csv | 全部学者节点（研究方向、院士标记已聚合为属性列） | CREATE (:Scholar) |
+| coauthor_rel.csv | COAUTHOR 边（一跳+二跳，仅保留两端学者均存在的记录） | COAUTHOR |
 | work_exp.csv | WORKED_AT 边数据 | WORKED_AT |
 | education.csv | EDUCATED_AT 边数据 | EDUCATED_AT |
 | fields.csv | 研究方向节点（去重后 1629 个） | CREATE (:Field) |
-| scholar_field_rel.csv | HAS_FIELD 边数据（1716 条） | HAS_FIELD |
+| scholar_field_rel.csv | HAS_FIELD 边数据 | HAS_FIELD |
 | orgs.csv | 机构节点（含补全属性） | CREATE (:Org) |
-| research_dir.csv | 研究方向（聚合进 Scholar 属性） | — |
-| talent_flag.csv | 院士标记（聚合进 Scholar 属性） | — |
-| authored_rel.csv / papers.csv | 可选，论文模块 | AUTHORED / :Paper |
+| seeds.txt | 种子专家缓存（不导入图） | — |
+| authored_rel.csv / papers.csv | 可选，论文模块（ENABLE_PAPERS=False 时不出） | AUTHORED / :Paper |
 
 ## 6. 附：Neo4j 导入 Cypher（LOAD CSV 骨架）
 
