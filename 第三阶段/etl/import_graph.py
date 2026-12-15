@@ -180,7 +180,7 @@ def check(s, expect_nodes, expect_rels):
     print(f"info  院士种子节点: {seeds}")
 
     # 业务查询抽测: 任一院士的二跳间接关联(有合作边的学者才跑得出结果)
-    sample = s.run("MATCH (x:Scholar)-[:COAUTHOR]-() RETURN x.scholar_id LIMIT 1").single()
+    sample = s.run("MATCH (x:Scholar)-[:COAUTHOR]-() RETURN x.scholar_id AS scholar_id LIMIT 1").single()
     if sample:
         t = time.time()
         recs = s.run("""
