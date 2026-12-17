@@ -14,6 +14,7 @@
 
 导入顺序(调优关键): 节点 -> 唯一性约束/索引 -> 等索引 ONLINE -> 边 -> 校验。
 边的每一行都要 MATCH 两端节点, 索引必须先建好, 否则是全表扫描。
+CSV 列结构与 extract_csv.py 的产出一致（9 个文件）。
 """
 import argparse
 import csv
@@ -72,16 +73,23 @@ def main():
     driver.verify_connectivity()
 
     scholars = load_csv("scholars.csv")
-    orgs = load_csv("orgs.csv")
-    fields = load_csv("fields.csv")
-    coauthor = load_csv("coauthor_rel.csv")
-    work_exp = load_csv("work_exp.csv")
-    education = load_csv("education.csv")
-    sfr = load_csv("scholar_field_rel.csv")
+    orgs = load_csv("organizations.csv")
+    fields = load_csv("research_fields.csv")
+    coauthor = load_csv("coauthor_with.csv")
+    work_exp = load_csv("worked_at.csv")
+    education = load_csv("studied_at.csv")
+    sfr = load_csv("researches_in.csv")
+    papers_path = os.path.join(CSV_DIR, "papers.csv")
+    published_path = os.path.join(CSV_DIR, "published.csv")
+    papers = load_csv("papers.csv") if os.path.exists(papers_path) else []
+    published = load_csv("published.csv") if os.path.exists(published_path) else []
 
-    expect_nodes = {"Scholar": len(scholars), "Org": len(orgs), "Field": len(fields)}
-    expect_rels = {"COAUTHOR": len(coauthor), "WORKED_AT": len(work_exp),
-                   "EDUCATED_AT": len(education), "HAS_FIELD": len(sfr)}
+    expect_nodes = {"Scholar": len(scholars), "Organization": len(orgs), "ResearchField": len(fields)}
+    expect_rels = {"COAUTHOR_WITH": len(coauthor), "WORKED_AT": len(work_exp),
+                   "STUDIED_AT": len(education), "RESEARCHES_IN": len(sfr)}
+    if papers:
+        expect_nodes["Paper"] = len(papers)
+        expect_rels["PUBLISHED"] = len(published)
 
     with driver.session() as s:
         if args.verify_only:
@@ -96,29 +104,47 @@ def main():
         # 1. 节点
         t = run_batches(s, """
             UNWIND $rows AS r
-            CREATE (:Scholar {scholar_id:r.scholar_id, name_zh:r.name_zh, name_en:r.name_en,
-              org_name_zh:r.org_name_zh, citation_nums:toInteger(r.citation_nums),
-              h_index:toInteger(r.h_index), is_academician:r.is_academician='1',
-              research_fields:split(r.research_fields,';')})""", scholars)
+            CREATE (:Scholar {scholar_id:r.scholar_id,
+              name:coalesce(nullif(r.name_zh,''), nullif(r.name_en,''), r.scholar_id),
+              display_name:r.display_name, name_zh:r.name_zh, name_en:r.name_en,
+              region:r.region, current_org_zh:r.current_org_zh, current_org_en:r.current_org_en,
+              department_zh:r.department_zh, orc_id:r.orc_id,
+              paper_nums:toInteger(r.paper_nums), citation_nums:toInteger(r.citation_nums),
+              reference_nums:toInteger(r.reference_nums), h_index:toInteger(r.h_index),
+              is_academician:r.is_academician='1'})""", scholars)
         print(f"Scholar nodes: {len(scholars)} ({t:.1f}s)")
 
         t = run_batches(s, """
             UNWIND $rows AS r
-            CREATE (:Org {name:r.name, name_en:r.name_en,
-              province:r.province, city:r.city, org_type:r.org_type})""", orgs)
-        print(f"Org nodes: {len(orgs)} ({t:.1f}s)")
+            CREATE (:Organization {org_key:r.org_key, name_zh:r.name_zh, name_en:r.name_en,
+              org_type:r.org_type, country_or_province:r.country_or_province, city:r.city,
+              school_nature:r.school_nature, est_year:r.est_year})""", orgs)
+        print(f"Organization nodes: {len(orgs)} ({t:.1f}s)")
 
         t = run_batches(s, """
-            UNWIND $rows AS r CREATE (:Field {name:r.name})""", fields)
-        print(f"Field nodes: {len(fields)} ({t:.1f}s)")
+            UNWIND $rows AS r CREATE (:ResearchField {field_key:r.field_key,
+              field_name:r.field_name})""", fields)
+        print(f"ResearchField nodes: {len(fields)} ({t:.1f}s)")
+
+        if papers:
+            t = run_batches(s, """
+                UNWIND $rows AS r
+                CREATE (:Paper {paper_id:r.paper_id, title:r.title, zh_name:r.zh_name,
+                  en_name:r.en_name, authors:r.authors, doi:r.doi,
+                  publication_en_name:r.publication_en_name,
+                  cover_date_start:r.cover_date_start})""", papers)
+            print(f"Paper nodes: {len(papers)} ({t:.1f}s)")
 
         # 2. 约束 + 索引(边导入前必须 ONLINE)
         s.run("CREATE CONSTRAINT scholar_id IF NOT EXISTS "
               "FOR (x:Scholar) REQUIRE x.scholar_id IS UNIQUE").consume()
-        s.run("CREATE CONSTRAINT org_name IF NOT EXISTS "
-              "FOR (x:Org) REQUIRE x.name IS UNIQUE").consume()
-        s.run("CREATE CONSTRAINT field_name IF NOT EXISTS "
-              "FOR (x:Field) REQUIRE x.name IS UNIQUE").consume()
+        s.run("CREATE CONSTRAINT org_key IF NOT EXISTS "
+              "FOR (x:Organization) REQUIRE x.org_key IS UNIQUE").consume()
+        s.run("CREATE CONSTRAINT field_key IF NOT EXISTS "
+              "FOR (x:ResearchField) REQUIRE x.field_key IS UNIQUE").consume()
+        if papers:
+            s.run("CREATE CONSTRAINT paper_id IF NOT EXISTS "
+                  "FOR (x:Paper) REQUIRE x.paper_id IS UNIQUE").consume()
         t = wait_indexes_online(driver)
         print(f"indexes ONLINE ({t:.1f}s)")
 
@@ -127,30 +153,44 @@ def main():
             UNWIND $rows AS r
             MATCH (a:Scholar {scholar_id:r.scholar_id})
             MATCH (b:Scholar {scholar_id:r.co_scholar_id})
-            CREATE (a)-[:COAUTHOR {co_paper_count:toInteger(r.co_paper_count)}]->(b)""", coauthor)
-        print(f"COAUTHOR edges: {len(coauthor)} ({t:.1f}s)")
+            CREATE (a)-[:COAUTHOR_WITH {co_paper_count:toInteger(r.co_paper_count),
+              relation_weight:toFloat(r.relation_weight)}]->(b)""", coauthor)
+        print(f"COAUTHOR_WITH edges: {len(coauthor)} ({t:.1f}s)")
 
         t = run_batches(s, """
             UNWIND $rows AS r
-            MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (o:Org {name:r.org_name})
-            CREATE (a)-[:WORKED_AT {start_time:r.start_time, end_time:r.end_time,
-              is_current:r.is_current='1', position_zh:r.position_zh,
-              department_zh:r.department_zh}]->(o)""", work_exp)
+            MATCH (a:Scholar {scholar_id:r.scholar_id})
+            MATCH (o:Organization {org_key:r.org_key})
+            CREATE (a)-[:WORKED_AT {seq_no:toInteger(r.seq_no), start_time:r.start_time,
+              end_time:r.end_time, is_current:toInteger(r.is_current)=1,
+              department_zh:r.department_zh, position_zh:r.position_zh}]->(o)""", work_exp)
         print(f"WORKED_AT edges: {len(work_exp)} ({t:.1f}s)")
 
         t = run_batches(s, """
             UNWIND $rows AS r
-            MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (o:Org {name:r.org_name})
-            CREATE (a)-[:EDUCATED_AT {start_time:r.start_time, end_time:r.end_time,
+            MATCH (a:Scholar {scholar_id:r.scholar_id})
+            MATCH (o:Organization {org_key:r.org_key})
+            CREATE (a)-[:STUDIED_AT {seq_no:toInteger(r.seq_no), start_time:r.start_time,
+              end_time:r.end_time, is_current:toInteger(r.is_current)=1,
               degree_zh:r.degree_zh, major_zh:r.major_zh,
               department_zh:r.department_zh}]->(o)""", education)
-        print(f"EDUCATED_AT edges: {len(education)} ({t:.1f}s)")
+        print(f"STUDIED_AT edges: {len(education)} ({t:.1f}s)")
 
         t = run_batches(s, """
             UNWIND $rows AS r
-            MATCH (a:Scholar {scholar_id:r.scholar_id}) MATCH (x:Field {name:r.field})
-            CREATE (a)-[:HAS_FIELD]->(x)""", sfr)
-        print(f"HAS_FIELD edges: {len(sfr)} ({t:.1f}s)")
+            MATCH (a:Scholar {scholar_id:r.scholar_id})
+            MATCH (x:ResearchField {field_key:r.field_key})
+            CREATE (a)-[:RESEARCHES_IN {field_index:toInteger(r.field_index)}]->(x)""", sfr)
+        print(f"RESEARCHES_IN edges: {len(sfr)} ({t:.1f}s)")
+
+        if papers:
+            t = run_batches(s, """
+                UNWIND $rows AS r
+                MATCH (a:Scholar {scholar_id:r.scholar_id})
+                MATCH (p:Paper {paper_id:r.paper_id})
+                CREATE (a)-[:PUBLISHED {year:toInteger(r.year), citations:toInteger(r.citations),
+                  publish_time:r.publish_time}]->(p)""", published)
+            print(f"PUBLISHED edges: {len(published)} ({t:.1f}s)")
 
         check(s, expect_nodes, expect_rels)
     return finish(driver)
@@ -179,14 +219,14 @@ def check(s, expect_nodes, expect_rels):
     seeds = s.run("MATCH (x:Scholar {is_academician:true}) RETURN count(x) AS c").single()["c"]
     print(f"info  院士种子节点: {seeds}")
 
-    # 业务查询抽测: 任一院士的二跳间接关联(有合作边的学者才跑得出结果)
-    sample = s.run("MATCH (x:Scholar)-[:COAUTHOR]-() RETURN x.scholar_id AS scholar_id LIMIT 1").single()
+    # 业务查询抽测: 任一学者的二跳间接关联(有合作边的学者才跑得出结果)
+    sample = s.run("MATCH (x:Scholar)-[:COAUTHOR_WITH]-() RETURN x.scholar_id AS scholar_id LIMIT 1").single()
     if sample:
         t = time.time()
         recs = s.run("""
-            MATCH (a:Scholar {scholar_id:$sid})-[c1:COAUTHOR]-(m)-[c2:COAUTHOR]-(b:Scholar)
+            MATCH (a:Scholar {scholar_id:$sid})-[c1:COAUTHOR_WITH]-(m)-[c2:COAUTHOR_WITH]-(b:Scholar)
             WHERE b <> a AND NOT (a)--(b)
-            RETURN b.name_en AS name, c1.co_paper_count + c2.co_paper_count AS strength
+            RETURN b.display_name AS name, c1.co_paper_count + c2.co_paper_count AS strength
             ORDER BY strength DESC LIMIT 10""", sid=sample["scholar_id"]).data()
         print(f"info  二跳间接关联抽测({sample['scholar_id']}): {len(recs)} 条, {time.time()-t:.2f}s")
         for r in recs[:3]:

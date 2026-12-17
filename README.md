@@ -30,13 +30,14 @@
 │       └── import/                           # 已抽取好的 CSV（265 专家 / 71 机构 / 335 关系）
 └── 第三阶段/                                  # 真实业务全量图谱构建（ETL -> Neo4j）
     ├── 第三阶段介绍.md                       # 阶段目标、种子策略、运行方式与当前状态
-    ├── schema_业务二科技单节点间接关系.md      # 业务 Schema 定稿（4 类节点 / 6 类关系边）
+    ├── schema_业务二科技单节点间接关系.md      # 业务 Schema 定稿（4 类节点 / 5 类关系边）
     ├── 模块进展汇报_图谱数据与运维.md          # 团队进度与未解决问题汇总
     └── etl/
-        ├── extract_csv.py                    # MySQL -> CSV 主抽取脚本
-        ├── extract_fields.py                 # 研究方向补抽脚本
+        ├── extract_csv.py                    # MySQL -> CSV 主抽取脚本（v2：45 校双路种子、论文内连接校验、溯源列、4 线程并发）
+        ├── import_graph.py                   # Neo4j 导入/校验脚本（--reset / --verify-only）
+        ├── verify_with_mysql.py              # 回源核验：CSV 抽样 -> MySQL 逐字段比对
         ├── db.conf.example                   # 数据库连接配置模板（真实 db.conf 不入库）
-        └── export/                           # 已导出子集 CSV（7 表 + 种子缓存）
+        └── export/                           # 已导出子集 CSV（9 表均含溯源列 + summary/核验报告）
 ```
 
 ---
@@ -49,9 +50,15 @@
 cd 第三阶段/etl
 cp db.conf.example db.conf   # 填入真实 MySQL 连接信息（db.conf 已被 .gitignore 忽略）
 pip install pymysql
-python extract_csv.py        # 主抽取：产出 export/ 下 7 个 CSV
-python extract_fields.py     # 补抽研究方向
+python extract_csv.py                # 主抽取：产出 export/ 下 9 个 CSV（约 5 分钟）
+python verify_with_mysql.py          # 抽样回源核验，输出 verification_report.json
+# import_graph.py 为可选步骤（v2 不单独导入图库，如需自管容器对照演示再执行）：
+python import_graph.py --reset       # 清库重导 Neo4j + 全量校验（默认连本机 7688）
 ```
+
+共享 Neo4j 演示环境（2026-12-16 定稿）：Browser http://211.81.248.211:49474/browser/、
+Bolt bolt://211.81.248.211:47687，作为本组统一图谱演示入口；
+`import_graph.py --reset` 只对本机容器（7688）执行，严禁指向共享库。
 
 ---
 
